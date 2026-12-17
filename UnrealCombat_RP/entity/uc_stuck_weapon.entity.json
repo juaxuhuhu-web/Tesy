@@ -1,0 +1,32 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "uc:stuck_weapon",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/uc_off"
+   },
+   "geometry": {
+    "default": "geometry.uc_stuck_holder"
+   },
+   "enable_attachables": true,
+   "animations": {
+    "stuck": "animation.uc.court.stuck"
+   },
+   "scripts": {
+    "animate": [
+     "stuck"
+    ],
+    "initialize": [
+     "variable.is_first_person = 0.0;"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.uc_stuck"
+   ]
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+		"description": {
+			"identifier": "fc:cave_spiderling",
+			"materials": {
+				"default": "entity_emissive_alpha"
+			},
+			"textures": {
+				"default": "textures/entities/cave_spiderling_texture"
+            },
+            "geometry": {
+                "default": "geometry.cave_spiderling"
+            },
+            "spawn_egg": {
+				"texture": "giant_cave_spiderling_spawn_egg"
+			},
+            "animations": {
+                "walk_controller": "controller.animation.ochi_nekros.walk_controller",
+                
+                "walk": "animation.cave_spiderling.walk",
+                "idle": "animation.cave_spiderling.idle"
+            },
+            "scripts": {
+                "animate": [
+                    "walk_controller"
+                ]
+            },
+            "render_controllers": [
+                "controller.render.nekros_colossus"
+            ]
+        }
+    }
+}

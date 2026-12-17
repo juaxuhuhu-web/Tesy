@@ -1,0 +1,25 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "uc:seat",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/blocks/uc_throne"
+   },
+   "geometry": {
+    "default": "geometry.uc_seat"
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ],
+   "scripts": {
+    "initialize": [
+     "variable.is_first_person = 0.0;"
+    ]
+   }
+  }
+ }
+}

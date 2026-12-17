@@ -1,0 +1,47 @@
+{
+ "format_version": "1.13.0",
+ "minecraft:feature_rules": {
+  "description": {
+   "identifier": "uc:fallen_cave_rule",
+   "places_feature": "uc:fallen_cave_feature"
+  },
+  "conditions": {
+   "placement_pass": "underground_pass",
+   "minecraft:biome_filter": [
+    {
+     "test": "has_biome_tag",
+     "operator": "==",
+     "value": "overworld"
+    }
+   ]
+  },
+  "distribution": {
+   "iterations": 40,
+   "scatter_chance": {
+    "numerator": 1,
+    "denominator": 9
+   },
+   "x": {
+    "distribution": "uniform",
+    "extent": [
+     0,
+     15
+    ]
+   },
+   "y": {
+    "distribution": "uniform",
+    "extent": [
+     -50,
+     50
+    ]
+   },
+   "z": {
+    "distribution": "uniform",
+    "extent": [
+     0,
+     15
+    ]
+   }
+  }
+ }
+}

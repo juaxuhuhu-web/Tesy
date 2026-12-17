@@ -1,0 +1,42 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.uc.bow.longbow.pull": {
+			"loop": true,
+			"bones": {
+				"uc_str_t": {
+					"rotation": [
+						"math.atan(v.uc_pull * 3.6 / 9.451343646435069)",
+						0,
+						0
+					],
+					"scale": [
+						1,
+						1,
+						"math.sqrt(89.32789672300854 + math.pow(v.uc_pull * 3.6, 2)) / 9.451343646435069"
+					]
+				},
+				"uc_str_b": {
+					"rotation": [
+						"-math.atan(v.uc_pull * 3.6 / 9.451343646435069)",
+						0,
+						0
+					],
+					"scale": [
+						1,
+						1,
+						"math.sqrt(89.32789672300854 + math.pow(v.uc_pull * 3.6, 2)) / 9.451343646435069"
+					]
+				},
+				"uc_arrow": {
+					"position": [
+						0,
+						"v.uc_pull * 3.6",
+						0
+					],
+					"scale": "query.main_hand_item_use_duration > 0.0 ? 1 : 0"
+				}
+			}
+		}
+	}
+}

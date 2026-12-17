@@ -1,0 +1,27 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "dat:trebuchet",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "elite": "textures/entity/uc_trebuchet"
+   },
+   "geometry": {
+    "default": "geometry.uc_trebuchet"
+   },
+   "animations": {
+    "shoot": "animation.trebuchet.shoot1"
+   },
+   "spawn_egg": {
+    "texture": "dat_trebuchet_item",
+    "texture_index": 0
+   },
+   "render_controllers": [
+    "controller.render.elite"
+   ]
+  }
+ }
+}

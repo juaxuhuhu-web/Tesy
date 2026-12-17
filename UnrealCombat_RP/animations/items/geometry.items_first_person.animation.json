@@ -1,0 +1,22 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.geometry.necromancer_scythe.first_person": {
+			"loop": true,
+			"bones": {
+				"bone": {
+					"rotation": [
+						29.07778,
+						60.09991,
+						-92.77281
+					],
+					"position": [
+						5.22507,
+						18.40048,
+						7.41972
+					]
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,53 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "knights:yugure_big_sashimono_entity",
+			"min_engine_version": "1.8.0",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/attachable/yugure_sashimono"
+			},
+			"animations": {
+				"default_pose": "animation.yakedo_big_sashimono.default_pose",
+				"no_pose": "animation.yakedo_big_sashimono.no_pose",
+				"solemn_pose": "animation.yakedo_big_sashimono.solemn_pose",
+				"athena_pose": "animation.yakedo_big_sashimono.athena_pose",
+				"brandish_pose": "animation.yakedo_big_sashimono.brandish_pose",
+				"honor_pose": "animation.yakedo_big_sashimono.honor_pose",
+				"entertain_pose": "animation.yakedo_big_sashimono.entertain_pose",
+				"salute_pose": "animation.yakedo_big_sashimono.salute_pose",
+				"riposte_pose": "animation.yakedo_big_sashimono.riposte_pose",
+				"zombie_pose": "animation.yakedo_big_sashimono.zombie_pose",
+				"cancan_a_pose": "animation.yakedo_big_sashimono.cancan_a_pose",
+				"cancan_b_pose": "animation.yakedo_big_sashimono.cancan_b_pose",
+				"hero_pose": "animation.yakedo_big_sashimono.hero_pose",
+				"wiggle": "animation.yakedo_big_sashimono.wiggle",
+				"controller.pose": "controller.animation.armor_stand.pose",
+				"controller.wiggling": "controller.animation.armor_stand.wiggle"
+			},
+			"scripts": {
+				"initialize": [
+					"variable.armor_stand.pose_index = 0;",
+					"variable.armor_stand.hurt_time = 0;"
+				],
+				"animate": [
+					"controller.pose",
+					"controller.wiggling"
+				]
+			},
+			"geometry": {
+				"default": "geometry.big_sashimono_banner"
+			},
+			"render_controllers": [
+				"controller.render.armor_stand"
+			],
+			"enable_attachables": true,
+			"spawn_egg": {
+				"texture": "yugure_sashimono"
+			}
+		}
+	}
+}

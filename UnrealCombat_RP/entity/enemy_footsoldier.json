@@ -1,0 +1,109 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "knights:enemy_footsoldier",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"knight1": "textures/entity/enemy/knight1",
+				"knight2": "textures/entity/enemy/knight2",
+				"knight3": "textures/entity/enemy/knight3",
+				"knight4": "textures/entity/enemy/knight4",
+				"knight5": "textures/entity/enemy/knight5",
+				"knight6": "textures/entity/enemy/knight6",
+				"knight7": "textures/entity/enemy/knight7",
+				"knight8": "textures/entity/enemy/knight8",
+				"knight9": "textures/entity/enemy/knight9",
+				"knight10": "textures/entity/enemy/knight10",
+				"knight11": "textures/entity/enemy/knight11",
+				"knight12": "textures/entity/enemy/knight12",
+				"knight13": "textures/entity/enemy/knight13",
+				"knight14": "textures/entity/enemy/knight14",
+				"knight15": "textures/entity/enemy/knight15"
+			},
+			"geometry": {
+				"default": "geometry.knight_handle"
+			},
+			"scripts": {
+				"scale": "0.9375",
+				"pre_animation": [
+					"variable.xVar= query.anim_time>0 ? variable.xVar : Math.random(0,999);",
+					"variable.random = math.round(math.random(0,2));"
+				],
+				"animate": [
+					"look_at_target_default",
+					"armor",
+					"general",
+					{
+						"noout": "query.has_armor_slot(2)"
+					},
+					{
+						"block": "query.variant==6&&variable.random==0;"
+					},
+					{
+						"block2": "query.variant==6&&variable.random==1;"
+					},
+					{
+						"block3": "query.variant==6&&variable.random==2;"
+					},
+					{
+						"shield": "query.is_charged"
+					},
+					{
+						"block_shield": "query.variant==6&&query.is_stunned&&query.get_equipped_item_name('off_hand')=='shield';"
+					},
+					{
+						"attack": "variable.attack_time>0&&query.target_y_rotation;"
+					},
+					{
+						"attack_0": "variable.attack_time>0&&query.target_y_rotation;"
+					},
+					{
+						"attack_1": "variable.attack_time>0&&query.target_y_rotation;"
+					},
+					{
+						"attack_2": "variable.attack_time>0&&query.target_y_rotation;"
+					}
+				]
+			},
+			"animations": {
+				"general": "controller.animation.footsoldier.general",
+				"footsoldier.general": "animation.knight.idle",
+				"look_at_target_default": "animation.humanoid.look_at_target.default",
+				"holding": "animation.humanoid.holding",
+				"walking": "animation.knight.move",
+				"run": "animation.knight.attacktotarget",
+				"attack": "animation.knight.attack",
+				"attack_0": "animation.knight.attack_0",
+				"attack_1": "animation.knight.attack_1",
+				"attack_2": "animation.knight.attack_2",
+				"block": "animation.knight.block",
+				"block2": "animation.knight.block2",
+				"block3": "animation.knight.block3",
+				"armor": "animation.knight_noarmor.armor",
+				"noout": "animation.knight_noarmor.noout",
+				"block_shield": "animation.knight.block_shield",
+				"shield": "animation.knight.block_shield"
+			},
+			"enable_attachables": true,
+			"sound_effects": {
+				"swing": "mob.knight.attack",
+				"thrust": "mob.knight.attack",
+				"block": "mob.knight.block",
+				"hurt": "mob.knight.hurt",
+				"step": "mob.knight.step"
+			},
+			"particle_effects": {
+				"block": "knights:parry_sparkles"
+			},
+			"render_controllers": [
+				"controller.render.knight"
+			],
+			"spawn_egg": {
+				"texture": "enemy_footsoldier"
+			}
+		}
+	}
+}

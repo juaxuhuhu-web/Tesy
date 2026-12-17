@@ -1,0 +1,30 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shapeless": {
+  "description": {
+   "identifier": "uc:carp_cobbled_road"
+  },
+  "tags": [
+   "uc_carpenter"
+  ],
+  "ingredients": [
+   {
+    "item": "minecraft:cobblestone",
+    "count": 3
+   },
+   {
+    "item": "minecraft:gravel",
+    "count": 1
+   }
+  ],
+  "unlock": [
+   {
+    "item": "minecraft:cobblestone"
+   }
+  ],
+  "result": {
+   "item": "uc:cobbled_road",
+   "count": 4
+  }
+ }
+}

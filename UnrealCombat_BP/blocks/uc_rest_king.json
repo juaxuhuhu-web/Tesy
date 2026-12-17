@@ -1,0 +1,25 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:block": {
+  "description": {
+   "identifier": "uc:rest_king",
+   "menu_category": {
+    "category": "none"
+   }
+  },
+  "components": {
+   "minecraft:geometry": "minecraft:geometry.full_block",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "uc_clear",
+     "render_method": "alpha_test"
+    }
+   },
+   "minecraft:collision_box": false,
+   "minecraft:selection_box": false,
+   "minecraft:light_dampening": 0,
+   "minecraft:loot": "loot_tables/uc/empty.json",
+   "minecraft:destructible_by_explosion": false
+  }
+ }
+}

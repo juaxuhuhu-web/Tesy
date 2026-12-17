@@ -1,0 +1,32 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "lua_ma:ranseur"
+  },
+  "tags": [
+   "uc_forge"
+  ],
+  "pattern": [
+   " AA",
+   " BA",
+   "B  "
+  ],
+  "key": {
+   "A": {
+    "item": "minecraft:iron_ingot"
+   },
+   "B": {
+    "item": "minecraft:stick"
+   }
+  },
+  "unlock": {
+   "context": "AlwaysUnlocked"
+  },
+  "result": [
+   {
+    "item": "lua_ma:ranseur"
+   }
+  ]
+ }
+}

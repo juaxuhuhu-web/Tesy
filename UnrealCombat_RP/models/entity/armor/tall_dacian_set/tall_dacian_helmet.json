@@ -1,0 +1,36 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.lua_ma.tall_dacian_helmet",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 5,
+				"visible_bounds_height": 4.5,
+				"visible_bounds_offset": [0, 1.75, 0]
+			},
+			"bones": [
+				{
+					"name": "head",
+					"pivot": [0, 24, 0],
+					"cubes": [
+						{"origin": [-4, 24, -4], "size": [8, 8, 8], "inflate": 0.59, "uv": [0, 0]},
+						{"origin": [-3, 30.9, -1.5], "size": [6, 5, 5], "pivot": [0, 35.9, -2.5], "rotation": [-35, 0, 0], "uv": [106, 0]}
+					]
+				},
+				{
+					"name": "tail",
+					"parent": "head",
+					"pivot": [0, 34.1, -2.6],
+					"rotation": [12.5, 0, 0],
+					"cubes": [
+						{"origin": [-0.62988, 27.3, -6.8], "size": [0, 22, 22], "pivot": [-0.62988, 27.3, -2.8], "rotation": [-40, 0, 0], "uv": [84, -12]},
+						{"origin": [-0.62988, 27.3, -6.8], "size": [0, 22, 22], "pivot": [-0.62988, 27.3, -2.8], "rotation": [-69.33416, -9.88744, -7.68615], "uv": [84, -12]},
+						{"origin": [0.62988, 27.3, -6.8], "size": [0, 22, 22], "pivot": [0.62988, 27.3, -2.8], "rotation": [-64.33416, 9.88744, 7.68615], "uv": [84, -12], "mirror": true}
+					]
+				}
+			]
+		}
+	]
+}

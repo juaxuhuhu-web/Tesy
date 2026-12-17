@@ -1,0 +1,30 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shapeless": {
+  "description": {
+   "identifier": "uc:carp_wattle_daub"
+  },
+  "tags": [
+   "uc_carpenter"
+  ],
+  "ingredients": [
+   {
+    "item": "minecraft:stick",
+    "count": 6
+   },
+   {
+    "item": "minecraft:clay_ball",
+    "count": 2
+   }
+  ],
+  "unlock": [
+   {
+    "item": "minecraft:stick"
+   }
+  ],
+  "result": {
+   "item": "uc:wattle_daub",
+   "count": 4
+  }
+ }
+}

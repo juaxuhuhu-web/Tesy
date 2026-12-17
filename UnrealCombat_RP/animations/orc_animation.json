@@ -1,0 +1,45 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.orc.crossbow_hold": {
+			"loop": true,
+			"override_previous_animation": true,
+			"bones": {
+				"rightarm": {
+					"rotation": [
+						"-84.27+query.target_x_rotation-this",
+						"-17.19+math.clamp(query.target_y_rotation,-25,45)-this",
+						0
+					]
+				},
+				"leftarm": {
+					"rotation": [
+						"-85.94+query.target_x_rotation-this",
+						"34.38+math.clamp(query.target_y_rotation,-45,25)-this",
+						0
+					]
+				}
+			}
+		},
+		"animation.orc.crossbow_load": {
+			"loop": true,
+			"override_previous_animation": true,
+			"bones": {
+				"rightarm": {
+					"rotation": [
+						"-55.62-this",
+						"-45.84-this",
+						0
+					]
+				},
+				"leftarm": {
+					"rotation": [
+						"math.lerp(-55.62,-90,variable.crossbow_charge)-this",
+						"math.lerp(22.92,48.7,variable.crossbow_charge)-this",
+						0
+					]
+				}
+			}
+		}
+	}
+}

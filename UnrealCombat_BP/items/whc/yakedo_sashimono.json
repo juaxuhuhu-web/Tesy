@@ -1,0 +1,39 @@
+{
+ "format_version": "1.20.80",
+ "minecraft:item": {
+  "description": {
+   "identifier": "knights:yakedo_sashimono",
+   "menu_category": {
+    "category": "equipment"
+   }
+  },
+  "components": {
+   "minecraft:max_stack_size": 64,
+   "minecraft:display_name": {
+    "value": "Sashimono"
+   },
+   "minecraft:enchantable": {
+    "value": 9,
+    "slot": "armor_feet"
+   },
+   "minecraft:tags": {
+    "tags": [
+     "minecraft:is_armor"
+    ]
+   },
+   "minecraft:hand_equipped": false,
+   "minecraft:stacked_by_data": true,
+   "minecraft:entity_placer": {
+    "entity": "knights:yakedo_sashimono_entity"
+   },
+   "minecraft:icon": "yakedo_sashimono",
+   "minecraft:wearable": {
+    "slot": "slot.armor.feet",
+    "protection": 1
+   },
+   "minecraft:durability": {
+    "max_durability": 65
+   }
+  }
+ }
+}

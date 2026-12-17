@@ -1,0 +1,35 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:king_throne"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "GDG",
+   "GTG",
+   "GGG"
+  ],
+  "key": {
+   "G": {
+    "item": "minecraft:gold_ingot"
+   },
+   "D": {
+    "item": "minecraft:diamond"
+   },
+   "T": {
+    "item": "uc:throne"
+   }
+  },
+  "unlock": [
+   {
+    "item": "uc:throne"
+   }
+  ],
+  "result": {
+   "item": "uc:king_throne"
+  }
+ }
+}

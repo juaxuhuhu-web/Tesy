@@ -1,0 +1,1235 @@
+{
+ "format_version": "1.10.0",
+ "animation_controllers": {
+  "controller.animation.uc.wood": {
+   "initial_state": "default",
+   "states": {
+    "default": {
+     "transitions": [
+      {
+       "w_katana_stand": "((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_katana', 'uc:katana_crimson_n0', 'uc:katana_golden_n0', 'uc:katana_n0', 'uc:katana_obsidian_n0'))"
+      },
+      {
+       "w_nodachi_stand": "((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_nodachi', 'uc:nodachi_crimson_n0', 'uc:nodachi_golden_n0', 'uc:nodachi_n0', 'uc:nodachi_obsidian_n0'))"
+      },
+      {
+       "w_longsword_stand": "((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_longsword', 'uc:longsword_n0'))"
+      },
+      {
+       "w_arming_sword_stand": "((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_arming_sword', 'uc:steel_sword_n0'))"
+      },
+      {
+       "w_lance_stand": "((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_lance', 'uc:lance_n0'))"
+      },
+      {
+       "w_naginata_stand": "((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_naginata', 'uc:naginata_n0'))"
+      },
+      {
+       "w_yari_stand": "((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_yari', 'uc:yari_n0'))"
+      },
+      {
+       "w_fang_stand": "((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_fang', 'uc:dual_blades_n0'))"
+      },
+      {
+       "w_kunai_stand": "((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_kunai', 'uc:kunai_n0'))"
+      },
+      {
+       "w_rondel_stand": "((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_rondel', 'uc:rondel_n0'))"
+      },
+      {
+       "w_tanto_stand": "((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_tanto', 'uc:tanto_n0'))"
+      }
+     ]
+    },
+    "w_katana_stand": {
+     "animations": [
+      "uc_w_katana_idle"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_katana', 'uc:katana_crimson_n0', 'uc:katana_golden_n0', 'uc:katana_n0', 'uc:katana_obsidian_n0'))"
+      },
+      {
+       "w_katana_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_katana_walk": "q.ground_speed > 1.0"
+      }
+     ]
+    },
+    "w_katana_walk": {
+     "animations": [
+      "uc_w_katana_walk"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_katana', 'uc:katana_crimson_n0', 'uc:katana_golden_n0', 'uc:katana_n0', 'uc:katana_obsidian_n0'))"
+      },
+      {
+       "w_katana_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_katana_stand": "q.ground_speed < 0.6"
+      }
+     ]
+    },
+    "w_katana_a": {
+     "animations": [
+      "uc_w_katana_m1"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_katana', 'uc:katana_crimson_n0', 'uc:katana_golden_n0', 'uc:katana_n0', 'uc:katana_obsidian_n0'))"
+      },
+      {
+       "w_katana_ra": "q.life_time - v.uc_wt >= 0.925"
+      }
+     ]
+    },
+    "w_katana_ra": {
+     "animations": [
+      "uc_w_katana_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_katana', 'uc:katana_crimson_n0', 'uc:katana_golden_n0', 'uc:katana_n0', 'uc:katana_obsidian_n0'))"
+      },
+      {
+       "w_katana_b": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_katana_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_katana_b": {
+     "animations": [
+      "uc_w_katana_m4"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_katana', 'uc:katana_crimson_n0', 'uc:katana_golden_n0', 'uc:katana_n0', 'uc:katana_obsidian_n0'))"
+      },
+      {
+       "w_katana_rb": "q.life_time - v.uc_wt >= 0.85"
+      }
+     ]
+    },
+    "w_katana_rb": {
+     "animations": [
+      "uc_w_katana_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_katana', 'uc:katana_crimson_n0', 'uc:katana_golden_n0', 'uc:katana_n0', 'uc:katana_obsidian_n0'))"
+      },
+      {
+       "w_katana_a": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_katana_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_nodachi_stand": {
+     "animations": [
+      "uc_w_nodachi_idle"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_nodachi', 'uc:nodachi_crimson_n0', 'uc:nodachi_golden_n0', 'uc:nodachi_n0', 'uc:nodachi_obsidian_n0'))"
+      },
+      {
+       "w_nodachi_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_nodachi_walk": "q.ground_speed > 1.0"
+      }
+     ]
+    },
+    "w_nodachi_walk": {
+     "animations": [
+      "uc_w_nodachi_walk"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_nodachi', 'uc:nodachi_crimson_n0', 'uc:nodachi_golden_n0', 'uc:nodachi_n0', 'uc:nodachi_obsidian_n0'))"
+      },
+      {
+       "w_nodachi_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_nodachi_stand": "q.ground_speed < 0.6"
+      }
+     ]
+    },
+    "w_nodachi_a": {
+     "animations": [
+      "uc_w_nodachi_m1"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_nodachi', 'uc:nodachi_crimson_n0', 'uc:nodachi_golden_n0', 'uc:nodachi_n0', 'uc:nodachi_obsidian_n0'))"
+      },
+      {
+       "w_nodachi_ra": "q.life_time - v.uc_wt >= 0.925"
+      }
+     ]
+    },
+    "w_nodachi_ra": {
+     "animations": [
+      "uc_w_nodachi_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_nodachi', 'uc:nodachi_crimson_n0', 'uc:nodachi_golden_n0', 'uc:nodachi_n0', 'uc:nodachi_obsidian_n0'))"
+      },
+      {
+       "w_nodachi_b": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_nodachi_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_nodachi_b": {
+     "animations": [
+      "uc_w_nodachi_m4"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_nodachi', 'uc:nodachi_crimson_n0', 'uc:nodachi_golden_n0', 'uc:nodachi_n0', 'uc:nodachi_obsidian_n0'))"
+      },
+      {
+       "w_nodachi_rb": "q.life_time - v.uc_wt >= 0.85"
+      }
+     ]
+    },
+    "w_nodachi_rb": {
+     "animations": [
+      "uc_w_nodachi_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_nodachi', 'uc:nodachi_crimson_n0', 'uc:nodachi_golden_n0', 'uc:nodachi_n0', 'uc:nodachi_obsidian_n0'))"
+      },
+      {
+       "w_nodachi_a": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_nodachi_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_longsword_stand": {
+     "animations": [
+      "uc_w_longsword_idle"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_longsword', 'uc:longsword_n0'))"
+      },
+      {
+       "w_longsword_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_longsword_walk": "q.ground_speed > 1.0"
+      }
+     ]
+    },
+    "w_longsword_walk": {
+     "animations": [
+      "uc_w_longsword_walk"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_longsword', 'uc:longsword_n0'))"
+      },
+      {
+       "w_longsword_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_longsword_stand": "q.ground_speed < 0.6"
+      }
+     ]
+    },
+    "w_longsword_a": {
+     "animations": [
+      "uc_w_longsword_m1"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_longsword', 'uc:longsword_n0'))"
+      },
+      {
+       "w_longsword_ra": "q.life_time - v.uc_wt >= 0.925"
+      }
+     ]
+    },
+    "w_longsword_ra": {
+     "animations": [
+      "uc_w_longsword_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_longsword', 'uc:longsword_n0'))"
+      },
+      {
+       "w_longsword_b": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_longsword_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_longsword_b": {
+     "animations": [
+      "uc_w_longsword_m4"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_longsword', 'uc:longsword_n0'))"
+      },
+      {
+       "w_longsword_rb": "q.life_time - v.uc_wt >= 0.85"
+      }
+     ]
+    },
+    "w_longsword_rb": {
+     "animations": [
+      "uc_w_longsword_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_longsword', 'uc:longsword_n0'))"
+      },
+      {
+       "w_longsword_a": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_longsword_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_arming_sword_stand": {
+     "animations": [
+      "uc_w_arming_sword_idle"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_arming_sword', 'uc:steel_sword_n0'))"
+      },
+      {
+       "w_arming_sword_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_arming_sword_walk": "q.ground_speed > 1.0"
+      }
+     ]
+    },
+    "w_arming_sword_walk": {
+     "animations": [
+      "uc_w_arming_sword_walk"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_arming_sword', 'uc:steel_sword_n0'))"
+      },
+      {
+       "w_arming_sword_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_arming_sword_stand": "q.ground_speed < 0.6"
+      }
+     ]
+    },
+    "w_arming_sword_a": {
+     "animations": [
+      "uc_w_arming_sword_m3"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_arming_sword', 'uc:steel_sword_n0'))"
+      },
+      {
+       "w_arming_sword_ra": "q.life_time - v.uc_wt >= 0.875"
+      }
+     ]
+    },
+    "w_arming_sword_ra": {
+     "animations": [
+      "uc_w_arming_sword_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_arming_sword', 'uc:steel_sword_n0'))"
+      },
+      {
+       "w_arming_sword_b": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_arming_sword_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_arming_sword_b": {
+     "animations": [
+      "uc_w_arming_sword_m4"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_arming_sword', 'uc:steel_sword_n0'))"
+      },
+      {
+       "w_arming_sword_rb": "q.life_time - v.uc_wt >= 0.8"
+      }
+     ]
+    },
+    "w_arming_sword_rb": {
+     "animations": [
+      "uc_w_arming_sword_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_arming_sword', 'uc:steel_sword_n0'))"
+      },
+      {
+       "w_arming_sword_a": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_arming_sword_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_lance_stand": {
+     "animations": [
+      "uc_w_lance_idle"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_lance', 'uc:lance_n0'))"
+      },
+      {
+       "w_lance_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_lance_walk": "q.ground_speed > 1.0"
+      }
+     ]
+    },
+    "w_lance_walk": {
+     "animations": [
+      "uc_w_lance_walk"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_lance', 'uc:lance_n0'))"
+      },
+      {
+       "w_lance_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_lance_stand": "q.ground_speed < 0.6"
+      }
+     ]
+    },
+    "w_lance_a": {
+     "animations": [
+      "uc_w_lance_m1"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_lance', 'uc:lance_n0'))"
+      },
+      {
+       "w_lance_ra": "q.life_time - v.uc_wt >= 0.8"
+      }
+     ]
+    },
+    "w_lance_ra": {
+     "animations": [
+      "uc_w_lance_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_lance', 'uc:lance_n0'))"
+      },
+      {
+       "w_lance_b": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_lance_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_lance_b": {
+     "animations": [
+      "uc_w_lance_m3"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_lance', 'uc:lance_n0'))"
+      },
+      {
+       "w_lance_rb": "q.life_time - v.uc_wt >= 0.8"
+      }
+     ]
+    },
+    "w_lance_rb": {
+     "animations": [
+      "uc_w_lance_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_lance', 'uc:lance_n0'))"
+      },
+      {
+       "w_lance_a": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_lance_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_naginata_stand": {
+     "animations": [
+      "uc_w_naginata_idle"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_naginata', 'uc:naginata_n0'))"
+      },
+      {
+       "w_naginata_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_naginata_walk": "q.ground_speed > 1.0"
+      }
+     ]
+    },
+    "w_naginata_walk": {
+     "animations": [
+      "uc_w_naginata_walk"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_naginata', 'uc:naginata_n0'))"
+      },
+      {
+       "w_naginata_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_naginata_stand": "q.ground_speed < 0.6"
+      }
+     ]
+    },
+    "w_naginata_a": {
+     "animations": [
+      "uc_w_naginata_m5"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_naginata', 'uc:naginata_n0'))"
+      },
+      {
+       "w_naginata_ra": "q.life_time - v.uc_wt >= 0.975"
+      }
+     ]
+    },
+    "w_naginata_ra": {
+     "animations": [
+      "uc_w_naginata_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_naginata', 'uc:naginata_n0'))"
+      },
+      {
+       "w_naginata_b": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_naginata_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_naginata_b": {
+     "animations": [
+      "uc_w_naginata_m3"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_naginata', 'uc:naginata_n0'))"
+      },
+      {
+       "w_naginata_rb": "q.life_time - v.uc_wt >= 0.85"
+      }
+     ]
+    },
+    "w_naginata_rb": {
+     "animations": [
+      "uc_w_naginata_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_naginata', 'uc:naginata_n0'))"
+      },
+      {
+       "w_naginata_a": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_naginata_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_yari_stand": {
+     "animations": [
+      "uc_w_yari_idle"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_yari', 'uc:yari_n0'))"
+      },
+      {
+       "w_yari_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_yari_walk": "q.ground_speed > 1.0"
+      }
+     ]
+    },
+    "w_yari_walk": {
+     "animations": [
+      "uc_w_yari_walk"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_yari', 'uc:yari_n0'))"
+      },
+      {
+       "w_yari_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_yari_stand": "q.ground_speed < 0.6"
+      }
+     ]
+    },
+    "w_yari_a": {
+     "animations": [
+      "uc_w_yari_m1"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_yari', 'uc:yari_n0'))"
+      },
+      {
+       "w_yari_ra": "q.life_time - v.uc_wt >= 0.8"
+      }
+     ]
+    },
+    "w_yari_ra": {
+     "animations": [
+      "uc_w_yari_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_yari', 'uc:yari_n0'))"
+      },
+      {
+       "w_yari_b": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_yari_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_yari_b": {
+     "animations": [
+      "uc_w_yari_m3"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_yari', 'uc:yari_n0'))"
+      },
+      {
+       "w_yari_rb": "q.life_time - v.uc_wt >= 0.8"
+      }
+     ]
+    },
+    "w_yari_rb": {
+     "animations": [
+      "uc_w_yari_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_yari', 'uc:yari_n0'))"
+      },
+      {
+       "w_yari_a": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_yari_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_fang_stand": {
+     "animations": [
+      "uc_w_fang_idle"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_fang', 'uc:dual_blades_n0'))"
+      },
+      {
+       "w_fang_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_fang_walk": "q.ground_speed > 1.0"
+      }
+     ]
+    },
+    "w_fang_walk": {
+     "animations": [
+      "uc_w_fang_walk"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_fang', 'uc:dual_blades_n0'))"
+      },
+      {
+       "w_fang_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_fang_stand": "q.ground_speed < 0.6"
+      }
+     ]
+    },
+    "w_fang_a": {
+     "animations": [
+      "uc_w_fang_m3"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_fang', 'uc:dual_blades_n0'))"
+      },
+      {
+       "w_fang_ra": "q.life_time - v.uc_wt >= 0.725"
+      }
+     ]
+    },
+    "w_fang_ra": {
+     "animations": [
+      "uc_w_fang_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_fang', 'uc:dual_blades_n0'))"
+      },
+      {
+       "w_fang_b": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_fang_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_fang_b": {
+     "animations": [
+      "uc_w_fang_m4"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_fang', 'uc:dual_blades_n0'))"
+      },
+      {
+       "w_fang_rb": "q.life_time - v.uc_wt >= 0.725"
+      }
+     ]
+    },
+    "w_fang_rb": {
+     "animations": [
+      "uc_w_fang_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_fang', 'uc:dual_blades_n0'))"
+      },
+      {
+       "w_fang_a": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_fang_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_kunai_stand": {
+     "animations": [
+      "uc_w_kunai_idle"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_kunai', 'uc:kunai_n0'))"
+      },
+      {
+       "w_kunai_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_kunai_walk": "q.ground_speed > 1.0"
+      }
+     ]
+    },
+    "w_kunai_walk": {
+     "animations": [
+      "uc_w_kunai_walk"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_kunai', 'uc:kunai_n0'))"
+      },
+      {
+       "w_kunai_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_kunai_stand": "q.ground_speed < 0.6"
+      }
+     ]
+    },
+    "w_kunai_a": {
+     "animations": [
+      "uc_w_kunai_m5"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_kunai', 'uc:kunai_n0'))"
+      },
+      {
+       "w_kunai_ra": "q.life_time - v.uc_wt >= 0.85"
+      }
+     ]
+    },
+    "w_kunai_ra": {
+     "animations": [
+      "uc_w_kunai_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_kunai', 'uc:kunai_n0'))"
+      },
+      {
+       "w_kunai_b": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_kunai_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_kunai_b": {
+     "animations": [
+      "uc_w_kunai_m2"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_kunai', 'uc:kunai_n0'))"
+      },
+      {
+       "w_kunai_rb": "q.life_time - v.uc_wt >= 0.7"
+      }
+     ]
+    },
+    "w_kunai_rb": {
+     "animations": [
+      "uc_w_kunai_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_kunai', 'uc:kunai_n0'))"
+      },
+      {
+       "w_kunai_a": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_kunai_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_rondel_stand": {
+     "animations": [
+      "uc_w_rondel_idle"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_rondel', 'uc:rondel_n0'))"
+      },
+      {
+       "w_rondel_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_rondel_walk": "q.ground_speed > 1.0"
+      }
+     ]
+    },
+    "w_rondel_walk": {
+     "animations": [
+      "uc_w_rondel_walk"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_rondel', 'uc:rondel_n0'))"
+      },
+      {
+       "w_rondel_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_rondel_stand": "q.ground_speed < 0.6"
+      }
+     ]
+    },
+    "w_rondel_a": {
+     "animations": [
+      "uc_w_rondel_m5"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_rondel', 'uc:rondel_n0'))"
+      },
+      {
+       "w_rondel_ra": "q.life_time - v.uc_wt >= 0.85"
+      }
+     ]
+    },
+    "w_rondel_ra": {
+     "animations": [
+      "uc_w_rondel_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_rondel', 'uc:rondel_n0'))"
+      },
+      {
+       "w_rondel_b": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_rondel_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_rondel_b": {
+     "animations": [
+      "uc_w_rondel_m2"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_rondel', 'uc:rondel_n0'))"
+      },
+      {
+       "w_rondel_rb": "q.life_time - v.uc_wt >= 0.7"
+      }
+     ]
+    },
+    "w_rondel_rb": {
+     "animations": [
+      "uc_w_rondel_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_rondel', 'uc:rondel_n0'))"
+      },
+      {
+       "w_rondel_a": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_rondel_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_tanto_stand": {
+     "animations": [
+      "uc_w_tanto_idle"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_tanto', 'uc:tanto_n0'))"
+      },
+      {
+       "w_tanto_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_tanto_walk": "q.ground_speed > 1.0"
+      }
+     ]
+    },
+    "w_tanto_walk": {
+     "animations": [
+      "uc_w_tanto_walk"
+     ],
+     "blend_transition": 0.25,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_tanto', 'uc:tanto_n0'))"
+      },
+      {
+       "w_tanto_a": "q.life_time - v.uc_clk < 0.15"
+      },
+      {
+       "w_tanto_stand": "q.ground_speed < 0.6"
+      }
+     ]
+    },
+    "w_tanto_a": {
+     "animations": [
+      "uc_w_tanto_m5"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_tanto', 'uc:tanto_n0'))"
+      },
+      {
+       "w_tanto_ra": "q.life_time - v.uc_wt >= 0.85"
+      }
+     ]
+    },
+    "w_tanto_ra": {
+     "animations": [
+      "uc_w_tanto_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_tanto', 'uc:tanto_n0'))"
+      },
+      {
+       "w_tanto_b": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_tanto_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    },
+    "w_tanto_b": {
+     "animations": [
+      "uc_w_tanto_m2"
+     ],
+     "on_entry": [
+      "v.uc_wt = q.life_time;"
+     ],
+     "blend_transition": 0.15,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_tanto', 'uc:tanto_n0'))"
+      },
+      {
+       "w_tanto_rb": "q.life_time - v.uc_wt >= 0.7"
+      }
+     ]
+    },
+    "w_tanto_rb": {
+     "animations": [
+      "uc_w_tanto_idle"
+     ],
+     "on_entry": [
+      "v.uc_wr = q.life_time;"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!((query.is_in_ui || !query.is_alive) ? 0 : query.is_item_name_any('slot.weapon.mainhand', 0, 'uc:wooden_tanto', 'uc:tanto_n0'))"
+      },
+      {
+       "w_tanto_a": "v.uc_clk > v.uc_wt + 0.1 || v.uc_clk >= v.uc_wr - 0.02"
+      },
+      {
+       "w_tanto_stand": "q.life_time - v.uc_wr > 0.6"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

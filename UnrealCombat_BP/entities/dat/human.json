@@ -1,0 +1,376 @@
+{
+	"format_version": "1.18.0",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "dat:human",
+			"is_spawnable": true,
+			"is_summonable": true,
+			"is_experimental": false
+		},
+		"component_groups": {
+			"despawn": {
+				"minecraft:instant_despawn": {
+					"remove_child_entities": true
+				}
+			},
+			"timer": {
+				"minecraft:type_family": {
+					"family": [
+						"dat_human"
+					]
+				},
+				"minecraft:timer": {
+					"time" : [ 60, 120 ],
+					"time_down_event" : {
+						"event" : "can_pay_tax"
+					},
+					"randomInterval" : true,
+					"looping" : false
+				}
+			},
+			"can_pay_tax": {
+				"minecraft:type_family": {
+					"family": [
+						"dat_human",
+						"can_pay_tax"
+					]
+				}
+			},
+			"recruit": {
+				"minecraft:interact": {
+					"interactions": [
+						{
+							"use_item": true,
+							"add_items": {
+								"table": "loot_tables/dat/contract.json"
+							},
+							"interact_text": "recruit",
+							"on_interact": {
+								"filters": {
+									"all_of": [
+										{
+											"test": "has_equipment",
+											"subject": "other",
+											"operator": "equals",
+											"value": "dat:contract1"
+										},
+										{
+											"test": "is_family",
+											"subject": "other",
+											"value": "player"
+										}
+									]
+								},
+								"event": "despawn",
+								"target": "self"
+							}
+						}
+					]
+				}
+			},
+			"humman1": {
+				"minecraft:mark_variant": {
+					"value": 0
+				}
+			},
+			"humman2": {
+				"minecraft:mark_variant": {
+					"value": 1
+				}
+			},
+			"humman3": {
+				"minecraft:mark_variant": {
+					"value": 2
+				}
+			},
+			"humman4": {
+				"minecraft:mark_variant": {
+					"value": 3
+				}
+			},
+			"humman5": {
+				"minecraft:mark_variant": {
+					"value": 4
+				}
+			},
+			"humman6": {
+				"minecraft:mark_variant": {
+					"value": 5
+				}
+			}
+		},
+		"components": {
+			"minecraft:behavior.tempt": {
+				"priority": 4,
+				"items": [
+					"minecraft:diamond"
+				],
+				"speed_multiplier": 1
+			},
+			"minecraft:is_hidden_when_invisible": {},
+			"minecraft:collision_box": {
+				"width": 0.6,
+				"height": 1.9
+			},
+			"minecraft:type_family": {
+				"family": [
+					"dat_human"
+				]
+			},
+			"minecraft:conditional_bandwidth_optimization": {},
+			"minecraft:experience_reward": {
+				"on_death": "query.last_hit_by_player ? 10 : 0"
+			},
+			"minecraft:breathable": {
+				"total_supply": 15,
+				"suffocate_time": 0
+			},
+			"minecraft:health": {
+				"value": 20,
+				"max": 20
+			},
+			"minecraft:hurt_on_condition": {
+				"damage_conditions": [
+					{
+						"filters": {
+							"test": "in_lava",
+							"subject": "self",
+							"operator": "==",
+							"value": true
+						},
+						"cause": "lava",
+						"damage_per_tick": 4
+					}
+				]
+			},
+			"minecraft:movement": {
+				"value": 0.30
+			},
+			"minecraft:navigation.walk": {
+				"can_path_over_water": true,
+				"can_open_doors": true,
+				"avoid_water": true
+			},
+			"minecraft:annotation.open_door": {},
+			"minecraft:movement.basic": {},
+			"minecraft:jump.static": {},
+			"minecraft:nameable": {},
+			"minecraft:behavior.look_at_player": {
+				"priority": 8,
+				"look_distance": 8
+			},
+			"minecraft:behavior.random_look_around": {
+				"priority": 9
+			},
+			"minecraft:behavior.random_stroll": {
+				"priority": 8,
+				"speed_multiplier": 1
+			},
+			"minecraft:preferred_path": {
+				"max_fall_blocks": 1,
+				"jump_cost": 5,
+				"default_block_cost": 1.5,
+				"preferred_path_blocks": [
+					{
+						"cost": 0,
+						"blocks": [
+							"grass_path"
+						]
+					},
+					{
+						"cost": 1,
+						"blocks": [
+							"cobblestone",
+							"stone",
+							"stonebrick",
+							"sandstone",
+							"mossy_cobblestone",
+							"stone_slab",
+							"stone_slab2",
+							"stone_slab3",
+							"stone_slab4",
+							"double_stone_slab",
+							"double_stone_slab2",
+							"double_stone_slab3",
+							"double_stone_slab4",
+							"wooden_slab",
+							"double_wooden_slab",
+							"planks",
+							"brick_block",
+							"nether_brick",
+							"red_nether_brick",
+							"end_bricks",
+							"red_sandstone",
+							"stained_glass",
+							"glass",
+							"glowstone",
+							"prismarine",
+							"emerald_block",
+							"diamond_block",
+							"lapis_block",
+							"gold_block",
+							"redstone_block",
+							"purple_glazed_terracotta",
+							"white_glazed_terracotta",
+							"orange_glazed_terracotta",
+							"magenta_glazed_terracotta",
+							"light_blue_glazed_terracotta",
+							"yellow_glazed_terracotta",
+							"lime_glazed_terracotta",
+							"pink_glazed_terracotta",
+							"gray_glazed_terracotta",
+							"silver_glazed_terracotta",
+							"cyan_glazed_terracotta",
+							"blue_glazed_terracotta",
+							"brown_glazed_terracotta",
+							"green_glazed_terracotta",
+							"red_glazed_terracotta",
+							"black_glazed_terracotta"
+						]
+					},
+					{
+						"cost": 50,
+						"blocks": [
+							"bed",
+							"lectern",
+							"composter",
+							"grindstone",
+							"blast_furnace",
+							"smoker",
+							"fletching_table",
+							"cartography_table",
+							"brewing_stand",
+							"smithing_table",
+							"cauldron",
+							"barrel",
+							"loom",
+							"stonecutter"
+						]
+					}
+				]
+			},
+			"minecraft:physics": {},
+			"minecraft:pushable": {
+				"is_pushable": true,
+				"is_pushable_by_piston": true
+			},
+			"minecraft:follow_range": {
+				"value": 64
+			},
+			"minecraft:behavior.float": {
+				"priority": 0
+			},
+			"minecraft:behavior.move_to_land": {
+				"priority": 5,
+				"goal_radius": 0.5,
+				"search_range": 16,
+				"search_height": 5,
+				"speed_multiplier": 1
+			},
+			"minecraft:behavior.hurt_by_target": {}
+		},
+		"events": {
+			"pay_tax": {
+				"queue_command": {
+					"command": [
+						"execute as @e[type=dat:signboard,family=treasury,r=60,c=1] at @s run summon dat:pay_tax ~~2~",
+						"event entity @s timer"
+					]
+				}
+			},
+			"despawn": {
+				"add": {
+					"component_groups": [
+						"despawn"
+					]
+				}
+			},
+			"can_pay_tax": {
+				"add": {
+					"component_groups": [
+						"can_pay_tax"
+					]
+				},
+				"remove": {
+					"component_groups": [
+						"timer"
+					]
+				}
+			},
+			"timer": {
+				"remove": {
+					"component_groups": [
+						"can_pay_tax"
+					]
+				},
+				"add": {
+					"component_groups": [
+						"timer"
+					]
+				}
+			},
+			"minecraft:entity_spawned": {
+				"randomize": [
+					{
+						"weight": 10,
+						"add": {
+							"component_groups": [
+								"humman1",
+								"recruit",
+								"can_pay_tax"
+							]
+						}
+					},
+					{
+						"weight": 10,
+						"add": {
+							"component_groups": [
+								"humman2",
+								"recruit",
+								"can_pay_tax"
+							]
+						}
+					},
+					{
+						"weight": 10,
+						"add": {
+							"component_groups": [
+								"humman3",
+								"recruit",
+								"can_pay_tax"
+							]
+						}
+					},
+					{
+						"weight": 10,
+						"add": {
+							"component_groups": [
+								"humman4",
+								"recruit",
+								"can_pay_tax"
+							]
+						}
+					},
+					{
+						"weight": 10,
+						"add": {
+							"component_groups": [
+								"humman5",
+								"can_pay_tax"
+							]
+						}
+					},
+					{
+						"weight": 10,
+						"add": {
+							"component_groups": [
+								"humman6",
+								"can_pay_tax"
+							]
+						}
+					}
+				]
+			}
+		}
+	}
+}

@@ -1,0 +1,668 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.uc.court.none": {
+   "animation_length": 0.05,
+   "bones": {
+    "head": {
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "animation.uc.court.throne": {
+   "animation_length": 4.0,
+   "loop": true,
+   "bones": {
+    "root": {
+     "position": [
+      0,
+      -10,
+      0
+     ]
+    },
+    "rightLeg": {
+     "rotation": [
+      -84,
+      6,
+      0
+     ]
+    },
+    "leftLeg": {
+     "rotation": [
+      -84,
+      -6,
+      0
+     ]
+    },
+    "rightArm": {
+     "rotation": [
+      -36,
+      0,
+      6
+     ]
+    },
+    "leftArm": {
+     "rotation": [
+      -36,
+      0,
+      -6
+     ]
+    },
+    "head": {
+     "rotation": {
+      "0": [
+       -5,
+       0,
+       0
+      ],
+      "2": [
+       -3,
+       8,
+       0
+      ],
+      "4": [
+       -5,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "animation.uc.court.serve": {
+   "animation_length": 3.0,
+   "loop": true,
+   "bones": {
+    "rightArm": {
+     "rotation": [
+      -64,
+      14,
+      0
+     ]
+    },
+    "leftArm": {
+     "rotation": [
+      -64,
+      -14,
+      0
+     ]
+    },
+    "body": {
+     "rotation": [
+      6,
+      0,
+      0
+     ]
+    },
+    "head": {
+     "rotation": {
+      "0": [
+       10,
+       0,
+       0
+      ],
+      "1.5": [
+       6,
+       0,
+       0
+      ],
+      "3": [
+       10,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "animation.uc.court.attend": {
+   "animation_length": 4.0,
+   "loop": true,
+   "bones": {
+    "rightArm": {
+     "rotation": [
+      6,
+      0,
+      4
+     ]
+    },
+    "leftArm": {
+     "rotation": [
+      6,
+      0,
+      -4
+     ]
+    },
+    "head": {
+     "rotation": {
+      "0": [
+       -3,
+       0,
+       0
+      ],
+      "2": [
+       -3,
+       14,
+       0
+      ],
+      "4": [
+       -3,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "animation.uc.court.read": {
+   "animation_length": 4.0,
+   "loop": true,
+   "bones": {
+    "rightArm": {
+     "rotation": [
+      -52,
+      22,
+      0
+     ]
+    },
+    "leftArm": {
+     "rotation": [
+      -52,
+      -22,
+      0
+     ]
+    },
+    "head": {
+     "rotation": {
+      "0": [
+       24,
+       0,
+       0
+      ],
+      "2": [
+       26,
+       4,
+       0
+      ],
+      "4": [
+       24,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "animation.uc.court.tend": {
+   "animation_length": 2.4,
+   "loop": true,
+   "bones": {
+    "root": {
+     "position": [
+      0,
+      -4,
+      0
+     ]
+    },
+    "rightLeg": {
+     "rotation": [
+      -50,
+      0,
+      0
+     ]
+    },
+    "leftLeg": {
+     "rotation": [
+      20,
+      0,
+      0
+     ]
+    },
+    "body": {
+     "rotation": [
+      26,
+      0,
+      0
+     ]
+    },
+    "head": {
+     "rotation": [
+      24,
+      0,
+      0
+     ]
+    },
+    "rightArm": {
+     "rotation": {
+      "0": [
+       -60,
+       0,
+       0
+      ],
+      "1.2": [
+       -40,
+       0,
+       10
+      ],
+      "2.4": [
+       -60,
+       0,
+       0
+      ]
+     }
+    },
+    "leftArm": {
+     "rotation": {
+      "0": [
+       -40,
+       0,
+       0
+      ],
+      "1.2": [
+       -58,
+       0,
+       -8
+      ],
+      "2.4": [
+       -40,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "animation.uc.court.draw": {
+   "animation_length": 1.4,
+   "bones": {
+    "npc_bow": {
+     "rotation": {
+      "0": [
+       0,
+       0,
+       0
+      ],
+      "0.4": [
+       "-this",
+       0,
+       0
+      ],
+      "1.4": [
+       "-this",
+       0,
+       0
+      ]
+     }
+    },
+    "leftArm": {
+     "rotation": {
+      "0": [
+       -20,
+       0,
+       0
+      ],
+      "0.4": [
+       -90,
+       12,
+       0
+      ],
+      "1.4": [
+       -90,
+       12,
+       0
+      ]
+     }
+    },
+    "rightArm": {
+     "rotation": {
+      "0": [
+       -20,
+       0,
+       0
+      ],
+      "0.4": [
+       -90,
+       -6,
+       0
+      ],
+      "1.1": [
+       -88,
+       -34,
+       0
+      ],
+      "1.2": [
+       -80,
+       -20,
+       0
+      ],
+      "1.4": [
+       -60,
+       -10,
+       0
+      ]
+     }
+    },
+    "head": {
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    },
+    "body": {
+     "rotation": [
+      0,
+      -14,
+      0
+     ]
+    }
+   }
+  },
+  "animation.uc.court.spar_guard": {
+   "animation_length": 2.0,
+   "loop": true,
+   "bones": {
+    "rightArm": {
+     "rotation": [
+      -40,
+      10,
+      0
+     ]
+    },
+    "leftArm": {
+     "rotation": [
+      -30,
+      -10,
+      0
+     ]
+    },
+    "body": {
+     "rotation": [
+      4,
+      0,
+      0
+     ]
+    },
+    "rightLeg": {
+     "rotation": [
+      -12,
+      0,
+      0
+     ]
+    },
+    "leftLeg": {
+     "rotation": [
+      10,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "animation.uc.court.tai_jab": {
+   "animation_length": 0.64,
+   "bones": {
+    "rightArm": {
+     "rotation": {
+      "0": [
+       -30,
+       0,
+       0
+      ],
+      "0.12": [
+       -90,
+       -10,
+       0
+      ],
+      "0.3": [
+       -90,
+       -10,
+       0
+      ],
+      "0.64": [
+       -30,
+       0,
+       0
+      ]
+     }
+    },
+    "leftArm": {
+     "rotation": [
+      -60,
+      20,
+      0
+     ]
+    },
+    "body": {
+     "rotation": {
+      "0": [
+       0,
+       0,
+       0
+      ],
+      "0.12": [
+       0,
+       -14,
+       0
+      ],
+      "0.64": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "animation.uc.court.tai_cross": {
+   "animation_length": 0.64,
+   "bones": {
+    "leftArm": {
+     "rotation": {
+      "0": [
+       -40,
+       0,
+       0
+      ],
+      "0.14": [
+       -92,
+       12,
+       0
+      ],
+      "0.3": [
+       -92,
+       12,
+       0
+      ],
+      "0.64": [
+       -40,
+       0,
+       0
+      ]
+     }
+    },
+    "rightArm": {
+     "rotation": [
+      -60,
+      -20,
+      0
+     ]
+    },
+    "body": {
+     "rotation": {
+      "0": [
+       0,
+       0,
+       0
+      ],
+      "0.14": [
+       0,
+       18,
+       0
+      ],
+      "0.64": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "animation.uc.court.tai_kick": {
+   "animation_length": 0.84,
+   "bones": {
+    "rightLeg": {
+     "rotation": {
+      "0": [
+       0,
+       0,
+       0
+      ],
+      "0.2": [
+       -40,
+       0,
+       -30
+      ],
+      "0.34": [
+       -80,
+       0,
+       -70
+      ],
+      "0.5": [
+       -80,
+       0,
+       -70
+      ],
+      "0.84": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "body": {
+     "rotation": {
+      "0": [
+       0,
+       0,
+       0
+      ],
+      "0.34": [
+       0,
+       -40,
+       22
+      ],
+      "0.84": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "rightArm": {
+     "rotation": [
+      -30,
+      0,
+      30
+     ]
+    },
+    "leftArm": {
+     "rotation": [
+      -50,
+      0,
+      -20
+     ]
+    }
+   }
+  },
+  "animation.uc.court.tai_palm": {
+   "animation_length": 0.64,
+   "bones": {
+    "rightArm": {
+     "rotation": {
+      "0": [
+       -20,
+       0,
+       0
+      ],
+      "0.1": [
+       -50,
+       0,
+       20
+      ],
+      "0.22": [
+       -95,
+       0,
+       0
+      ],
+      "0.36": [
+       -95,
+       0,
+       0
+      ],
+      "0.64": [
+       -20,
+       0,
+       0
+      ]
+     }
+    },
+    "leftArm": {
+     "rotation": [
+      -40,
+      30,
+      0
+     ]
+    },
+    "body": {
+     "rotation": {
+      "0": [
+       0,
+       0,
+       0
+      ],
+      "0.22": [
+       8,
+       -10,
+       0
+      ],
+      "0.64": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "animation.uc.court.stuck": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "position": [
+      "6",
+      "q.property('uc:sink') - 22",
+      "-10"
+     ],
+     "rotation": [
+      0,
+      0,
+      "q.property('uc:tilt')"
+     ]
+    },
+    "rightArm": {
+     "rotation": [
+      90,
+      0,
+      0
+     ]
+    }
+   }
+  }
+ }
+}

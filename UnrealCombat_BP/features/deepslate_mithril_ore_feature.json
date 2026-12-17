@@ -1,0 +1,17 @@
+{
+ "format_version": "1.13.0",
+ "minecraft:ore_feature": {
+  "description": {
+   "identifier": "sc:deepslate_mithril_ore_feature"
+  },
+  "count": 4,
+  "replace_rules": [
+   {
+    "places_block": "sc:deepslate_mithril_ore",
+    "may_replace": [
+     "minecraft:deepslate"
+    ]
+   }
+  ]
+ }
+}

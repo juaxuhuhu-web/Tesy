@@ -1,0 +1,34 @@
+{
+ "format_version": "1.21.0",
+ "minecraft:block": {
+  "description": {
+   "identifier": "fc:fc_bandit_dummy",
+   "is_experimental": false,
+   "menu_category": {
+    "category": "none",
+    "is_hidden_in_commands": true
+   }
+  },
+  "components": {
+   "minecraft:custom_components": [
+    "fc:structure_dummy_logic"
+   ],
+   "minecraft:tick": {
+    "interval_range": [
+     20,
+     60
+    ],
+    "looping": true
+   },
+   "minecraft:map_color": "#ffffff",
+   "tag:stone": {},
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 2.9
+   },
+   "minecraft:destructible_by_explosion": {
+    "explosion_resistance": 1
+   }
+  },
+  "events": {}
+ }
+}

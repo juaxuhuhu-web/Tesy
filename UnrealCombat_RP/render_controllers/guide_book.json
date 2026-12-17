@@ -1,0 +1,32 @@
+{
+    "format_version": "1.10.0",
+    "render_controllers": {
+        "controller.render.lua_ma.guide_book": {
+            "geometry": "Geometry.default",
+            "materials": [
+                {
+                    "*": "Material.default"
+                }
+            ],
+            "textures": [
+                "Array.textures[q.property('lua_ma:pages')]"
+            ],
+            "arrays": {
+                "textures": {
+                    "Array.textures": [
+                        "Texture.page1",
+                        "Texture.page2",
+                        "Texture.page3",
+                        "Texture.page4",
+                        "Texture.page5",
+                        "Texture.page6",
+                        "Texture.page7",
+                        "Texture.page8",
+                        "Texture.page9",
+                        "Texture.page10"
+                    ]
+                }
+            }
+        }
+    }
+}

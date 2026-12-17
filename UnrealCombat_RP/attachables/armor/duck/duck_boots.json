@@ -1,0 +1,28 @@
+{
+ "format_version": "1.8.0",
+ "minecraft:attachable": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_duck_boots",
+   "materials": {
+    "default": "armor",
+    "enchanted": "armor_enchanted"
+   },
+   "textures": {
+    "default": "textures/lua/ma/models/armor/duck_armor",
+    "enchanted": "textures/misc/enchanted_actor_glint"
+   },
+   "geometry": {
+    "default": "geometry.lua_ma.duck_boots"
+   },
+   "scripts": {
+    "parent_setup": "variable.boot_layer_visible = 0.0;",
+    "pre_animation": [
+     "v.is_first_person = c.is_first_person;"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.armor"
+   ]
+  }
+ }
+}

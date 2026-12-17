@@ -1,0 +1,26 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shapeless": {
+  "description": {
+   "identifier": "uc:carp_castle_stone"
+  },
+  "tags": [
+   "uc_carpenter"
+  ],
+  "ingredients": [
+   {
+    "item": "minecraft:cobblestone",
+    "count": 4
+   }
+  ],
+  "unlock": [
+   {
+    "item": "minecraft:cobblestone"
+   }
+  ],
+  "result": {
+   "item": "uc:castle_stone",
+   "count": 4
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "format_version": "1.21.132",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "cc_mse25:underground_rules",
+      "places_feature": "cc_mse25:cc/mse25/a_structures_underground/random_underground"
+    },
+    "conditions": {
+      "placement_pass": "after_underground_pass",
+      "minecraft:biome_filter": {
+        "all_of": [
+          {
+            "test": "has_biome_tag",
+            "operator": "!=",
+            "value": "nether"
+          }
+        ]
+      }
+    },
+    "distribution": {
+      "iterations": 1,
+      "x": {
+        "distribution": "fixed_grid",
+        "extent": [0, 15]
+      },
+      "z": {
+        "distribution": "fixed_grid",
+        "extent": [0, 15]
+      },
+      "y": {
+        "distribution": "uniform",
+        "extent": [-30, 10]
+      },
+      "scatter_chance": {
+        "numerator": 1,
+        "denominator": 30
+      }
+    }
+  }
+}

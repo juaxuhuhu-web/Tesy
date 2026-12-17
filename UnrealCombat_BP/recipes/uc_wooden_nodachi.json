@@ -1,0 +1,53 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:wooden_nodachi"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "  P",
+   " P ",
+   "SP "
+  ],
+  "key": {
+   "P": {
+    "tag": "minecraft:planks"
+   },
+   "S": {
+    "item": "minecraft:stick"
+   }
+  },
+  "unlock": [
+   {
+    "item": "uc:nodachi"
+   },
+   {
+    "item": "uc:nodachi_crimson"
+   },
+   {
+    "item": "uc:nodachi_golden"
+   },
+   {
+    "item": "uc:nodachi_obsidian"
+   },
+   {
+    "item": "uc:nodachi_sheathed"
+   },
+   {
+    "item": "uc:nodachi_golden_sheathed"
+   },
+   {
+    "item": "uc:nodachi_crimson_sheathed"
+   },
+   {
+    "item": "uc:nodachi_obsidian_sheathed"
+   }
+  ],
+  "result": {
+   "item": "uc:wooden_nodachi"
+  }
+ }
+}

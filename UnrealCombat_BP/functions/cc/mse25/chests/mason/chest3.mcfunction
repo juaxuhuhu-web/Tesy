@@ -1,0 +1,1 @@
+structure load "cc_mse25/chests/mason/chest3" ~ ~-1 ~

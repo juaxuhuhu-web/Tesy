@@ -1,0 +1,31 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "uc:thrown_kunai",
+   "materials": {
+    "default": "snowball"
+   },
+   "textures": {
+    "default": "textures/items/uc_mw_kunai"
+   },
+   "geometry": {
+    "default": "geometry.item_sprite"
+   },
+   "render_controllers": [
+    "controller.render.item_sprite"
+   ],
+   "animations": {
+    "flying": "animation.actor.billboard"
+   },
+   "scripts": {
+    "animate": [
+     "flying"
+    ],
+    "initialize": [
+     "variable.is_first_person = 0.0;"
+    ]
+   }
+  }
+ }
+}

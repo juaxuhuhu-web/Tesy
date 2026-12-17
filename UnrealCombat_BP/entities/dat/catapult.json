@@ -1,0 +1,560 @@
+{
+	"format_version": "1.18",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "dat:catapult",
+			"is_spawnable": true,
+			"is_summonable": true,
+			"is_experimental": false,
+			"scripts": {
+				"animate": [ 
+					"sound"
+				]
+			},
+			"animations": {
+				"sound": "controller.animation.siege_sound"
+			}
+		},
+		"component_groups": {
+			"shooting":{
+				"minecraft:timer":{
+					"looping": false,
+					"randomInterval": false,
+					"time": 10.5,
+					"time_down_event": {
+						"event": "reload",
+						"target": "self"
+					}
+				},
+				"minecraft:spawn_entity": {
+					"entities": {
+						"min_wait_time": 10.0,
+						"max_wait_time": 10.2,
+						"single_use": true,
+						"spawn_entity": "dat:catapult_bullet",
+						"num_to_spawn": 1
+					}
+				}
+			},
+			"can_shoot":{
+				"minecraft:behavior.ranged_attack": {
+					"attack_interval_min":10,
+					"attack_interval_max": 10.2,
+					"attack_radius": 50,
+					"burst_shots": 1,
+					"burst_interval": 2
+				}
+			},
+			"none": {
+				"minecraft:input_ground_controlled":{},
+				"minecraft:interact": {
+					"interactions": [
+						{
+							"interact_text": "Click",
+							"on_interact": {
+								"filters": {
+									"all_of": [
+										{
+											"test": "has_tag",
+											"subject": "player",
+											"operator": "==",
+											"value": "rus1"
+										},
+										{
+											"test": "is_family",
+											"subject": "other",
+											"value": "player"
+										},
+										{
+											"test": "has_equipment",
+											"subject": "player",
+											"operator": "equals",
+											"value": "dat:red1_flag"
+										}
+									]
+								},
+								"event": "rus1",
+								"target": "self"
+							}
+						},
+						{
+							"interact_text": "Click",
+							"on_interact": {
+								"filters": {
+									"all_of": [
+										{
+											"test": "has_tag",
+											"subject": "player",
+											"operator": "==",
+											"value": "ger1"
+										},
+										{
+											"test": "is_family",
+											"subject": "other",
+											"value": "player"
+										},
+										{
+											"test": "has_equipment",
+											"subject": "player",
+											"operator": "equals",
+											"value": "dat:white1_flag"
+										}
+									]
+								},
+								"event": "ger1",
+								"target": "self"
+							}
+						},
+						{
+							"interact_text": "§3Fire",
+							"on_interact": {
+								"filters": {
+									"all_of": [
+										{
+											"test": "has_equipment",
+											"subject": "player",
+											"operator": "equals",
+											"value": "minecraft:cobblestone"
+										},
+										{
+											"test": "is_riding",
+											"subject": "player",
+											"operator": "equals",
+											"value": true
+										},
+										{
+											"test": "is_family",
+											"subject": "other",
+											"value": "player"
+										}
+									]
+								},
+								"event": "shoot",
+								"target": "self"
+							},
+							"cooldown": 26.5,
+							"use_item": true
+						},
+						{
+							"add_items": {
+								"table": "loot_tables/dat/siege_weapon/catapult.json"
+							},
+							"interact_text": "Take",
+							"on_interact": {
+								"filters": {
+									"all_of": [
+										{
+											"test": "is_family",
+											"subject": "other",
+											"value": "player"
+										},
+										{
+											"test": "is_sneaking",
+											"subject": "other",
+											"value": true
+										}
+									]
+								},
+								"event": "despawn",
+								"target": "self"
+							}
+						}
+					]
+				},
+				"minecraft:rideable": {
+					"pull_in_entities": false,
+					"crouching_skip_interact": true,
+					"rider_can_interact": true,
+					"family_types": [
+						"player"
+					],
+					"seat_count": 1,
+					"seats": {
+						"position": [
+							0.5,
+							0.3,
+							-1.3
+						]
+					}
+				},
+				"minecraft:mark_variant": {
+					"value": 0
+				}
+			},
+			"rus1": {
+				"minecraft:environment_sensor": {
+					"triggers": [
+						{
+							"filters": {
+								"all_of": [
+									{
+										"test": "rider_count",
+										"subject": "self",
+										"operator": "==",
+										"value": 0
+									}
+								]
+							},
+							"event": "none",
+							"target": "self"
+						}
+					]
+				},
+				"minecraft:target_nearby_sensor": {
+					"inside_range": 5,
+					"outside_range": 6,
+					"on_inside_range": {
+						"event": "remove_shoot",
+						"target": "self"
+					},
+					"on_outside_range": {
+						"event": "can_shoot",
+						"target": "self"
+					}
+				},
+				"minecraft:behavior.nearest_attackable_target": {
+					"priority": 1,
+					"must_see": true,
+					"reselect_targets": true,
+					"entity_types": [
+						{
+							"filters": {
+								"all_of": [
+									{
+										"test": "is_family",
+										"subject": "other",
+										"value": "player"
+									},
+									{
+										"test": "has_tag",
+										"subject": "other",
+										"operator": "!=",
+										"value": "rus1"
+									}
+								]
+							},
+							"max_dist": 64
+						},
+						{
+							"filters": {
+								"all_of": [
+									{
+										"test": "is_family",
+										"subject": "other",
+										"value": "dat_soldier"
+									},
+									{
+										"test": "is_family",
+										"subject": "other",
+										"operator": "!=",
+										"value": "rus1"
+									}
+								]
+							},
+							"max_dist": 64
+						}
+					]
+				},
+				"minecraft:addrider": {
+					"entity_type": "dat:rus1_mechanic"
+				},
+				"minecraft:rideable": {
+					"pull_in_entities": false,
+					"crouching_skip_interact": true,
+					"rider_can_interact": true,
+					"family_types": [
+						"rus1_mechanic"
+					],
+					"seat_count": 1,
+					"seats": {
+						"position": [
+							0.5,
+							0.3,
+							-1.3
+						]
+					}
+				},
+				"minecraft:mark_variant": {
+					"value": 1
+				}
+			},
+			"ger1": {
+				"minecraft:environment_sensor": {
+					"triggers": [
+						{
+							"filters": {
+								"all_of": [
+									{
+										"test": "rider_count",
+										"subject": "self",
+										"operator": "==",
+										"value": 0
+									}
+								]
+							},
+							"event": "none",
+							"target": "self"
+						}
+					]
+				},
+				"minecraft:target_nearby_sensor": {
+					"inside_range": 5,
+					"outside_range": 6,
+					"on_inside_range": {
+						"event": "remove_shoot",
+						"target": "self"
+					},
+					"on_outside_range": {
+						"event": "can_shoot",
+						"target": "self"
+					}
+				},
+				"minecraft:behavior.nearest_attackable_target": {
+					"priority": 1,
+					"must_see": true,
+					"reselect_targets": true,
+					"entity_types": [
+						{
+							"filters": {
+								"all_of": [
+									{
+										"test": "is_family",
+										"subject": "other",
+										"value": "player"
+									},
+									{
+										"test": "has_tag",
+										"subject": "other",
+										"operator": "!=",
+										"value": "ger1"
+									}
+								]
+							},
+							"max_dist": 64
+						},
+						{
+							"filters": {
+								"all_of": [
+									{
+										"test": "is_family",
+										"subject": "other",
+										"value": "dat_soldier"
+									},
+									{
+										"test": "is_family",
+										"subject": "other",
+										"operator": "!=",
+										"value": "ger1"
+									}
+								]
+							},
+							"max_dist": 64
+						}
+					]
+				},
+				"minecraft:addrider": {
+					"entity_type": "dat:ger1_mechanic"
+				},
+				"minecraft:rideable": {
+					"pull_in_entities": false,
+					"crouching_skip_interact": true,
+					"rider_can_interact": true,
+					"family_types": [
+						"ger1_mechanic"
+					],
+					"seat_count": 1,
+					"seats": {
+						"position": [
+							0.5,
+							0.3,
+							-1.3
+						]
+					}
+				},
+				"minecraft:mark_variant": {
+					"value": 2
+				}
+			},
+			"despawn": {
+				"minecraft:instant_despawn": {}
+			}
+		},
+		"components": {
+			"minecraft:navigation.generic": {
+				"can_sink": false
+			},
+			"minecraft:tick_world":{
+				"never_despawn": true
+			},
+			"minecraft:is_baby": {},
+			"minecraft:leashable": {
+				"soft_distance": 4.0,
+				"hard_distance": 6.0,
+				"max_distance": 10.0,
+				"on_leash": {
+					"event": "minecraft:on_leash",
+					"target": "self"
+				},
+				"on_unleash": {
+					"event": "minecraft:on_unleash",
+					"target": "self"
+				}
+			},
+			"minecraft:equipment": {
+				"table": "loot_tables/dat/crossbow.json"
+			},
+			"minecraft:shooter": {
+				"def": "dat:catapult_bullet"
+			},
+			"minecraft:type_family": {
+				"family": [
+					"catapult"
+				]
+			},
+			"minecraft:behavior.charge_held_item": {
+				"items": [
+					"minecraft:arrow"
+				]
+			},
+			"minecraft:movement": {
+				"value": 0
+			},
+			"minecraft:jump.static": {},
+			"minecraft:knockback_resistance": {
+				"value": 2
+			},
+			"minecraft:follow_range": {
+				"value": 128
+			},
+			"minecraft:jump.static": {},
+			"minecraft:navigation.walk": {
+				"can_path_over_water": true,
+				"avoid_water": true
+			},
+			"minecraft:movement.basic": {
+				"max_turn": 20.0
+			},
+			"minecraft:collision_box": {
+				"width": 2,
+				"height": 3
+			},
+			"minecraft:health": {
+				"value": 300,
+				"max": 300
+			},
+			"minecraft:persistent": {},
+			"minecraft:physics": {
+				"has_gravity": true,
+				"has_collision": true
+			},
+			"minecraft:pushable": {
+				"is_pushable": false,
+				"is_pushable_by_piston": false
+			},
+			"minecraft:fire_immune": false,
+			"minecraft:breathable": {
+				"breathes_solids": true,
+				"breathes_water": true,
+				"breathes_lava": false
+			},
+			"minecraft:tick_world": {
+				"never_despawn": true
+			}
+		},
+		"events": {
+			"despawn": {
+				"add": {
+					"component_groups": [
+						"despawn"
+					]
+				}
+			},
+			"minecraft:entity_spawned": {
+				"add": {
+					"component_groups": [
+						"none"
+					]
+				}
+			},
+			"can_shoot": {
+				"add": {
+					"component_groups": [
+						"can_shoot"
+					]
+				}
+			},
+			"remove_shoot": {
+				"remove": {
+					"component_groups": [
+						"can_shoot"
+					]
+				}
+			},
+			"shooting": {
+				"add": {
+					"component_groups": [
+						"shooting"
+					]
+				}
+			},
+			"reload": {
+				"remove": {
+					"component_groups": [
+						"shooting"
+					]
+				}
+			},
+			"shoot": {
+				"queue_command": {
+					"command": [
+						"event entity @s shooting",
+						"playanimation @s animation.catapult.shoot",
+						"playsound siege.catapult_shooting @a[r=8]"
+					]
+				}
+			},
+			"none": {
+				"add": {
+					"component_groups": [
+						"none"
+					]
+				},
+				"remove": {
+					"component_groups": [
+						"ger1",
+						"rus1",
+						"can_shoot"
+					]
+				}
+			},
+			"rus1": {
+				"add": {
+					"component_groups": [
+						"rus1",
+						"can_shoot"
+					]
+				},
+				"remove": {
+					"component_groups": [
+						"ger1",
+						"none"
+					]
+				}
+			},
+			"ger1": {
+				"add": {
+					"component_groups": [
+						"ger1",
+						"can_shoot"
+					]
+				},
+				"remove": {
+					"component_groups": [
+						"rus1",
+						"none"
+					]
+				}
+			}
+		}
+	}
+}

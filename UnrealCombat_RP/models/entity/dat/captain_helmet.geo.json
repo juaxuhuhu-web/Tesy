@@ -1,0 +1,91 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.captain_helmet",
+				"texture_width": 32,
+				"texture_height": 32,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "root",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "waist",
+					"parent": "root",
+					"pivot": [0, 12, 0]
+				},
+				{
+					"name": "body",
+					"parent": "waist",
+					"pivot": [0, 24, 0]
+				},
+				{
+					"name": "head",
+					"parent": "body",
+					"pivot": [0, 24, 0]
+				},
+				{
+					"name": "hat",
+					"parent": "head",
+					"pivot": [0, 24, 0]
+				},
+				{
+					"name": "armor",
+					"parent": "hat",
+					"pivot": [0, 23.6, 0]
+				},
+				{
+					"name": "Helmet",
+					"parent": "armor",
+					"pivot": [-4, 32, -4],
+					"cubes": [
+						{"origin": [-4.2, 24.95, -3.2], "size": [8.4, 7.2, 7.2], "inflate": 1, "uv": [0, 0]},
+						{"origin": [-4, 24.95, -3.8], "size": [8, 7, 1.2], "inflate": 0.97, "uv": [0, 14]}
+					]
+				},
+				{
+					"name": "bone",
+					"parent": "armor",
+					"pivot": [-4, 32, -4],
+					"rotation": [-41.74, -39.13, 0],
+					"cubes": [
+						{"origin": [-3.6, 26.35, -6.6], "size": [7, 5, 0], "uv": [18, 20]}
+					]
+				},
+				{
+					"name": "bone4",
+					"parent": "armor",
+					"pivot": [-4, 32, -4],
+					"rotation": [39.13, 39.13, 0],
+					"cubes": [
+						{"origin": [-4.95, 24.25, -6.9], "size": [7, 6, 0], "uv": [18, 14]}
+					]
+				},
+				{
+					"name": "bone2",
+					"parent": "armor",
+					"pivot": [-4, 32, -4],
+					"rotation": [-41.74, 36.52, 0],
+					"cubes": [
+						{"origin": [-5.1, 29.6, -2.9], "size": [7, 5, 0], "uv": [18, 20], "mirror": true}
+					]
+				},
+				{
+					"name": "bone3",
+					"parent": "armor",
+					"pivot": [-4, 32, -4],
+					"rotation": [39.13, -39.13, 0],
+					"cubes": [
+						{"origin": [-3.85, 27.5, -10.9], "size": [7, 6, 0], "uv": [18, 14], "mirror": true}
+					]
+				}
+			]
+		}
+	]
+}

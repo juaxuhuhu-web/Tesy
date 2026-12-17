@@ -1,0 +1,25 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shapeless": {
+  "description": {
+   "identifier": "uc:copper_from_silver"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "ingredients": [
+   {
+    "item": "uc:silver_coin"
+   }
+  ],
+  "unlock": [
+   {
+    "item": "uc:silver_coin"
+   }
+  ],
+  "result": {
+   "item": "uc:copper_coin",
+   "count": 9
+  }
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "pools": [
+  {
+   "rolls": {
+    "min": 1,
+    "max": 5
+   },
+   "entries": [
+    {
+     "type": "item",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ],
+     "name": "minecraft:iron_ingot"
+    },
+    {
+     "type": "item",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ],
+     "name": "minecraft:bread"
+    },
+    {
+     "type": "item",
+     "name": "minecraft:iron_helmet"
+    },
+    {
+     "type": "item",
+     "name": "minecraft:emerald"
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "item",
+     "name": "minecraft:written_book",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_book_contents",
+       "author": "A Wandering Scholar",
+       "title": "On the Katana",
+       "pages": [
+        "\u00a7lKatana\u00a7r\n\nThe katana is the samurai's curved blade: drawn and cut in one breath, light in the hand, deadly at the edge.\n\nNo one is born knowing it. Held without teaching it is clumsy, and it cuts its own bearer.",
+        "\u00a7lThe Teacher\u00a7r\n\nThe Katana Teacher wanders the open lands - plains, forests, taiga, savanna, meadows, cherry groves and birch woods - usually not far from a village.\n\nAsk him to teach you and he shows you how to hold it - your first stance and swings.\n\nAn Old Katana Fighter may be met in the same lands: he still remembers a little of it.",
+        "\u00a7lThe Master\u00a7r\n\nKensei Mugen alone knows the Katana's True Form.\n\nSeek the Mugen Dojo, behind a red torii among cherry trees. It stands far from any road, in cherry groves, the mountains and the forests.\n\nAsk to learn, and fight. Beat the master in a duel and the real moves are yours."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:written_book",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_book_contents",
+       "author": "A Wandering Scholar",
+       "title": "On the Nodachi",
+       "pages": [
+        "\u00a7lNodachi\u00a7r\n\nThe nodachi is the great field sword of the samurai, longer than a man is tall. It cleaves through ranks.\n\nNo one is born knowing it. Held without teaching it is clumsy, and it cuts its own bearer.",
+        "\u00a7lThe Teacher\u00a7r\n\nThe Nodachi Teacher wanders the open lands - plains, forests, taiga, savanna, meadows, cherry groves and birch woods - usually not far from a village.\n\nAsk him to teach you and he shows you how to hold it - your first stance and swings.\n\nAn Old Nodachi Fighter may be met in the same lands: he still remembers a little of it.",
+        "\u00a7lThe Master\u00a7r\n\nShogun Kagetora alone knows the Nodachi's True Form.\n\nSeek his mountain temple, the black-stone duelling ground under the five-tier pagoda. It stands far from any road, in the mountains, cherry groves, taiga and forests.\n\nAsk to learn, and fight. Beat the master in a duel and the real moves are yours."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:written_book",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_book_contents",
+       "author": "A Wandering Scholar",
+       "title": "On the Longsword",
+       "pages": [
+        "\u00a7lLongsword\u00a7r\n\nThe longsword is held in two hands: heavy as judgement, it breaks guards and armour alike.\n\nNo one is born knowing it. Held without teaching it is clumsy, and it cuts its own bearer.",
+        "\u00a7lThe Teacher\u00a7r\n\nThe Longsword Teacher wanders the open lands - plains, forests, taiga, savanna, meadows, cherry groves and birch woods - usually not far from a village.\n\nAsk him to teach you and he shows you how to hold it - your first stance and swings.\n\nAn Old Longsword Fighter may be met in the same lands: he still remembers a little of it.",
+        "\u00a7lThe Master\u00a7r\n\nSir Aldric alone knows the Longsword's True Form.\n\nSeek his fencing hall, a stone-walled court with a sand duelling ring. It stands far from any road, in the plains, meadows and forests.\n\nAsk to learn, and fight. Beat the master in a duel and the real moves are yours."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:written_book",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_book_contents",
+       "author": "A Wandering Scholar",
+       "title": "On the Arming Sword",
+       "pages": [
+        "\u00a7lArming Sword\u00a7r\n\nThe arming sword is a knight's first blade, carried with a kite shield in the other hand.\n\nNo one is born knowing it. Held without teaching it is clumsy, and it cuts its own bearer.",
+        "\u00a7lThe Teacher\u00a7r\n\nThe Arming Sword Teacher wanders the open lands - plains, forests, taiga, savanna, meadows, cherry groves and birch woods - usually not far from a village.\n\nAsk him to teach you and he shows you how to hold it - your first stance and swings.\n\nAn Old Arming Sword Fighter may be met in the same lands: he still remembers a little of it.",
+        "\u00a7lThe Master\u00a7r\n\nSir Godric alone knows the Arming Sword's True Form.\n\nSeek his hall of arms, a walled court where knights learn the blade. It stands far from any road, in the forests, plains and birch woods.\n\nAsk to learn, and fight. Beat the master in a duel and the real moves are yours."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:written_book",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_book_contents",
+       "author": "A Wandering Scholar",
+       "title": "On the Lance",
+       "pages": [
+        "\u00a7lLance\u00a7r\n\nThe lance is the weight of the realm's cavalry charge: a long reach, a thrust that throws men down.\n\nNo one is born knowing it. Held without teaching it is clumsy, and it cuts its own bearer.",
+        "\u00a7lThe Teacher\u00a7r\n\nThe Lance Teacher wanders the open lands - plains, forests, taiga, savanna, meadows, cherry groves and birch woods - usually not far from a village.\n\nAsk him to teach you and he shows you how to hold it - your first stance and swings.\n\nAn Old Lance Fighter may be met in the same lands: he still remembers a little of it.",
+        "\u00a7lThe Master\u00a7r\n\nSir Roland alone knows the Lance's True Form.\n\nSeek his tiltyard, the long list with its wooden tilt, the stand and the stable. It stands far from any road, in the plains, savanna and meadows.\n\nAsk to learn, and fight. Beat the master in a duel and the real moves are yours."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:written_book",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_book_contents",
+       "author": "A Wandering Scholar",
+       "title": "On the Naginata",
+       "pages": [
+        "\u00a7lNaginata\u00a7r\n\nThe naginata is a sweeping glaive of the samurai: a curved blade on a long staff that keeps foes at bay.\n\nNo one is born knowing it. Held without teaching it is clumsy, and it cuts its own bearer.",
+        "\u00a7lThe Teacher\u00a7r\n\nThe Naginata Teacher wanders the open lands - plains, forests, taiga, savanna, meadows, cherry groves and birch woods - usually not far from a village.\n\nAsk him to teach you and he shows you how to hold it - your first stance and swings.\n\nAn Old Naginata Fighter may be met in the same lands: he still remembers a little of it.",
+        "\u00a7lThe Master\u00a7r\n\nTomoe alone knows the Naginata's True Form.\n\nSeek her dojo behind a black torii. It stands far from any road, in the plains, meadows and forests.\n\nAsk to learn, and fight. Beat the master in a duel and the real moves are yours."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:written_book",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_book_contents",
+       "author": "A Wandering Scholar",
+       "title": "On the Yari",
+       "pages": [
+        "\u00a7lYari\u00a7r\n\nThe yari is the straight spear of the ashigaru ranks: quick thrusts from far away.\n\nNo one is born knowing it. Held without teaching it is clumsy, and it cuts its own bearer.",
+        "\u00a7lThe Teacher\u00a7r\n\nThe Yari Teacher wanders the open lands - plains, forests, taiga, savanna, meadows, cherry groves and birch woods - usually not far from a village.\n\nAsk him to teach you and he shows you how to hold it - your first stance and swings.\n\nAn Old Yari Fighter may be met in the same lands: he still remembers a little of it.",
+        "\u00a7lThe Master\u00a7r\n\nMasazane alone knows the Yari's True Form.\n\nSeek his spear yard, with its straw targets and lanterns. It stands far from any road, in the taiga, savanna and plains.\n\nAsk to learn, and fight. Beat the master in a duel and the real moves are yours."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:written_book",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_book_contents",
+       "author": "A Wandering Scholar",
+       "title": "On the Twin Daggers",
+       "pages": [
+        "\u00a7lTwin Daggers\u00a7r\n\nThe twin daggers are a pair of fangs of folded steel: many quick cuts, one after the other.\n\nNo one is born knowing it. Held without teaching it is clumsy, and it cuts its own bearer.",
+        "\u00a7lThe Teacher\u00a7r\n\nThe Twin Daggers Teacher wanders the open lands - plains, forests, taiga, savanna, meadows, cherry groves and birch woods - usually not far from a village.\n\nAsk him to teach you and he shows you how to hold it - your first stance and swings.\n\nAn Old Twin Daggers Fighter may be met in the same lands: he still remembers a little of it.",
+        "\u00a7lThe Master\u00a7r\n\nShiden alone knows the Twin Daggers's True Form.\n\nSeek his hidden dojo in a bamboo grove. It stands far from any road, in the jungles, bamboo groves and forests.\n\nAsk to learn, and fight. Beat the master in a duel and the real moves are yours."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:written_book",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_book_contents",
+       "author": "A Wandering Scholar",
+       "title": "On the Kunai",
+       "pages": [
+        "\u00a7lKunai\u00a7r\n\nThe kunai are the paired blades of the shadow clans: thrown, or kept close for the throat.\n\nNo one is born knowing it. Held without teaching it is clumsy, and it cuts its own bearer.",
+        "\u00a7lThe Teacher\u00a7r\n\nThe Kunai Teacher wanders the open lands - plains, forests, taiga, savanna, meadows, cherry groves and birch woods - usually not far from a village.\n\nAsk him to teach you and he shows you how to hold it - your first stance and swings.\n\nAn Old Kunai Fighter may be met in the same lands: he still remembers a little of it.",
+        "\u00a7lThe Master\u00a7r\n\nKage, the Shadow Lord alone knows the Kunai's True Form.\n\nSeek the Shogun's mountain temple, at his lord's side. It stands far from any road, in the mountains, cherry groves, taiga and forests.\n\nAsk to learn, and fight. Beat the master in a duel and the real moves are yours."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:written_book",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_book_contents",
+       "author": "A Wandering Scholar",
+       "title": "On the Rondel",
+       "pages": [
+        "\u00a7lRondel\u00a7r\n\nThe rondel is a dagger made to slip through the gaps in armour: short, cruel and quick.\n\nNo one is born knowing it. Held without teaching it is clumsy, and it cuts its own bearer.",
+        "\u00a7lThe Teacher\u00a7r\n\nThe Rondel Teacher wanders the open lands - plains, forests, taiga, savanna, meadows, cherry groves and birch woods - usually not far from a village.\n\nAsk him to teach you and he shows you how to hold it - your first stance and swings.\n\nAn Old Rondel Fighter may be met in the same lands: he still remembers a little of it.",
+        "\u00a7lThe Master\u00a7r\n\nMorven alone knows the Rondel's True Form.\n\nSeek her den, a ruined cottage at the marsh's edge. It stands far from any road, in the swamps, dark forests and woods.\n\nAsk to learn, and fight. Beat the master in a duel and the real moves are yours."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:written_book",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_book_contents",
+       "author": "A Wandering Scholar",
+       "title": "On the Tanto",
+       "pages": [
+        "\u00a7lTanto\u00a7r\n\nThe tanto is a samurai's short blade, kept close for the moment a long one is too slow.\n\nNo one is born knowing it. Held without teaching it is clumsy, and it cuts its own bearer.",
+        "\u00a7lThe Teacher\u00a7r\n\nThe Tanto Teacher wanders the open lands - plains, forests, taiga, savanna, meadows, cherry groves and birch woods - usually not far from a village.\n\nAsk him to teach you and he shows you how to hold it - your first stance and swings.\n\nAn Old Tanto Fighter may be met in the same lands: he still remembers a little of it.",
+        "\u00a7lThe Master\u00a7r\n\nYugiri alone knows the Tanto's True Form.\n\nSeek her shadow house, among soul-lit stone lanterns. It stands far from any road, in the birch woods, forests and taiga.\n\nAsk to learn, and fight. Beat the master in a duel and the real moves are yours."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "empty",
+     "weight": 22
+    }
+   ]
+  }
+ ]
+}

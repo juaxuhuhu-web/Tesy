@@ -1,0 +1,30 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "knights:banner_display",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/attachable/yakedo_sashimono"
+      },
+      "geometry": {
+        "default": "geometry.big_sashimono_banner"
+      },
+      "animations": {
+        "wave": "animation.yakedo_big_sashimono.wiggle"
+      },
+      "scripts": {
+        "animate": [
+          "wave"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.banner"
+      ]
+
+    }
+
+  }
+}

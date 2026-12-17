@@ -1,0 +1,1 @@
+structure load "cc_mse25/chests/butcher/chest3" ~ ~-1 ~

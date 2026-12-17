@@ -1,0 +1,433 @@
+{
+ "format_version": "1.10.0",
+ "animation_controllers": {
+  "controller.animation.uc.parkour": {
+   "initial_state": "default_state",
+   "states": {
+    "default_state": {
+     "transitions": [
+      {
+       "slide_state": "variable.movement_action == 'slide' && !query.is_crawling"
+      },
+      {
+       "vault_state": "variable.movement_action == 'vault' && !query.is_crawling"
+      },
+      {
+       "vault_wall_state": "variable.movement_action == 'vault_wall' && !query.is_crawling"
+      },
+      {
+       "wall_climb_state": "variable.movement_action == 'wall_climb' && !query.is_crawling"
+      },
+      {
+       "door_bash_state": "variable.movement_action == 'door_bash' && !query.is_crawling"
+      },
+      {
+       "wall_run_left_state": "variable.movement_action == 'wall_run_left' && !query.is_crawling"
+      },
+      {
+       "wall_run_right_state": "variable.movement_action == 'wall_run_right' && !query.is_crawling"
+      },
+      {
+       "roll_state": "variable.movement_action == 'roll' && !query.is_crawling"
+      }
+     ],
+     "blend_transition": 0.2
+    },
+    "wall_run_left_state": {
+     "animations": [
+      "rl_wall_run_left"
+     ],
+     "transitions": [
+      {
+       "default_state": "variable.movement_action != 'wall_run_left' && !query.is_jumping"
+      }
+     ],
+     "blend_transition": 0.1
+    },
+    "wall_run_right_state": {
+     "animations": [
+      "rl_wall_run_right"
+     ],
+     "transitions": [
+      {
+       "default_state": "variable.movement_action != 'wall_run_right' && !query.is_jumping"
+      }
+     ],
+     "blend_transition": 0.1
+    },
+    "roll_state": {
+     "animations": [
+      "rl_roll"
+     ],
+     "transitions": [
+      {
+       "default_state": "variable.movement_action != 'roll'"
+      }
+     ]
+    },
+    "vault_state": {
+     "animations": [
+      "rl_vault"
+     ],
+     "transitions": [
+      {
+       "default_state": "query.any_animation_finished"
+      },
+      {
+       "slide_state": "variable.movement_action == 'slide'"
+      },
+      {
+       "vault_wall_state": "variable.movement_action == 'vault_wall'"
+      },
+      {
+       "wall_climb_state": "variable.movement_action == 'wall_climb'"
+      },
+      {
+       "door_bash_state": "variable.movement_action == 'door_bash'"
+      },
+      {
+       "door_bash_state": "variable.movement_action == 'door_bash'"
+      },
+      {
+       "wall_run_left_state": "variable.movement_action == 'wall_run_left'"
+      },
+      {
+       "wall_run_right_state": "variable.movement_action == 'wall_run_right'"
+      },
+      {
+       "roll_state": "variable.movement_action == 'roll'"
+      }
+     ],
+     "blend_transition": 0.1
+    },
+    "vault_wall_state": {
+     "animations": [
+      "rl_vault_wall"
+     ],
+     "transitions": [
+      {
+       "default_state": "query.any_animation_finished"
+      },
+      {
+       "slide_state": "variable.movement_action == 'slide'"
+      },
+      {
+       "vault_state": "variable.movement_action == 'vault'"
+      },
+      {
+       "door_bash_state": "variable.movement_action == 'door_bash'"
+      },
+      {
+       "wall_climb_state": "variable.movement_action == 'wall_climb'"
+      },
+      {
+       "wall_run_left_state": "variable.movement_action == 'wall_run_left'"
+      },
+      {
+       "wall_run_right_state": "variable.movement_action == 'wall_run_right'"
+      },
+      {
+       "roll_state": "variable.movement_action == 'roll'"
+      }
+     ],
+     "blend_transition": 0.1
+    },
+    "wall_climb_state": {
+     "animations": [
+      "rl_wall_climb"
+     ],
+     "transitions": [
+      {
+       "default_state": "query.any_animation_finished"
+      },
+      {
+       "slide_state": "variable.movement_action == 'slide'"
+      },
+      {
+       "vault_state": "variable.movement_action == 'vault'"
+      },
+      {
+       "vault_wall_state": "variable.movement_action == 'vault_wall'"
+      },
+      {
+       "door_bash_state": "variable.movement_action == 'door_bash'"
+      },
+      {
+       "wall_run_left_state": "variable.movement_action == 'wall_run_left'"
+      },
+      {
+       "wall_run_right_state": "variable.movement_action == 'wall_run_right'"
+      },
+      {
+       "roll_state": "variable.movement_action == 'roll'"
+      }
+     ],
+     "blend_transition": 0.1
+    },
+    "door_bash_state": {
+     "animations": [
+      "rl_door_bash"
+     ],
+     "transitions": [
+      {
+       "default_state": "query.any_animation_finished"
+      },
+      {
+       "slide_state": "variable.movement_action == 'slide'"
+      },
+      {
+       "vault_state": "variable.movement_action == 'vault'"
+      },
+      {
+       "vault_wall_state": "variable.movement_action == 'vault_wall'"
+      },
+      {
+       "wall_climb_state": "variable.movement_action == 'wall_climb'"
+      },
+      {
+       "wall_run_left_state": "variable.movement_action == 'wall_run_left'"
+      },
+      {
+       "wall_run_right_state": "variable.movement_action == 'wall_run_right'"
+      },
+      {
+       "roll_state": "variable.movement_action == 'roll'"
+      }
+     ],
+     "blend_transition": 0.1
+    },
+    "slide_state": {
+     "animations": [
+      "rl_sliding"
+     ],
+     "transitions": [
+      {
+       "sliding_end_run_state": "variable.movement_action != 'slide' && query.is_moving && query.is_sprinting"
+      },
+      {
+       "sliding_end_state": "variable.movement_action != 'slide' && !query.is_moving || variable.movement_action != 'slide' && !query.is_sprinting"
+      },
+      {
+       "sliding_jump_state": "query.is_jumping"
+      },
+      {
+       "vault_state": "variable.movement_action == 'vault'"
+      },
+      {
+       "vault_wall_state": "variable.movement_action == 'vault_wall'"
+      },
+      {
+       "door_bash_state": "variable.movement_action == 'door_bash'"
+      },
+      {
+       "wall_climb_state": "variable.movement_action == 'wall_climb'"
+      },
+      {
+       "wall_run_left_state": "variable.movement_action == 'wall_run_left'"
+      },
+      {
+       "wall_run_right_state": "variable.movement_action == 'wall_run_right'"
+      },
+      {
+       "roll_state": "variable.movement_action == 'roll'"
+      }
+     ],
+     "blend_transition": 0.1
+    },
+    "sliding_end_state": {
+     "animations": [
+      "rl_sliding_end"
+     ],
+     "transitions": [
+      {
+       "default_state": "query.any_animation_finished || query.is_crawling"
+      },
+      {
+       "slide_state": "variable.movement_action == 'slide'"
+      },
+      {
+       "vault_state": "variable.movement_action == 'vault'"
+      },
+      {
+       "vault_wall_state": "variable.movement_action == 'vault_wall'"
+      },
+      {
+       "door_bash_state": "variable.movement_action == 'door_bash'"
+      },
+      {
+       "wall_climb_state": "variable.movement_action == 'wall_climb'"
+      },
+      {
+       "wall_run_left_state": "variable.movement_action == 'wall_run_left'"
+      },
+      {
+       "wall_run_right_state": "variable.movement_action == 'wall_run_right'"
+      },
+      {
+       "roll_state": "variable.movement_action == 'roll'"
+      }
+     ],
+     "blend_transition": 0.1
+    },
+    "sliding_end_run_state": {
+     "animations": [
+      "rl_sliding_end_run"
+     ],
+     "transitions": [
+      {
+       "default_state": "query.any_animation_finished"
+      },
+      {
+       "slide_state": "variable.movement_action == 'slide'"
+      },
+      {
+       "vault_state": "variable.movement_action == 'vault'"
+      },
+      {
+       "vault_wall_state": "variable.movement_action == 'vault_wall'"
+      },
+      {
+       "door_bash_state": "variable.movement_action == 'door_bash'"
+      },
+      {
+       "wall_climb_state": "variable.movement_action == 'wall_climb'"
+      },
+      {
+       "wall_run_left_state": "variable.movement_action == 'wall_run_left'"
+      },
+      {
+       "wall_run_right_state": "variable.movement_action == 'wall_run_right'"
+      },
+      {
+       "roll_state": "variable.movement_action == 'roll'"
+      }
+     ]
+    },
+    "sliding_jump_state": {
+     "animations": [
+      "rl_sliding_jump"
+     ],
+     "transitions": [
+      {
+       "jump_run_landed_state": "query.is_on_ground && variable.movement_action != 'slide'"
+      },
+      {
+       "default_state": "!query.is_moving || variable.movement_action == 'climb_ladder'"
+      },
+      {
+       "vault_state": "variable.movement_action == 'vault'"
+      },
+      {
+       "vault_wall_state": "variable.movement_action == 'vault_wall'"
+      },
+      {
+       "door_bash_state": "variable.movement_action == 'door_bash'"
+      },
+      {
+       "wall_climb_state": "variable.movement_action == 'wall_climb'"
+      },
+      {
+       "wall_run_left_state": "variable.movement_action == 'wall_run_left'"
+      },
+      {
+       "wall_run_right_state": "variable.movement_action == 'wall_run_right'"
+      },
+      {
+       "roll_state": "variable.movement_action == 'roll'"
+      }
+     ]
+    },
+    "jump_run_landed_state": {
+     "animations": [
+      "rl_jump_run_landed"
+     ],
+     "transitions": [
+      {
+       "default_state": "query.any_animation_finished || !query.is_moving || v.attack_time > 0"
+      },
+      {
+       "slide_state": "variable.movement_action == 'slide'"
+      },
+      {
+       "vault_state": "variable.movement_action == 'vault'"
+      },
+      {
+       "vault_wall_state": "variable.movement_action == 'vault_wall'"
+      },
+      {
+       "door_bash_state": "variable.movement_action == 'door_bash'"
+      },
+      {
+       "wall_climb_state": "variable.movement_action == 'wall_climb'"
+      },
+      {
+       "wall_run_left_state": "variable.movement_action == 'wall_run_left'"
+      },
+      {
+       "wall_run_right_state": "variable.movement_action == 'wall_run_right'"
+      },
+      {
+       "roll_state": "variable.movement_action == 'roll'"
+      }
+     ],
+     "blend_transition": 0.1
+    }
+   }
+  },
+  "controller.animation.uc.rl_run": {
+   "initial_state": "default",
+   "states": {
+    "default": {
+     "transitions": [
+      {
+       "run": "v.uc_rlrun && q.is_on_ground"
+      }
+     ],
+     "blend_transition": 0.25
+    },
+    "run": {
+     "animations": [
+      "rl_run_forward"
+     ],
+     "transitions": [
+      {
+       "default": "!v.uc_rlrun"
+      },
+      {
+       "jump": "!q.is_on_ground"
+      }
+     ],
+     "blend_transition": 0.25
+    },
+    "jump": {
+     "animations": [
+      "rl_jump_run"
+     ],
+     "transitions": [
+      {
+       "land": "q.is_on_ground"
+      },
+      {
+       "default": "v.uc_busy || (v.uc_air ?? 0) > 1.0"
+      }
+     ],
+     "blend_transition": 0.15
+    },
+    "land": {
+     "animations": [
+      "rl_jump_run_landed"
+     ],
+     "transitions": [
+      {
+       "run": "v.uc_rlrun && (q.any_animation_finished || !q.is_on_ground)"
+      },
+      {
+       "default": "!v.uc_rlrun || q.any_animation_finished"
+      }
+     ],
+     "blend_transition": 0.2
+    }
+   }
+  }
+ }
+}

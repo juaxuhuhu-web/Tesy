@@ -1,0 +1,23 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "knights:damage_indicator",
+      "materials": {
+        "entity": "entity"
+      },
+      "textures": {
+        "default": "textures/entity/target_dummy/target_dummy"
+      },
+      "geometry": {
+        "default": "geometry.empty_model"
+      },
+      "render_controllers": [
+        "controller.render.training_dummy"
+      ],
+      "spawn_egg": {
+        "texture": "training_dummy_item"
+      }
+    }
+  }
+}

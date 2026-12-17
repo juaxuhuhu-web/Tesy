@@ -1,0 +1,19 @@
+{
+ "format_version": "1.21.60",
+ "minecraft:item": {
+  "description": {
+   "identifier": "uc:button_forge",
+   "menu_category": {
+    "category": "none",
+    "is_hidden_in_commands": true
+   }
+  },
+  "components": {
+   "minecraft:icon": "uc_craft_button",
+   "minecraft:display_name": {
+    "value": "Forge"
+   },
+   "minecraft:max_stack_size": 1
+  }
+ }
+}

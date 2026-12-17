@@ -1,0 +1,18 @@
+{
+ "format_version": "1.21.40",
+ "minecraft:item": {
+  "description": {
+   "identifier": "sc:mithril_nugget",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "sc_mithril_nugget",
+   "minecraft:display_name": {
+    "value": "Mithril Nugget"
+   },
+   "minecraft:max_stack_size": 64
+  }
+ }
+}

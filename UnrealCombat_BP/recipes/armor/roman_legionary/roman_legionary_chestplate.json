@@ -1,0 +1,35 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_roman_legionary_chestplate"
+  },
+  "tags": [
+   "uc_armour"
+  ],
+  "pattern": [
+   "A A",
+   "CBC",
+   "CBC"
+  ],
+  "key": {
+   "A": {
+    "item": "lua_ma:iron_plate"
+   },
+   "B": {
+    "item": "lua_ma:steel_plate"
+   },
+   "C": {
+    "item": "minecraft:iron_ingot"
+   }
+  },
+  "unlock": {
+   "context": "AlwaysUnlocked"
+  },
+  "result": [
+   {
+    "item": "lua_ma:lua_ma_roman_legionary_chestplate"
+   }
+  ]
+ }
+}

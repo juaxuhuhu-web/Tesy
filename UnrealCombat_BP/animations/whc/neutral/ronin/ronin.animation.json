@@ -1,0 +1,77 @@
+{
+	"format_version": "1.21.80",
+	"animations": {
+		"animation.ronin.attack_1": {
+			"animation_length": 2.60,
+			"loop": "hold_on_last_frame",
+			"timeline": {
+				"0.44": [
+					"/summon knights:ronin_hit ~ ~ ~"
+				],
+				"1.22": [
+					"/summon knights:ronin_hit ~ ~ ~"
+				],
+				"2.17": [
+					"/summon knights:ronin_hit ~ ~ ~"
+				],
+				"2.54": [
+					"@s no_invincible"
+				]
+			}
+		},
+		"animation.ronin.attack_0": {
+			"animation_length": 0.86,
+			"loop": "hold_on_last_frame",
+			"timeline": {
+				"0.0": [
+					"@s hold_ground"
+				],
+				"0.70": [
+					"/summon knights:ronin_thrust ~ ~ ~",
+					"@s invincible"
+				],
+				"0.85": [
+					"@s no_invincible"
+				]
+			}
+		},
+		"animation.ronin.attack": {
+			"animation_length": 1.75,
+			"loop": "hold_on_last_frame",
+			"timeline": {
+				"0.0": [
+					"@s hold_ground"
+				],
+				"0.70": [
+					"/summon knights:ronin_thrust ~ ~ ~",
+					"@s invincible"
+				],
+				"1.54": [
+					"/summon knights:ronin_thrust ~ ~ ~"
+				],
+				"1.69": [
+					"@s no_invincible"
+				]
+			}
+		},
+		"animation.ronin.attack_2": {
+			"animation_length": 2.45,
+			"loop": "hold_on_last_frame",
+			"timeline": {
+				"0.48": [
+					"/summon knights:ronin_hit ~ ~ ~",
+					"@s invincible"
+				],
+				"1.37": [
+					"/summon knights:ronin_hit ~ ~ ~"
+				],
+				"2.15": [
+					"/summon knights:ronin_thrust ~ ~ ~"
+				],
+				"2.28": [
+					"@s no_invincible"
+				]
+			}
+		}
+	}
+}

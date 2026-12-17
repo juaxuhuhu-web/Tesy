@@ -1,0 +1,31 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shapeless": {
+  "description": {
+   "identifier": "uc:rice_ball"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "ingredients": [
+   {
+    "item": "uc:rice"
+   },
+   {
+    "item": "uc:rice"
+   },
+   {
+    "item": "minecraft:kelp"
+   }
+  ],
+  "unlock": [
+   {
+    "item": "uc:rice"
+   }
+  ],
+  "result": {
+   "item": "uc:rice_ball",
+   "count": 1
+  }
+ }
+}

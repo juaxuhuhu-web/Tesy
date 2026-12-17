@@ -1,0 +1,48 @@
+{
+  "format_version": "1.21.132",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "cc_mse25:sky_island32x32_rules",
+      "places_feature": "cc_mse25:cc/mse25/sky_island32x32/random_sky_island"
+    },
+    "conditions": {
+      "placement_pass": "after_sky_pass",
+      "minecraft:biome_filter": {
+        "all_of": [
+          {
+            "any_of": [
+              {
+                "test": "has_biome_tag",
+                "operator": "==",
+                "value": "forest"
+              },
+              {
+                "test": "has_biome_tag",
+                "operator": "==",
+                "value": "plains"
+              }
+            ]
+          },
+          {
+            "test": "has_biome_tag",
+            "operator": "!=",
+            "value": "nether"
+          }
+        ]
+      }
+    },
+    "distribution": {
+      "iterations": "math.random_integer(0, 1)",
+      "x": {
+        "distribution": "fixed_grid",
+        "extent": [0, 15]
+      },
+      "z": {
+        "distribution": "fixed_grid",
+        "extent": [0, 15]
+      },
+      "y": "query.heightmap(variable.worldx, variable.worldz) + Math.random(50,70)",
+      "scatter_chance": "1 / 30"
+    }
+  }
+}

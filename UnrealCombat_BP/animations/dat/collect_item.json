@@ -1,0 +1,14 @@
+{
+	"format_version": "1.10.0",
+	"animations": {
+		"animation.collect_item": {
+			"timeline": {
+				"5.0": [
+					"/execute as @s at @s if entity @e[type=item,r=5] run tp @e[type=item,r=5] @s"
+				]
+			},
+			"animation_length": 6,
+			"loop": true
+		}
+	}
+}

@@ -1,0 +1,21 @@
+{
+	"format_version": "1.21.20",
+	"minecraft:structure_set": {
+		"description": {
+			"identifier": "fc:cairn_hill"
+		},
+		"placement": {
+			"type": "minecraft:random_spread",
+			"salt": 28046593,
+			"separation": 15,
+			"spacing": 31,
+			"spread_type": "linear"
+		},
+		"structures": [
+			{
+				"structure": "fc:cairn_hill",
+				"weight": 1
+			}
+		]
+	}
+}

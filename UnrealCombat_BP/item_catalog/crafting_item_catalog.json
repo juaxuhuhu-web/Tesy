@@ -1,0 +1,76 @@
+{
+   "format_version": "1.21.60",
+   "minecraft:crafting_items_catalog": {
+      "categories": [
+         {
+            "category_name": "equipment",
+            "groups": [
+               {
+                  "group_identifier": {
+                     "icon": "lua_ma:lua_ma_knight_chestplate_white",
+                     "name": "lua_ma:chestplate_with_tunic_equipment"
+                  },
+                  "items": [
+                     "lua_ma:lua_ma_15_century_chestplate_black",
+                     "lua_ma:lua_ma_15_century_chestplate_white",
+
+                     "lua_ma:lua_ma_ceremonial_chestplate_black",
+                     "lua_ma:lua_ma_ceremonial_chestplate_white",
+
+                     "lua_ma:lua_ma_creed_chestplate_black",
+                     "lua_ma:lua_ma_creed_chestplate_white",
+
+                     "lua_ma:lua_ma_duck_chestplate_black",
+                     "lua_ma:lua_ma_duck_chestplate_white",
+
+                     "lua_ma:lua_ma_crusader_2_chestplate_black",
+                     "lua_ma:lua_ma_crusader_2_chestplate_white",
+
+                     "lua_ma:lua_ma_gothic_chestplate_black",
+                     "lua_ma:lua_ma_gothic_chestplate_white",
+
+                     "lua_ma:lua_ma_iron_man_chestplate_black",
+                     "lua_ma:lua_ma_iron_man_chestplate_white",
+
+                     "lua_ma:lua_ma_knight_chestplate_black",
+                     "lua_ma:lua_ma_knight_chestplate_white",
+
+                     "lua_ma:lua_ma_lancer_chestplate_black",
+                     "lua_ma:lua_ma_lancer_chestplate_white",
+
+                     "lua_ma:lua_ma_mongol_horseman_chestplate_black",
+                     "lua_ma:lua_ma_mongol_horseman_chestplate_white",
+
+                     "lua_ma:lua_ma_pawn_chestplate_black",
+                     "lua_ma:lua_ma_pawn_chestplate_white",
+
+                     "lua_ma:lua_ma_padded_chainmail_chestplate_black",
+                     "lua_ma:lua_ma_padded_chainmail_chestplate_white",
+
+                     "lua_ma:lua_ma_roman_legionary_chestplate_black",
+                     "lua_ma:lua_ma_roman_legionary_chestplate_white",
+
+                     "lua_ma:lua_ma_royalty_chestplate_black",
+                     "lua_ma:lua_ma_royalty_chestplate_white",
+
+                     "lua_ma:lua_ma_sassanid_cavalry_chestplate_black",
+                     "lua_ma:lua_ma_sassanid_cavalry_chestplate_white",
+
+                     "lua_ma:lua_ma_scratch_chestplate_black",
+                     "lua_ma:lua_ma_scratch_chestplate_white",
+
+                     "lua_ma:lua_ma_srvijaya_chestplate_black",
+                     "lua_ma:lua_ma_srvijaya_chestplate_white",
+
+                     "lua_ma:lua_ma_templar_knight_chestplate_black",
+                     "lua_ma:lua_ma_templar_knight_chestplate_white",
+
+                     "lua_ma:lua_ma_xiv_chestplate_black",
+                     "lua_ma:lua_ma_xiv_chestplate_white"
+                  ]
+               }
+            ]
+         }
+      ]
+   }
+}

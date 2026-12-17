@@ -1,0 +1,1 @@
+structure load "cc_mse25/chests/fishing_docks/chest4" ~ ~-1 ~

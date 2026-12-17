@@ -1,0 +1,44 @@
+{
+ "format_version": "1.21.60",
+ "minecraft:item": {
+  "description": {
+   "identifier": "uc:shinobi_hood",
+   "menu_category": {
+    "category": "equipment"
+   }
+  },
+  "components": {
+   "minecraft:icon": "uc_shinobi_hood",
+   "minecraft:display_name": {
+    "value": "Shinobi Hood"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:wearable": {
+    "slot": "slot.armor.head",
+    "protection": 1
+   },
+   "minecraft:durability": {
+    "max_durability": 55
+   },
+   "minecraft:enchantable": {
+    "slot": "armor_head",
+    "value": 12
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "minecraft:black_wool"
+      ],
+      "repair_amount": 60
+     }
+    ]
+   },
+   "minecraft:tags": {
+    "tags": [
+     "minecraft:is_armor"
+    ]
+   }
+  }
+ }
+}

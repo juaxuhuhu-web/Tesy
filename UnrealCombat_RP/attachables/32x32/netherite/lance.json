@@ -1,0 +1,41 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:attachable": {
+  "description": {
+   "identifier": "lua_ma:netherite_lance",
+   "materials": {
+    "default": "entity_alphatest",
+    "enchanted": "entity_alphatest_glint"
+   },
+   "textures": {
+    "default": "textures/lua/ma/items/spear/netherite_lance",
+    "enchanted": "textures/misc/enchanted_item_glint"
+   },
+   "geometry": {
+    "default": "geometry.spear"
+   },
+   "scripts": {
+    "animate": [
+     "held_controller",
+     "hit_controller"
+    ],
+    "pre_animation": [
+     "v.is_first_person = c.is_first_person;"
+    ]
+   },
+   "animations": {
+    "held_first_person": "animation.lua_ma.lance.held_first_person",
+    "held_third_person": "animation.lua_ma.lance.held_third_person",
+    "held_controller": "controller.animation.spear.held",
+    "hit": "animation.spear.hit",
+    "hit_controller": "controller.animation.spear.hit"
+   },
+   "sound_effects": {
+    "hit": "item.spear.hit"
+   },
+   "render_controllers": [
+    "controller.render.item_default"
+   ]
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+	"format_version": "1.20.10",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "lua_ma:diamond_morningstar"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"pattern": [
+			" CA",
+			" BC",
+			"B  "
+		],
+		"key": {
+			"A": {
+				"item": "minecraft:diamond_block"
+			},
+			"B": {
+				"item": "minecraft:stick"
+			},
+			"C": {
+				"item": "minecraft:diamond"
+			} 
+		},
+		"unlock": {
+			"context": "AlwaysUnlocked"
+		},
+		"result": [
+			{
+				"item": "lua_ma:diamond_morningstar"
+			}
+		]
+	}
+}

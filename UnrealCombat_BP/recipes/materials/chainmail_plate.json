@@ -1,0 +1,31 @@
+{
+	"format_version": "1.20.10",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "lua_ma:chainmail_plate"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"pattern": [
+            "ABA",
+			"BAB",
+			"ABA"
+		],
+		"key": {
+			"A": {
+				"item": "minecraft:chain"
+			},
+            "B": {
+				"item": "minecraft:iron_nugget"
+			}
+		},
+		"unlock": {
+            "context": "AlwaysUnlocked"
+          },
+		"result": {
+			"item": "lua_ma:chainmail_plate",
+            "count": 3
+		}
+	}
+}

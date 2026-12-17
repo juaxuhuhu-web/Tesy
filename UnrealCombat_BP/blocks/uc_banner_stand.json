@@ -1,0 +1,271 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:block": {
+  "description": {
+   "identifier": "uc:banner_stand",
+   "menu_category": {
+    "category": "items"
+   },
+   "states": {
+    "uc:part": {
+     "values": {
+      "min": 0,
+      "max": 11
+     }
+    }
+   },
+   "traits": {
+    "minecraft:placement_direction": {
+     "enabled_states": [
+      "minecraft:cardinal_direction"
+     ],
+     "y_rotation_offset": 180
+    }
+   }
+  },
+  "components": {
+   "minecraft:geometry": {
+    "identifier": "geometry.uc_banner_stand_p0"
+   },
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "uc_big",
+     "render_method": "alpha_test"
+    }
+   },
+   "minecraft:collision_box": false,
+   "minecraft:selection_box": {
+    "origin": [
+     -8,
+     0,
+     -3
+    ],
+    "size": [
+     16,
+     16,
+     4
+    ]
+   },
+   "minecraft:light_dampening": 0,
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 1.5
+   },
+   "minecraft:destructible_by_explosion": {
+    "explosion_resistance": 3
+   },
+   "minecraft:display_name": "Red Banner"
+  },
+  "permutations": [
+   {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'north'",
+    "components": {
+     "minecraft:transformation": {
+      "rotation": [
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'west'",
+    "components": {
+     "minecraft:transformation": {
+      "rotation": [
+       0,
+       90,
+       0
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'south'",
+    "components": {
+     "minecraft:transformation": {
+      "rotation": [
+       0,
+       180,
+       0
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('minecraft:cardinal_direction') == 'east'",
+    "components": {
+     "minecraft:transformation": {
+      "rotation": [
+       0,
+       270,
+       0
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:part') != 0",
+    "components": {
+     "minecraft:loot": "loot_tables/uc/empty.json"
+    }
+   },
+   {
+    "condition": "q.block_state('uc:part') == 1",
+    "components": {
+     "minecraft:geometry": {
+      "identifier": "geometry.uc_banner_stand_p1"
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:part') == 2",
+    "components": {
+     "minecraft:geometry": {
+      "identifier": "geometry.uc_banner_stand_p2"
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:part') == 3",
+    "components": {
+     "minecraft:geometry": {
+      "identifier": "geometry.uc_banner_stand_p3"
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:part') == 4",
+    "components": {
+     "minecraft:geometry": {
+      "identifier": "geometry.uc_banner_stand_p4"
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:part') == 5",
+    "components": {
+     "minecraft:geometry": {
+      "identifier": "geometry.uc_banner_stand_p5"
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:part') == 6",
+    "components": {
+     "minecraft:geometry": {
+      "identifier": "geometry.uc_banner_stand_p6"
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:part') == 7",
+    "components": {
+     "minecraft:geometry": {
+      "identifier": "geometry.uc_banner_stand_p7"
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:part') == 8",
+    "components": {
+     "minecraft:geometry": {
+      "identifier": "geometry.uc_banner_stand_p8"
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:part') == 9",
+    "components": {
+     "minecraft:geometry": {
+      "identifier": "geometry.uc_banner_stand_p9"
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:part') == 10",
+    "components": {
+     "minecraft:geometry": {
+      "identifier": "geometry.uc_banner_stand_p10"
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:part') == 11",
+    "components": {
+     "minecraft:geometry": {
+      "identifier": "geometry.uc_banner_stand_p11"
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:part') == 0",
+    "components": {
+     "minecraft:collision_box": {
+      "origin": [
+       -2,
+       0,
+       -2
+      ],
+      "size": [
+       4,
+       16,
+       4
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:part') == 4",
+    "components": {
+     "minecraft:collision_box": {
+      "origin": [
+       -2,
+       0,
+       -2
+      ],
+      "size": [
+       4,
+       16,
+       4
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:part') == 7",
+    "components": {
+     "minecraft:collision_box": {
+      "origin": [
+       -2,
+       0,
+       -2
+      ],
+      "size": [
+       4,
+       16,
+       4
+      ]
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:part') == 10",
+    "components": {
+     "minecraft:collision_box": {
+      "origin": [
+       -2,
+       0,
+       -2
+      ],
+      "size": [
+       4,
+       16,
+       4
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

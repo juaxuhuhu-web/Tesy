@@ -1,0 +1,543 @@
+{
+ "format_version": "1.21.0",
+ "minecraft:entity": {
+  "description": {
+   "identifier": "uc:rack_weapon",
+   "is_spawnable": false,
+   "is_summonable": true,
+   "properties": {
+    "uc:w": {
+     "type": "int",
+     "range": [
+      0,
+      31
+     ],
+     "default": 0,
+     "client_sync": true
+    },
+    "uc:lay": {
+     "type": "bool",
+     "default": false,
+     "client_sync": true
+    },
+    "uc:pt": {
+     "type": "bool",
+     "default": false,
+     "client_sync": true
+    }
+   }
+  },
+  "components": {
+   "minecraft:type_family": {
+    "family": [
+     "uc_rack",
+     "inanimate"
+    ]
+   },
+   "minecraft:health": {
+    "value": 1000,
+    "max": 1000
+   },
+   "minecraft:damage_sensor": {
+    "triggers": [
+     {
+      "cause": "all",
+      "deals_damage": "no"
+     }
+    ]
+   },
+   "minecraft:collision_box": {
+    "width": 0.3,
+    "height": 1.3
+   },
+   "minecraft:physics": {
+    "has_gravity": false,
+    "has_collision": false
+   },
+   "minecraft:pushable": {
+    "is_pushable": false,
+    "is_pushable_by_piston": false
+   },
+   "minecraft:knockback_resistance": {
+    "value": 1.0
+   },
+   "minecraft:persistent": {},
+   "minecraft:fire_immune": {},
+   "minecraft:inventory": {
+    "container_type": "inventory",
+    "inventory_size": 1,
+    "private": true
+   },
+   "minecraft:equipment": {
+    "table": "loot_tables/uc/empty.json",
+    "slot_drop_chance": [
+     {
+      "slot": "slot.weapon.mainhand",
+      "drop_chance": 0.0
+     }
+    ]
+   },
+   "minecraft:nameable": {
+    "always_show": false,
+    "allow_name_tag_renaming": false
+   }
+  },
+  "events": {
+   "uc:w0": {
+    "set_property": {
+     "uc:w": 0,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w1": {
+    "set_property": {
+     "uc:w": 1,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w2": {
+    "set_property": {
+     "uc:w": 2,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w3": {
+    "set_property": {
+     "uc:w": 3,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w4": {
+    "set_property": {
+     "uc:w": 4,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w5": {
+    "set_property": {
+     "uc:w": 5,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w6": {
+    "set_property": {
+     "uc:w": 6,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w7": {
+    "set_property": {
+     "uc:w": 7,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w8": {
+    "set_property": {
+     "uc:w": 8,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w9": {
+    "set_property": {
+     "uc:w": 9,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w10": {
+    "set_property": {
+     "uc:w": 10,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w11": {
+    "set_property": {
+     "uc:w": 11,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w12": {
+    "set_property": {
+     "uc:w": 12,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w13": {
+    "set_property": {
+     "uc:w": 13,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w14": {
+    "set_property": {
+     "uc:w": 14,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w15": {
+    "set_property": {
+     "uc:w": 15,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w16": {
+    "set_property": {
+     "uc:w": 16,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w17": {
+    "set_property": {
+     "uc:w": 17,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w18": {
+    "set_property": {
+     "uc:w": 18,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w19": {
+    "set_property": {
+     "uc:w": 19,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w20": {
+    "set_property": {
+     "uc:w": 20,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w21": {
+    "set_property": {
+     "uc:w": 21,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w22": {
+    "set_property": {
+     "uc:w": 22,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w23": {
+    "set_property": {
+     "uc:w": 23,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w24": {
+    "set_property": {
+     "uc:w": 24,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w25": {
+    "set_property": {
+     "uc:w": 25,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w26": {
+    "set_property": {
+     "uc:w": 26,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w27": {
+    "set_property": {
+     "uc:w": 27,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w28": {
+    "set_property": {
+     "uc:w": 28,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w29": {
+    "set_property": {
+     "uc:w": 29,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w30": {
+    "set_property": {
+     "uc:w": 30,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w31": {
+    "set_property": {
+     "uc:w": 31,
+     "uc:lay": false,
+     "uc:pt": false
+    }
+   },
+   "uc:w0_l": {
+    "set_property": {
+     "uc:w": 0,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w1_l": {
+    "set_property": {
+     "uc:w": 1,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w2_l": {
+    "set_property": {
+     "uc:w": 2,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w3_l": {
+    "set_property": {
+     "uc:w": 3,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w4_l": {
+    "set_property": {
+     "uc:w": 4,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w5_l": {
+    "set_property": {
+     "uc:w": 5,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w6_l": {
+    "set_property": {
+     "uc:w": 6,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w7_l": {
+    "set_property": {
+     "uc:w": 7,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w8_l": {
+    "set_property": {
+     "uc:w": 8,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w9_l": {
+    "set_property": {
+     "uc:w": 9,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w10_l": {
+    "set_property": {
+     "uc:w": 10,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w11_l": {
+    "set_property": {
+     "uc:w": 11,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w12_l": {
+    "set_property": {
+     "uc:w": 12,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w13_l": {
+    "set_property": {
+     "uc:w": 13,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w14_l": {
+    "set_property": {
+     "uc:w": 14,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w15_l": {
+    "set_property": {
+     "uc:w": 15,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w16_l": {
+    "set_property": {
+     "uc:w": 16,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w17_l": {
+    "set_property": {
+     "uc:w": 17,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w18_l": {
+    "set_property": {
+     "uc:w": 18,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w19_l": {
+    "set_property": {
+     "uc:w": 19,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w20_l": {
+    "set_property": {
+     "uc:w": 20,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w21_l": {
+    "set_property": {
+     "uc:w": 21,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w22_l": {
+    "set_property": {
+     "uc:w": 22,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w23_l": {
+    "set_property": {
+     "uc:w": 23,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w24_l": {
+    "set_property": {
+     "uc:w": 24,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w25_l": {
+    "set_property": {
+     "uc:w": 25,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w26_l": {
+    "set_property": {
+     "uc:w": 26,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w27_l": {
+    "set_property": {
+     "uc:w": 27,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w28_l": {
+    "set_property": {
+     "uc:w": 28,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w29_l": {
+    "set_property": {
+     "uc:w": 29,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w30_l": {
+    "set_property": {
+     "uc:w": 30,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w31_l": {
+    "set_property": {
+     "uc:w": 31,
+     "uc:lay": true,
+     "uc:pt": false
+    }
+   },
+   "uc:w0_p": {
+    "set_property": {
+     "uc:w": 0,
+     "uc:lay": false,
+     "uc:pt": true
+    }
+   }
+  }
+ }
+}

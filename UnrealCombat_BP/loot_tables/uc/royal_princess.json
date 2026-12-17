@@ -1,0 +1,251 @@
+{
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "item",
+     "name": "minecraft:written_book",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_book_contents",
+       "author": "The Princess",
+       "title": "The Princess's Diary",
+       "pages": [
+        "I found a songbook in the library older than the castle itself. Half the songs are about knights. The other half are about the knights' horses.",
+        "Picked flowers by the stables and the horse with the white star ate half of them. I have named him Thief. The stable boy says he will answer to it.",
+        "My brother fell in the mud again at practice. I did not laugh. Much. He says when he is king I will have to curtsy. We shall see about that.",
+        "Mother let me hold the treasury key while she spoke to the steward. It is heavier than it looks. Everything in this castle is.",
+        "Tonight there was music in the great hall and I danced with the old captain. He told me the walls have never fallen. I believe him."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "min": 3,
+    "max": 6
+   },
+   "entries": [
+    {
+     "type": "item",
+     "name": "minecraft:poppy",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 5
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:dandelion",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 5
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:cornflower",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:oxeye_daisy",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:pink_dye",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:light_blue_dye",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:string",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:pink_wool",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:amethyst_shard",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:gold_nugget",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 2,
+        "max": 8
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:book",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:music_disc_cat",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "minecraft:apple",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:cookie",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 2,
+        "max": 6
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:emerald",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:carrot",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

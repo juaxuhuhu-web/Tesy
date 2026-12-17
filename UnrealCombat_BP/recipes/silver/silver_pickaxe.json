@@ -1,0 +1,30 @@
+{
+	"format_version": "1.16.100",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "fc:silverpickaxe"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"pattern": [
+			"XXX",
+			" # ",
+			" # "
+		],
+		"key": {
+			"#": {
+				"item": "minecraft:stick"
+			},
+			"X": {
+				"item": "fc:silver_ingot"
+			}
+		},
+		"result": [
+			{
+				"item": "fc:silver_pickaxe",
+				"count": 1
+			}
+		]
+	}
+}

@@ -1,0 +1,28 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shapeless": {
+  "description": {
+   "identifier": "uc:part_steel_plate"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "ingredients": [
+   {
+    "item": "uc:steel_ingot"
+   },
+   {
+    "item": "uc:steel_ingot"
+   }
+  ],
+  "unlock": [
+   {
+    "item": "uc:steel_ingot"
+   }
+  ],
+  "result": {
+   "item": "uc:part_steel_plate",
+   "count": 1
+  }
+ }
+}

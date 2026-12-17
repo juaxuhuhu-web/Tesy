@@ -1,0 +1,442 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "lua_ma:diamond_heavy_axe",
+      "menu_category": {
+        "category": "equipment",
+        "group": "minecraft:itemGroup.name.axe"
+      }
+    },
+    "components": {
+      "lua_ma:on_mine_block": {},
+      "lua_ma:transform_block": {
+        "specific_transformations": {
+          "minecraft:oak_log": "minecraft:stripped_oak_log",
+          "minecraft:spruce_log": "minecraft:stripped_spruce_log",
+          "minecraft:birch_log": "minecraft:stripped_birch_log",
+          "minecraft:acacia_log": "minecraft:stripped_acacia_log",
+          "minecraft:cherry_log": "minecraft:stripped_cherry_log",
+          "minecraft:dark_oak_log": "minecraft:stripped_dark_oak_log",
+          "minecraft:jungle_log": "minecraft:stripped_jungle_log",
+          "minecraft:mangrove_log": "minecraft:stripped_mangrove_log",
+          "minecraft:warped_stem": "minecraft:stripped_warped_stem",
+          "minecraft:crimson_stem": "minecraft:stripped_crimson_stem",
+          "minecraft:oak_wood": "minecraft:stripped_oak_wood",
+          "minecraft:spruce_wood": "minecraft:stripped_spruce_wood",
+          "minecraft:birch_wood": "minecraft:stripped_birch_wood",
+          "minecraft:acacia_wood": "minecraft:stripped_acacia_wood",
+          "minecraft:cherry_wood": "minecraft:stripped_cherry_wood",
+          "minecraft:mangrove_wood": "minecraft:stripped_mangrove_wood",
+          "minecraft:dark_oak_wood": "minecraft:stripped_dark_oak_wood",
+          "minecraft:jungle_wood": "minecraft:stripped_jungle_wood",
+          "minecraft:warped_hyphae": "minecraft:stripped_warped_hyphae",
+          "minecraft:crimson_hyphae": "minecraft:stripped_crimson_hyphae"
+        },
+        "sfx": {
+          "sound": "use.wood"
+        }
+      },
+
+      "minecraft:tags": {
+        "tags": [
+          "minecraft:is_axe",
+          "minecraft:transformable_items"
+        ]
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": [
+              "minecraft:diamond"
+            ],
+            "repair_amount": "query.max_durability * 0.25"
+          }
+        ]
+      },
+      "minecraft:can_destroy_in_creative": false,
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:damage": 9,
+      "minecraft:enchantable": {
+        "value": 10,
+        "slot": "axe"
+      },
+      "minecraft:digger": {
+        "use_efficiency": true,
+        "destroy_speeds": [
+          {
+            "block":{
+              "tags":"q.any_tag('pumpkin','wood','text_sign')"
+            },
+            "speed": 8
+          },
+          {
+            "block": "minecraft:carved_pumpkin",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:lit_pumpkin",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:warped_pressure_plate",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:crimson_pressure_plate",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:mangrove_pressure_plate",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:dark_oak_pressure_plate",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:acacia_pressure_plate",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:jungle_pressure_plate",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:birch_pressure_plate",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:spruce_pressure_plate",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:wooden_pressure_plate",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:warped_standing_sign",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:crimson_standing_sign",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:mangrove_standing_sign",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:darkoak_standing_sign",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:acacia_standing_sign",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:jungle_standing_sign",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:birch_standing_sign",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:spruce_standing_sign",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:standing_sign",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:smithing_table",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:fletching_table",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:stripped_mangrove_wood",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:mangrove_wood",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:wood",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:stripped_mangrove_log",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:mangrove_log",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:stripped_cherry_log",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:cherry_log",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:stripped_dark_oak_log",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:stripped_acacia_log",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:stripped_jungle_log",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:stripped_birch_log",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:stripped_spruce_log",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:stripped_oak_log",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:log",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:log2",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:chest",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:melon_block",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:crafting_table",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:crimson_planks",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:crimson_stem",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:stripped_crimson_stem",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:stripped_crimson_hyphae",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:crimson_hyphae",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:crimson_slab",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:crimson_pressure_plate",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:crimson_fence",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:crimson_trapdoor",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:crimson_fence_gate",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:oak_stairs",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:spruce_stairs",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:jungle_stairs",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:acacia_stairs",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:dark_oak_stairs",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:crimson_stairs",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:warped_stairs",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:mangrove_stairs",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:crimson_stairs",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:warped_stairs",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:crimson_button",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:crimson_wall_sign",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:warped_planks",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:warped_stem",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:stripped_warped_stem",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:stripped_warped_hyphae",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:warped_hyphae",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:warped_slab",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:warped_pressure_plate",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:warped_fence",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:warped_trapdoor",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:warped_fence_gate",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:warped_button",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:warped_door",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:warped_wall_sign",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:crimson_door",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:loom",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:trapped_chest",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:lectern",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:bookshelf",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:composter",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:jukebox",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:soul_campfire",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:campfire",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:bee_nest",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:beehive",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:cartography_table",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:scaffolding",
+            "speed": 8
+          },
+          {
+            "block": "minecraft:noteblock",
+            "speed": 8
+          }
+        ]
+      },
+      "minecraft:icon": {
+        "textures": {
+          "default": "lua_ma:diamond_heavy_axe"
+        }
+      },
+      "minecraft:durability": {
+        "max_durability": 1561
+      }
+    }
+  }
+}

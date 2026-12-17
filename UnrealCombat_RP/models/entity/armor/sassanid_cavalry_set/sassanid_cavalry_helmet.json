@@ -1,0 +1,47 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.lua_ma.sassanid_cavalry_helmet",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 5,
+				"visible_bounds_height": 4.5,
+				"visible_bounds_offset": [0, 1.75, 0]
+			},
+			"bones": [
+				{
+					"name": "head",
+					"pivot": [0, 24, 0],
+					"cubes": [
+						{"origin": [-4, 24, -4], "size": [8, 8, 8], "inflate": 0.59, "uv": [0, 0]},
+						{"origin": [-4, 24, -4], "size": [8, 8, 8], "inflate": 0.7, "uv": [96, 0]},
+						{"origin": [-4.5, 23.7, -4.75], "size": [3, 3, 0], "uv": [110, 17]},
+						{"origin": [1.5, 23.7, -4.75], "size": [3, 3, 0], "uv": [110, 17], "mirror": true}
+					]
+				},
+				{
+					"name": "cruz",
+					"parent": "head",
+					"pivot": [2.75, 8.65, 2.625],
+					"cubes": [
+						{"origin": [-1.2, 32.65, -1.375], "size": [0, 4, 3], "pivot": [-1.35, 32.65, 0.125], "rotation": [0, 0, -20], "uv": [101, 34]},
+						{"origin": [-0.9, 32.65, -0.975], "size": [2, 4.9, 2], "uv": [110, 23]},
+						{"origin": [1.2, 32.65, -1.375], "size": [0, 4, 3], "pivot": [1.35, 32.65, 0.125], "rotation": [0, 0, 20], "uv": [101, 34], "mirror": true},
+						{"origin": [0.08233, 32.65, -0.43223], "size": [0, 4, 3], "pivot": [0.08233, 32.65, 1.06777], "rotation": [-89.23144, -72.56711, 90.76855], "uv": [101, 34], "mirror": true},
+						{"origin": [0.08233, 32.65, -2.56777], "size": [0, 4, 3], "pivot": [0.08233, 32.65, -1.06777], "rotation": [89.23144, 72.56711, 90.76855], "uv": [101, 34], "mirror": true}
+					]
+				},
+				{
+					"name": "nose",
+					"parent": "head",
+					"pivot": [3, 0.3, 0.85],
+					"cubes": [
+						{"origin": [-1, 25, -3.975], "size": [2, 5, 2], "inflate": 0.15, "pivot": [0, 29.75, -1.725], "rotation": [-27, 0, 0], "uv": [102, 22]}
+					]
+				}
+			]
+		}
+	]
+}

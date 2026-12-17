@@ -1,0 +1,31 @@
+{
+ "format_version": "1.21.40",
+ "minecraft:item": {
+  "description": {
+   "identifier": "sc:mead",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "sc_mead",
+   "minecraft:display_name": {
+    "value": "Mug of Mead"
+   },
+   "minecraft:max_stack_size": 16,
+   "minecraft:block_placer": {
+    "block": "sc:mug_mead"
+   },
+   "minecraft:food": {
+    "nutrition": 8,
+    "saturation_modifier": 0.3,
+    "can_always_eat": true,
+    "using_converts_to": "sc:mug"
+   },
+   "minecraft:use_animation": "drink",
+   "minecraft:use_modifiers": {
+    "use_duration": 1.6
+   }
+  }
+ }
+}

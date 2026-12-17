@@ -1,0 +1,183 @@
+{
+ "tiers": [
+  {
+   "total_exp_required": 0,
+   "groups": [
+    {
+     "num_to_select": 2,
+     "trades": [
+      {
+       "wants": [
+        {
+         "item": "minecraft:coal",
+         "quantity": 15,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:silver_coin",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 2,
+       "max_uses": 16,
+       "reward_exp": true
+      },
+      {
+       "wants": [
+        {
+         "item": "minecraft:iron_ingot",
+         "quantity": 4,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:silver_coin",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 2,
+       "max_uses": 16,
+       "reward_exp": true
+      }
+     ]
+    },
+    {
+     "num_to_select": 2,
+     "trades": [
+      {
+       "wants": [
+        {
+         "item": "uc:silver_coin",
+         "quantity": 6,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:rondel",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 5,
+       "max_uses": 4,
+       "reward_exp": true
+      },
+      {
+       "wants": [
+        {
+         "item": "uc:silver_coin",
+         "quantity": 10,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:steel_sword",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 5,
+       "max_uses": 4,
+       "reward_exp": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "total_exp_required": 10,
+   "groups": [
+    {
+     "num_to_select": 2,
+     "trades": [
+      {
+       "wants": [
+        {
+         "item": "uc:silver_coin",
+         "quantity": 9,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:longbow",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 5,
+       "max_uses": 4,
+       "reward_exp": true
+      },
+      {
+       "wants": [
+        {
+         "item": "uc:silver_coin",
+         "quantity": 14,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:lance",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 5,
+       "max_uses": 4,
+       "reward_exp": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "total_exp_required": 60,
+   "groups": [
+    {
+     "num_to_select": 2,
+     "trades": [
+      {
+       "wants": [
+        {
+         "item": "uc:silver_coin",
+         "quantity": 22,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:longsword",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 15,
+       "max_uses": 3,
+       "reward_exp": true
+      },
+      {
+       "wants": [
+        {
+         "item": "uc:silver_coin",
+         "quantity": 8,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:weapon_forge",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 10,
+       "max_uses": 2,
+       "reward_exp": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

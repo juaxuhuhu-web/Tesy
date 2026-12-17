@@ -1,0 +1,34 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "dat:red_flag",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"expert": "textures/entity/red_flag/red_flag1",
+				"elite": "textures/entity/flag_icon/eagle_icon"
+			},
+			"geometry": {
+				"default": "geometry.dat_flag"
+			},
+			"scripts": {
+				"animate": [
+					"flutter"
+				]
+			},
+			"animations": {
+				"flutter": "animation.Flag.flutter"
+			},
+			"spawn_egg": {
+				"texture": "dat_red_flag_item",
+				"texture_index": 0
+			},
+			"render_controllers": [
+				"controller.render.elite",
+				"controller.render.expert"
+			]
+		}
+	}
+}

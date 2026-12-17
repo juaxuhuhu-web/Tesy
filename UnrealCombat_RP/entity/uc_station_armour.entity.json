@@ -1,0 +1,25 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "uc:station_armour",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/uc_off"
+   },
+   "geometry": {
+    "default": "geometry.uc_npc_ek_none"
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ],
+   "scripts": {
+    "initialize": [
+     "variable.is_first_person = 0.0;"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:item": {
+  "description": {
+   "identifier": "lua_ma:netherite_zweihander",
+   "menu_category": {
+    "category": "none"
+   }
+  },
+  "components": {
+   "minecraft:fire_resistant": {
+    "value": true
+   },
+   "lua_ma:on_mine_block": {},
+   "lua_ma:on_hit_sweep": {
+    "particle": "lua_ma:katana_sweep",
+    "sound": "sound.lua_ma.sweep",
+    "damage": 4,
+    "radius": 3.5
+   },
+   "minecraft:tags": {
+    "tags": [
+     "minecraft:is_sword",
+     "minecraft:transformable_items"
+    ]
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "lua_ma:zweihander"
+      ],
+      "repair_amount": "context.other->query.remaining_durability + 0.05 * context.other->query.max_durability"
+     }
+    ]
+   },
+   "minecraft:can_destroy_in_creative": false,
+   "minecraft:max_stack_size": 1,
+   "minecraft:hand_equipped": true,
+   "minecraft:damage": 9,
+   "minecraft:enchantable": {
+    "value": 15,
+    "slot": "sword"
+   },
+   "minecraft:digger": {
+    "use_efficiency": true,
+    "destroy_speeds": [
+     {
+      "block": "minecraft:web",
+      "speed": 15
+     },
+     {
+      "block": "minecraft:bamboo",
+      "speed": 100
+     }
+    ]
+   },
+   "minecraft:icon": {
+    "textures": {
+     "default": "lua_ma:netherite_zweihander"
+    }
+   },
+   "minecraft:durability": {
+    "max_durability": 2031
+   }
+  }
+ }
+}

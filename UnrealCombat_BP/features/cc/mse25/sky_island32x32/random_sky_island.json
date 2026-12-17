@@ -1,0 +1,16 @@
+{
+  "format_version": "1.21.132",
+
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "cc_mse25:cc/mse25/sky_island32x32/random_sky_island"
+    },
+    "features": [
+      ["cc_mse25:cc/mse25/sky_island32x32/sky_island_1_structure", 1],
+      ["cc_mse25:cc/mse25/sky_island32x32/sky_island_2_structure", 1],
+      ["cc_mse25:cc/mse25/sky_island32x32/sky_island_3_structure", 1],
+      ["cc_mse25:cc/mse25/sky_island32x32/sky_island_4_structure", 1],
+      ["cc_mse25:cc/mse25/sky_island32x32/sky_island_5_structure", 1]
+    ]
+  }
+}

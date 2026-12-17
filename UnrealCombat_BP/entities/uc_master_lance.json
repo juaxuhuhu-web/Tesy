@@ -1,0 +1,331 @@
+{
+ "format_version": "1.21.0",
+ "minecraft:entity": {
+  "description": {
+   "identifier": "uc:master_lance",
+   "is_spawnable": true,
+   "is_summonable": true,
+   "properties": {
+    "uc:move": {
+     "type": "int",
+     "range": [
+      0,
+      16
+     ],
+     "default": 0,
+     "client_sync": true
+    }
+   }
+  },
+  "component_groups": {
+   "uc:ai": {
+    "minecraft:behavior.hurt_by_target": {
+     "priority": 1,
+     "entity_types": {
+      "filters": {
+       "none_of": [
+        {
+         "test": "has_ability",
+         "subject": "other",
+         "value": "instabuild"
+        }
+       ]
+      }
+     },
+     "alert_same_type": true
+    },
+    "minecraft:behavior.random_stroll": {
+     "priority": 6,
+     "speed_multiplier": 0.8
+    },
+    "minecraft:behavior.look_at_player": {
+     "priority": 7,
+     "look_distance": 8
+    },
+    "minecraft:behavior.random_look_around": {
+     "priority": 8
+    },
+    "minecraft:behavior.delayed_attack": {
+     "priority": 2,
+     "attack_once": false,
+     "track_target": true,
+     "require_complete_path": false,
+     "random_stop_interval": 0,
+     "reach_multiplier": 1.6,
+     "speed_multiplier": 1.2,
+     "attack_duration": 1.2,
+     "hit_delay_pct": 0.4
+    }
+   },
+   "uc:keep": {
+    "minecraft:persistent": {}
+   },
+   "uc:w0": {
+    "minecraft:variant": {
+     "value": 0
+    }
+   },
+   "uc:skin_0": {
+    "minecraft:mark_variant": {
+     "value": 0
+    }
+   },
+   "uc:alert_player": {
+    "minecraft:behavior.nearest_attackable_target": {
+     "priority": 2,
+     "must_see": false,
+     "reselect_targets": true,
+     "within_radius": 40,
+     "entity_types": [
+      {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "player"
+         },
+         {
+          "test": "has_ability",
+          "subject": "other",
+          "operator": "!=",
+          "value": "instabuild"
+         }
+        ]
+       },
+       "max_dist": 40
+      }
+     ]
+    }
+   },
+   "uc:alert_mob": {
+    "minecraft:behavior.nearest_attackable_target": {
+     "priority": 2,
+     "must_see": false,
+     "reselect_targets": true,
+     "within_radius": 40,
+     "entity_types": [
+      {
+       "filters": {
+        "any_of": [
+         {
+          "all_of": [
+           {
+            "test": "is_family",
+            "subject": "other",
+            "value": "monster"
+           },
+           {
+            "test": "is_family",
+            "subject": "other",
+            "operator": "!=",
+            "value": "creeper"
+           }
+          ]
+         },
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "bandit"
+         },
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "samurai_clan"
+         }
+        ],
+        "none_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "master"
+         }
+        ]
+       },
+       "max_dist": 40
+      }
+     ]
+    }
+   },
+   "uc:duel": {
+    "minecraft:boss": {
+     "should_darken_sky": false,
+     "hud_range": 48,
+     "name": "Sir Roland"
+    },
+    "minecraft:behavior.nearest_attackable_target": {
+     "priority": 1,
+     "must_see": false,
+     "reselect_targets": true,
+     "within_radius": 40,
+     "entity_types": [
+      {
+       "filters": {
+        "test": "is_family",
+        "subject": "other",
+        "value": "player"
+       },
+       "max_dist": 40
+      }
+     ]
+    }
+   }
+  },
+  "events": {
+   "minecraft:entity_spawned": {
+    "sequence": [
+     {
+      "add": {
+       "component_groups": [
+        "uc:ai"
+       ]
+      }
+     },
+     {
+      "randomize": [
+       {
+        "weight": 1,
+        "add": {
+         "component_groups": [
+          "uc:w0"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "randomize": [
+       {
+        "weight": 1,
+        "add": {
+         "component_groups": [
+          "uc:skin_0"
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "uc:keep": {
+    "add": {
+     "component_groups": [
+      "uc:keep"
+     ]
+    }
+   },
+   "uc:stun_on": {
+    "remove": {
+     "component_groups": [
+      "uc:ai"
+     ]
+    }
+   },
+   "uc:stun_off": {
+    "add": {
+     "component_groups": [
+      "uc:ai"
+     ]
+    }
+   },
+   "uc:alert_player": {
+    "add": {
+     "component_groups": [
+      "uc:alert_player"
+     ]
+    }
+   },
+   "uc:alert_mob": {
+    "add": {
+     "component_groups": [
+      "uc:alert_mob"
+     ]
+    }
+   },
+   "uc:alert_off": {
+    "remove": {
+     "component_groups": [
+      "uc:alert_player",
+      "uc:alert_mob"
+     ]
+    },
+    "add": {
+     "component_groups": [
+      "uc:ai"
+     ]
+    },
+    "reset_target": {}
+   },
+   "uc:duel_on": {
+    "add": {
+     "component_groups": [
+      "uc:duel"
+     ]
+    }
+   },
+   "uc:duel_off": {
+    "remove": {
+     "component_groups": [
+      "uc:duel"
+     ]
+    }
+   }
+  },
+  "components": {
+   "minecraft:type_family": {
+    "family": [
+     "master",
+     "boss",
+     "mob",
+     "humanoid"
+    ]
+   },
+   "minecraft:health": {
+    "value": 300,
+    "max": 300
+   },
+   "minecraft:attack": {
+    "damage": 10
+   },
+   "minecraft:collision_box": {
+    "width": 0.6,
+    "height": 1.9
+   },
+   "minecraft:physics": {},
+   "minecraft:pushable": {
+    "is_pushable": true,
+    "is_pushable_by_piston": true
+   },
+   "minecraft:movement": {
+    "value": 0.31
+   },
+   "minecraft:movement.basic": {},
+   "minecraft:jump.static": {},
+   "minecraft:can_climb": {},
+   "minecraft:navigation.walk": {
+    "can_path_over_water": true,
+    "avoid_water": true,
+    "avoid_damage_blocks": true,
+    "can_open_doors": true
+   },
+   "minecraft:breathable": {
+    "total_supply": 15,
+    "suffocate_time": 0
+   },
+   "minecraft:nameable": {},
+   "minecraft:loot": {
+    "table": "loot_tables/uc/master_lance_drops.json"
+   },
+   "minecraft:experience_reward": {
+    "on_death": "query.last_hit_by_player ? 150 : 0"
+   },
+   "minecraft:behavior.float": {
+    "priority": 0
+   },
+   "minecraft:knockback_resistance": {
+    "value": 0.6
+   },
+   "minecraft:persistent": {}
+  }
+ }
+}

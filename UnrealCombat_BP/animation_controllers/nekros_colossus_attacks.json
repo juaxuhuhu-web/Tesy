@@ -1,0 +1,129 @@
+{
+	"format_version": "1.19.0",
+	"animation_controllers": {
+		"controller.animation.nekros_colossus.attacks": {
+			"states": {
+				"default": {
+					"transitions": [
+						{
+							"normal_attack": "query.is_delayed_attacking&&query.variant==5"
+						},
+						{
+							"claw_attack": "query.is_delayed_attacking&&query.variant==9"
+						},
+						{
+							"heavy_attack": "query.is_delayed_attacking&&query.variant==6"
+						},
+						{
+							"heavy_claw_attack": "query.is_delayed_attacking&&query.variant==7"
+						},
+						{
+							"ram_attack": "query.is_delayed_attacking&&query.variant==11"	
+						},
+						{
+							"spawn": "query.variant==4 && query.is_ignited"	
+						}
+					]
+				},
+				"ram_attack": {
+					"animations": [
+						"ram_attack"
+					],
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking || query.modified_move_speed <= 0.9"
+						}
+					],
+					"on_entry": [
+						"@s attacking"
+					],
+					"on_exit": [
+						"@s not_attacking",
+						"@s minecraft:static_event"
+					]
+				},
+				"spawn": {
+					"animations": [
+						"spawn"
+					],
+					"transitions": [
+						{
+							"default": "!query.variant==4"
+						}
+					],
+					"on_exit": [
+						"@s minecraft:static_event"
+					]
+				},
+				"normal_attack": {
+					"animations": [
+						"normal_attack"
+					],
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking || query.any_animation_finished"
+						}
+					],
+					"on_entry": [
+						"@s attacking"
+					],
+					"on_exit": [
+						"@s not_attacking",
+						"@s minecraft:static_event"
+					]
+				},
+				"claw_attack": {
+					"animations": [
+						"claw_attack"
+					],
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking || query.any_animation_finished"
+						}
+					],
+					"on_entry": [
+						"@s attacking"
+					],
+					"on_exit": [
+						"@s not_attacking",
+						"@s minecraft:static_event"
+					]
+				},
+				"heavy_attack": {
+					"animations": [
+						"heavy_attack"
+					],
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking || query.any_animation_finished"
+						}
+					],
+					"on_entry": [
+						"@s attacking"
+					],
+					"on_exit": [
+						"@s not_attacking",
+						"@s minecraft:static_event"
+					]
+				},
+				"heavy_claw_attack": {
+					"animations": [
+						"heavy_claw_attack"
+					],
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking || query.any_animation_finished"
+						}
+					],
+					"on_entry": [
+						"@s attacking"
+					],
+					"on_exit": [
+						"@s not_attacking",
+						"@s minecraft:static_event"
+					]
+				}
+			}
+		}
+	}
+}

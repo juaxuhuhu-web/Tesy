@@ -1,0 +1,69 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:item": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_shogun_chestplate",
+   "menu_category": {
+    "category": "equipment",
+    "group": "minecraft:itemGroup.name.chestplate"
+   }
+  },
+  "components": {
+   "minecraft:fire_resistant": {
+    "value": true
+   },
+   "lua_ma:lore": [
+    "\u00a7r\u00a79+0.25 Knockback Resistance"
+   ],
+   "minecraft:tags": {
+    "tags": [
+     "minecraft:transformable_items"
+    ]
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:enchantable": {
+    "value": 15,
+    "slot": "armor_torso"
+   },
+   "minecraft:durability": {
+    "max_durability": 592,
+    "damage_chance": {
+     "min": 60,
+     "max": 100
+    }
+   },
+   "minecraft:icon": {
+    "textures": {
+     "default": "lua_ma:lua_ma_shogun_chestplate"
+    }
+   },
+   "minecraft:wearable": {
+    "protection": 10,
+    "slot": "slot.armor.chest"
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "lua_ma:steel_plate"
+      ],
+      "repair_amount": "query.max_durability * 0.25"
+     },
+     {
+      "items": [
+       "minecraft:netherite_scrap"
+      ],
+      "repair_amount": "query.max_durability * 0.25"
+     },
+     {
+      "items": [
+       "minecraft:iron_ingot"
+      ],
+      "repair_amount": "query.max_durability * 0.25"
+     }
+    ]
+   },
+   "minecraft:display_name": {}
+  }
+ }
+}

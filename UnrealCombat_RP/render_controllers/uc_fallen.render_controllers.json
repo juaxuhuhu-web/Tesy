@@ -1,0 +1,141 @@
+{
+ "format_version": "1.8.0",
+ "render_controllers": {
+  "controller.render.uc_fallen_body": {
+   "arrays": {
+    "geometries": {
+     "Array.g": [
+      "Geometry.skeleton",
+      "Geometry.skeleton",
+      "Geometry.zombie",
+      "Geometry.skeleton",
+      "Geometry.skeleton",
+      "Geometry.zombie"
+     ]
+    },
+    "textures": {
+     "Array.t": [
+      "Texture.skeleton",
+      "Texture.skeleton",
+      "Texture.zombie",
+      "Texture.skeleton",
+      "Texture.skeleton",
+      "Texture.zombie"
+     ]
+    }
+   },
+   "geometry": "Array.g[math.clamp(query.mark_variant, 0, 5)]",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Array.t[math.clamp(query.mark_variant, 0, 5)]"
+   ]
+  },
+  "controller.render.uc_fallen_sword": {
+   "geometry": "Geometry.sword",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Texture.sword"
+   ]
+  },
+  "controller.render.uc_fallen_helmet": {
+   "arrays": {
+    "textures": {
+     "Array.t": [
+      "Texture.a_knight",
+      "Texture.a_templar",
+      "Texture.a_knight",
+      "Texture.a_knight",
+      "Texture.a_shogun",
+      "Texture.a_templar"
+     ]
+    }
+   },
+   "geometry": "Geometry.a_helmet",
+   "materials": [
+    {
+     "*": "Material.armor"
+    }
+   ],
+   "textures": [
+    "Array.t[math.clamp(query.mark_variant, 0, 5)]"
+   ]
+  },
+  "controller.render.uc_fallen_chestplate": {
+   "arrays": {
+    "textures": {
+     "Array.t": [
+      "Texture.a_knight",
+      "Texture.a_templar",
+      "Texture.a_knight",
+      "Texture.a_knight",
+      "Texture.a_shogun",
+      "Texture.a_templar"
+     ]
+    }
+   },
+   "geometry": "Geometry.a_chestplate",
+   "materials": [
+    {
+     "*": "Material.armor"
+    }
+   ],
+   "textures": [
+    "Array.t[math.clamp(query.mark_variant, 0, 5)]"
+   ]
+  },
+  "controller.render.uc_fallen_leggings": {
+   "arrays": {
+    "textures": {
+     "Array.t": [
+      "Texture.a_knight",
+      "Texture.a_templar",
+      "Texture.a_knight",
+      "Texture.a_knight",
+      "Texture.a_shogun",
+      "Texture.a_templar"
+     ]
+    }
+   },
+   "geometry": "Geometry.a_leggings",
+   "materials": [
+    {
+     "*": "Material.armor"
+    }
+   ],
+   "textures": [
+    "Array.t[math.clamp(query.mark_variant, 0, 5)]"
+   ]
+  },
+  "controller.render.uc_fallen_boots": {
+   "arrays": {
+    "textures": {
+     "Array.t": [
+      "Texture.a_knight",
+      "Texture.a_templar",
+      "Texture.a_knight",
+      "Texture.a_knight",
+      "Texture.a_shogun",
+      "Texture.a_templar"
+     ]
+    }
+   },
+   "geometry": "Geometry.a_boots",
+   "materials": [
+    {
+     "*": "Material.armor"
+    }
+   ],
+   "textures": [
+    "Array.t[math.clamp(query.mark_variant, 0, 5)]"
+   ]
+  }
+ }
+}

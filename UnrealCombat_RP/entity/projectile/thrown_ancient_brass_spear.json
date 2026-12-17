@@ -1,0 +1,24 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "fc:thrown_ancient_brass_spear",
+            "materials": {
+                "default": "entity_alphatest"
+            },
+            "textures": {
+                "default": "textures/entities/nekros_knight_1"
+            },
+            "animations": {
+                "move": "animation.weapon.default_thrown"
+            },
+            "scripts": {
+                "animate": ["move"]
+            },
+            "geometry": {
+                "default": "geometry.thrown_ancient_brass_spear"
+            },
+            "render_controllers": ["controller.render.default"]
+        }
+    }
+}

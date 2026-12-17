@@ -1,0 +1,430 @@
+{
+	"format_version": "1.18.0",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "dat:trader",
+			"is_spawnable": true,
+			"is_summonable": true,
+			"is_experimental": false
+		},
+		"component_groups": {
+			"interact": {
+				"minecraft:interact": {
+					"interactions": [
+						{
+							"use_item": true,
+							"interact_text": "recruit",
+							"on_interact": {
+								"filters": {
+									"all_of": [
+										{
+											"test": "has_equipment",
+											"subject": "other",
+											"operator": "equals",
+											"value": "minecraft:iron_sword"
+										},
+										{
+											"test": "has_tag",
+											"subject": "player",
+											"operator": "==",
+											"value": "rus1"
+										},
+										{
+											"test": "is_sneaking",
+											"subject": "player",
+											"operator": "equals",
+											"value": true
+										},
+										{
+											"test": "is_family",
+											"subject": "other",
+											"value": "player"
+										}
+									]
+								},
+								"event": "rus1",
+								"target": "self"
+							}
+						},
+						{
+							"use_item": true,
+							"interact_text": "recruit",
+							"on_interact": {
+								"filters": {
+									"all_of": [
+										{
+											"test": "has_equipment",
+											"subject": "other",
+											"operator": "equals",
+											"value": "minecraft:iron_sword"
+										},
+										{
+											"test": "has_tag",
+											"subject": "player",
+											"operator": "==",
+											"value": "ger1"
+										},
+										{
+											"test": "is_sneaking",
+											"subject": "player",
+											"operator": "equals",
+											"value": true
+										},
+										{
+											"test": "is_family",
+											"subject": "other",
+											"value": "player"
+										}
+									]
+								},
+								"event": "ger1",
+								"target": "self"
+							}
+						},
+						{
+							"use_item": true,
+							"interact_text": "recruit",
+							"on_interact": {
+								"filters": {
+									"all_of": [
+										{
+											"test": "has_equipment",
+											"subject": "other",
+											"operator": "equals",
+											"value": "minecraft:iron_sword"
+										},
+										{
+											"test": "has_tag",
+											"subject": "player",
+											"operator": "==",
+											"value": "mon"
+										},
+										{
+											"test": "is_sneaking",
+											"subject": "player",
+											"operator": "equals",
+											"value": true
+										},
+										{
+											"test": "is_family",
+											"subject": "other",
+											"value": "player"
+										}
+									]
+								},
+								"event": "mon",
+								"target": "self"
+							}
+						},
+						{
+							"use_item": true,
+							"interact_text": "bank",
+							"on_interact": {
+								"filters": {
+									"all_of": [
+										{
+											"test": "has_equipment",
+											"subject": "other",
+											"operator": "equals",
+											"value": "minecraft:emerald_block"
+										},
+										{
+											"test": "is_sneaking",
+											"subject": "player",
+											"operator": "equals",
+											"value": true
+										},
+										{
+											"test": "is_family",
+											"subject": "other",
+											"value": "player"
+										}
+									]
+								},
+								"event": "bank",
+								"target": "self"
+							}
+						},
+						{
+							"use_item": true,
+							"interact_text": "engineer",
+							"on_interact": {
+								"filters": {
+									"all_of": [
+										{
+											"test": "has_equipment",
+											"subject": "other",
+											"operator": "equals",
+											"value": "minecraft:iron_axe"
+										},
+										{
+											"test": "is_sneaking",
+											"subject": "player",
+											"operator": "equals",
+											"value": true
+										},
+										{
+											"test": "is_family",
+											"subject": "other",
+											"value": "player"
+										}
+									]
+								},
+								"event": "engineer",
+								"target": "self"
+							}
+						}
+					]
+				}
+			},
+			"rus1": {
+				"minecraft:variant": {
+					"value": 1
+				},
+				"minecraft:skin_id": {
+					"value": 1
+				},
+				"minecraft:economy_trade_table": {
+					"display_name": "Recruit",
+					"table": "trading/dat/entities/trade1.json",
+					"new_screen": true
+				}
+			},
+			"ger1": {
+				"minecraft:economy_trade_table": {
+					"display_name": "Recruit",
+					"table": "trading/dat/entities/trade2.json",
+					"new_screen": true
+				},
+				"minecraft:variant": {
+					"value": 2
+				},
+				"minecraft:skin_id": {
+					"value": 1
+				}
+			},
+			"mon": {
+				"minecraft:economy_trade_table": {
+					"display_name": "Recruit",
+					"table": "trading/dat/entities/trade5.json",
+					"new_screen": true
+				},
+				"minecraft:skin_id": {
+					"value": 1
+				},
+				"minecraft:variant": {
+					"value": 2
+				}
+			},
+			"engineer": {
+				"minecraft:economy_trade_table": {
+					"display_name": "Machine shop",
+					"table": "trading/dat/entities/trade3.json",
+					"new_screen": true
+				},
+				"minecraft:skin_id": {
+					"value": 2
+				},
+				"minecraft:variant": {
+					"value": 3
+				}
+			},
+			"bank": {
+				"minecraft:economy_trade_table": {
+					"display_name": "Bank",
+					"table": "trading/dat/entities/trade4.json",
+					"new_screen": true
+				},
+				"minecraft:skin_id": {
+					"value": 3
+				},
+				"minecraft:variant": {
+					"value": 4
+				}
+			}
+		},
+		"components": {
+			"minecraft:behavior.trade_with_player": {
+				"priority": 1
+			},
+			"minecraft:behavior.trade_interest": {
+				"priority": 3,
+				"within_radius": 6,
+				"interest_time": 45,
+				"remove_item_time": 1,
+				"carried_item_switch_time": 2,
+				"cooldown": 2
+			},
+			"minecraft:behavior.look_at_trading_player": {
+				"priority": 2
+			},
+			"minecraft:behavior.tempt": {
+				"priority": 4,
+				"items": [
+					"minecraft:diamond"
+				],
+				"speed_multiplier": 1
+			},
+			"minecraft:is_baby": {},
+			"minecraft:is_hidden_when_invisible": {},
+			"minecraft:collision_box": {
+				"width": 0.6,
+				"height": 1.9
+			},
+			"minecraft:type_family": {
+				"family": [
+					"trader"
+				]
+			},
+			"minecraft:conditional_bandwidth_optimization": {},
+			"minecraft:experience_reward": {
+				"on_death": "query.last_hit_by_player ? 10 : 0"
+			},
+			"minecraft:breathable": {
+				"total_supply": 15,
+				"suffocate_time": 0
+			},
+			"minecraft:health": {
+				"value": 50,
+				"max": 50
+			},
+			"minecraft:hurt_on_condition": {
+				"damage_conditions": [
+					{
+						"filters": {
+							"test": "in_lava",
+							"subject": "self",
+							"operator": "==",
+							"value": true
+						},
+						"cause": "lava",
+						"damage_per_tick": 4
+					}
+				]
+			},
+			"minecraft:movement": {
+				"value": 0.30
+			},
+			"minecraft:navigation.walk": {
+				"can_path_over_water": true,
+				"can_open_doors": true,
+				"avoid_water": true
+			},
+			"minecraft:annotation.open_door": {},
+			"minecraft:movement.basic": {},
+			"minecraft:jump.static": {},
+			"minecraft:nameable": {},
+			"minecraft:behavior.look_at_player": {
+				"priority": 8,
+				"look_distance": 8
+			},
+			"minecraft:behavior.random_look_around": {
+				"priority": 9
+			},
+			"minecraft:physics": {},
+			"minecraft:pushable": {
+				"is_pushable": true,
+				"is_pushable_by_piston": true
+			},
+			"minecraft:follow_range": {
+				"value": 128
+			},
+			"minecraft:behavior.float": {
+				"priority": 0
+			},
+			"minecraft:behavior.move_to_land": {
+				"priority": 5,
+				"goal_radius": 0.5,
+				"search_range": 16,
+				"search_height": 5,
+				"speed_multiplier": 1
+			},
+			"minecraft:behavior.hurt_by_target": {}
+		},
+		"events": {
+			"rus1": {
+				"remove": {
+					"component_groups": [
+						"ger1",
+						"engineer",
+						"bank",
+						"mon"
+					]
+				},
+				"add": {
+					"component_groups": [
+						"rus1"
+					]
+				}
+			},
+			"ger1": {
+				"remove": {
+					"component_groups": [
+						"rus1",
+						"engineer",
+						"bank",
+						"mon"
+					]
+				},
+				"add": {
+					"component_groups": [
+						"ger1"
+					]
+				}
+			},
+			"mon": {
+				"remove": {
+					"component_groups": [
+						"rus1",
+						"engineer",
+						"bank",
+						"ger1"
+					]
+				},
+				"add": {
+					"component_groups": [
+						"mon"
+					]
+				}
+			},
+			"engineer": {
+				"remove": {
+					"component_groups": [
+						"rus1",
+						"ger1",
+						"bank",
+						"mon"
+					]
+				},
+				"add": {
+					"component_groups": [
+						"engineer"
+					]
+				}
+			},
+			"bank": {
+				"remove": {
+					"component_groups": [
+						"rus1",
+						"ger1",
+						"engineer",
+						"mon"
+					]
+				},
+				"add": {
+					"component_groups": [
+						"bank"
+					]
+				}
+			},
+			"minecraft:entity_spawned": {
+				"add": {
+					"component_groups": [
+						"bank",
+						"interact"
+					]
+				}
+			}
+		}
+	}
+}

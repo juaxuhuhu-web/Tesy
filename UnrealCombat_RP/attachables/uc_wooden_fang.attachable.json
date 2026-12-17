@@ -1,0 +1,33 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:attachable": {
+  "description": {
+   "identifier": "uc:wooden_fang",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/uc_wood_fang"
+   },
+   "geometry": {
+    "default": "geometry.uc_fang"
+   },
+   "animations": {
+    "vis": "animation.uc.vis.fang.drawn",
+    "wood_hide": "animation.uc.wood.hide.fang"
+   },
+   "scripts": {
+    "animate": [
+     "vis",
+     "wood_hide"
+    ],
+    "pre_animation": [
+     "v.is_first_person = c.is_first_person;"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.uc_weapon"
+   ]
+  }
+ }
+}

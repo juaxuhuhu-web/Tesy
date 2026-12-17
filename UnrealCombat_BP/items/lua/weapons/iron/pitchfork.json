@@ -1,0 +1,124 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "lua_ma:pitchfork",
+      "menu_category": {
+        "category": "equipment",
+        "group": "minecraft:itemGroup.name.hoe"
+      }
+    },
+    "components": {
+      "lua_ma:on_mine_block": {},
+      "lua_ma:transform_block": {
+        "affect_tags": [ "grass", "dirt" ],
+        "transform_to": "minecraft:farmland",
+
+        "specific_transformations": {
+          "minecraft:farmland": null
+        },
+
+        "sfx": {
+          "sound": "use.grass"
+        }
+      },
+
+      "minecraft:tags": {
+        "tags": [
+          "minecraft:is_tool",
+          "minecraft:is_hoe"
+        ]
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:damage": 4,
+      "minecraft:enchantable": {
+        "slot": "hoe",
+        "value": 14
+      },
+      "minecraft:digger": {
+        "use_efficiency": true,
+        "destroy_speeds": [
+          {
+            "block": {
+              "tags": "q.any_tag('minecraft:is_hoe_item_destructible')"
+            },
+            "speed": 6
+          },
+          {
+            "block": "minecraft:mangrove_leaves",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:moss_block",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:leaves",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:shroomlight",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:sponge",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:target",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:hay_block",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:leaves2",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:warped_wart_block",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:nether_wart_block",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:sculk",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:sculk_catalyst",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:sculk_shrieker",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:sculk_vein",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:sculk_sensor",
+            "speed": 6
+          },
+          {
+            "block": "minecraft:dried_kelp_block",
+            "speed": 6
+          }
+        ]
+      },
+      "minecraft:icon": {
+        "textures": {
+          "default": "lua_ma:pitchfork"
+        }
+      },
+      "minecraft:durability": {
+        "max_durability": 250
+      }
+    }
+  }
+}

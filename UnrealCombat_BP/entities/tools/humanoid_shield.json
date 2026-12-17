@@ -1,0 +1,133 @@
+{
+	"format_version": "1.21.30",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "fc:shield_allied",
+			"is_summonable": true,
+			"is_spawnable": false
+		},
+		"component_groups": {
+			"despawn": {
+				"minecraft:instant_despawn": {
+					"remove_child_entities": true
+				}
+			}
+		},
+		"components": {
+			"minecraft:type_family": {
+				"family": [
+					"shield",
+					"despawn"
+				]
+			},
+			"minecraft:reflect_projectiles": {
+				"reflected_projectiles": [
+					"arrow",
+					"wind_charge_projectile",
+					"fireball",
+					"small_fireball",
+					"snowball"
+				],
+				"reflection_scale": 0.5,
+				"azimuth_angle": "180+math.random(-1.0,1.0)"
+			},
+			"minecraft:health": {
+				"value": 800,
+				"max": 800
+			},
+			"minecraft:collision_box": {
+				"height": 1.1,
+				"width": 1
+			},
+			"minecraft:breathable": {
+				"total_supply": 15,
+				"suffocate_time": 0,
+				"breathes_air": true,
+				"breathes_water": true,
+				"breathes_lava": true,
+				"breathes_solids": true
+			},
+			"minecraft:environment_sensor": {
+				"triggers": [
+					{
+						"filters": {
+							"all_of": [
+								{
+									"test": "is_riding",
+									"subject": "self",
+									"value": false
+								}
+							]
+						},
+						"event": "despawn",
+						"target": "self"
+					}
+				]
+			},
+			"minecraft:damage_sensor": {
+				"triggers": [
+					{
+						"on_damage": {
+							"filters": {
+								"all_of": [
+									{
+										"test": "is_family",
+										"subject": "other",
+										"value": "despawn"
+									}
+								]
+							}
+						},
+						"deals_damage": false
+					},
+					{
+						"cause": "projectile",
+						"deals_damage": true,
+						"damage_multiplier": 0.02
+					},
+					{
+						"cause": "entity_attack",
+						"damage_multiplier": 0.1
+					},
+					{
+						"cause": "piston",
+						"deals_damage": false
+					},
+					{
+						"on_damage": {
+							"filters": {
+								"all_of": [
+									{
+										"test": "has_damage",
+										"subject": "self",
+										"operator": "==",
+										"value": "fatal"
+									}
+								]
+							},
+							"event": "despawn",
+							"target": "self"
+						}
+					},
+					{
+						"cause": "drowning",
+						"deals_damage": false
+					},
+					{
+						"cause": "fire",
+						"deals_damage": false
+					}
+				]
+			}
+		},
+		"events": {
+			"despawn": {
+				"add": {
+					"component_groups": [
+						"despawn"
+					]
+				}
+			}
+		}
+	}
+}

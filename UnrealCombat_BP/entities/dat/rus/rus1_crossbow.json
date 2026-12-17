@@ -1,0 +1,733 @@
+{
+ "format_version": "1.18.0",
+ "minecraft:entity": {
+  "description": {
+   "identifier": "dat:rus1_crossbow",
+   "is_spawnable": true,
+   "is_summonable": true,
+   "is_experimental": false
+  },
+  "component_groups": {
+   "soldier_attack": {
+    "minecraft:behavior.nearest_attackable_target": {
+     "priority": 4,
+     "must_see": true,
+     "reselect_targets": true,
+     "must_reach": false,
+     "within_radius": 126,
+     "entity_types": [
+      {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "operator": "!=",
+          "value": "rus1"
+         },
+         {
+          "test": "is_family",
+          "subject": "other",
+          "operator": "==",
+          "value": "dat_soldier"
+         },
+         {
+          "test": "has_tag",
+          "subject": "self",
+          "operator": "==",
+          "value": "attack"
+         }
+        ]
+       },
+       "max_dist": 126,
+       "priority": 4
+      },
+      {
+       "filters": {
+        "all_of": [
+         {
+          "test": "has_tag",
+          "subject": "other",
+          "operator": "!=",
+          "value": "rus1"
+         },
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "player"
+         },
+         {
+          "test": "has_tag",
+          "subject": "self",
+          "operator": "==",
+          "value": "attack"
+         }
+        ]
+       },
+       "max_dist": 126,
+       "priority": 4
+      },
+      {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "operator": "!=",
+          "value": "rus1"
+         },
+         {
+          "test": "is_family",
+          "subject": "other",
+          "operator": "==",
+          "value": "dat_soldier"
+         },
+         {
+          "test": "has_tag",
+          "subject": "self",
+          "operator": "!=",
+          "value": "attack"
+         }
+        ]
+       },
+       "max_dist": 36,
+       "priority": 0
+      },
+      {
+       "filters": {
+        "all_of": [
+         {
+          "test": "has_tag",
+          "subject": "other",
+          "operator": "!=",
+          "value": "rus1"
+         },
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "player"
+         },
+         {
+          "test": "has_tag",
+          "subject": "self",
+          "operator": "!=",
+          "value": "attack"
+         }
+        ]
+       },
+       "max_dist": 36,
+       "priority": 0
+      },
+      {
+       "filters": {
+        "any_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "monster"
+         },
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "illager"
+         },
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "undead"
+         }
+        ]
+       },
+       "max_dist": 20,
+       "priority": 1
+      }
+     ]
+    }
+   },
+   "caption": {
+    "minecraft:variant": {
+     "value": 2
+    },
+    "minecraft:behavior.tempt": {
+     "priority": 4,
+     "items": [
+      "dat:red1_flag"
+     ],
+     "speed_multiplier": 1
+    },
+    "minecraft:type_family": {
+     "family": [
+      "caption_trus1",
+      "dat_soldier",
+      "rus1",
+      "rus1_ranged"
+     ]
+    }
+   },
+   "soldier": {
+    "minecraft:type_family": {
+     "family": [
+      "dat_soldier",
+      "rus1",
+      "rus1_ranged"
+     ]
+    },
+    "minecraft:variant": {
+     "value": 1
+    }
+   },
+   "trained": {
+    "minecraft:mark_variant": {
+     "value": 1
+    },
+    "minecraft:health": {
+     "value": 30,
+     "max": 35
+    },
+    "minecraft:knockback_resistance": {
+     "value": 0.25,
+     "max": 0.3
+    }
+   },
+   "expert": {
+    "minecraft:mark_variant": {
+     "value": 2
+    },
+    "minecraft:health": {
+     "value": 60,
+     "max": 65
+    },
+    "minecraft:knockback_resistance": {
+     "value": 0.5,
+     "max": 0.5
+    }
+   },
+   "elite": {
+    "minecraft:mark_variant": {
+     "value": 3
+    },
+    "minecraft:health": {
+     "value": 95,
+     "max": 100
+    },
+    "minecraft:knockback_resistance": {
+     "value": 0.75,
+     "max": 0.8
+    }
+   },
+   "check_mode": {
+    "minecraft:target_nearby_sensor": {
+     "inside_range": 4,
+     "outside_range": 5,
+     "on_inside_range": {
+      "event": "melee_mode",
+      "target": "self"
+     },
+     "on_outside_range": {
+      "event": "ranged_mode",
+      "target": "self"
+     }
+    }
+   },
+   "ranged_mode": {
+    "minecraft:behavior.avoid_mob_type": {
+     "priority": 0,
+     "entity_types": [
+      {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "operator": "!=",
+          "value": "rus1"
+         },
+         {
+          "test": "is_family",
+          "subject": "other",
+          "operator": "==",
+          "value": "dat_soldier"
+         }
+        ]
+       },
+       "max_dist": 8
+      },
+      {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "player"
+         },
+         {
+          "test": "has_tag",
+          "subject": "other",
+          "operator": "!=",
+          "value": "rus1"
+         }
+        ]
+       },
+       "max_dist": 8
+      }
+     ]
+    },
+    "minecraft:behavior.ranged_attack": {
+     "priority": 3,
+     "attack_interval_min": 1,
+     "attack_interval_max": 1,
+     "attack_radius": 32,
+     "speed_multiplier": 0.6
+    },
+    "minecraft:behavior.charge_held_item": {
+     "priority": 3,
+     "items": [
+      "minecraft:arrow"
+     ]
+    },
+    "minecraft:shooter": {
+     "def": "dat:arrow"
+    },
+    "minecraft:skin_id": {
+     "value": 10
+    },
+    "minecraft:equipment": {
+     "table": "loot_tables/dat/crossbow.json"
+    }
+   },
+   "melee_mode": {
+    "minecraft:behavior.delayed_attack": {
+     "attack_duration": 0.5,
+     "hit_delay_pct": 0.3,
+     "reach_multiplier": 1.8,
+     "speed_multiplier": 1.0,
+     "priority": 4
+    },
+    "minecraft:timer": {
+     "time": [
+      30,
+      50
+     ],
+     "time_down_event": {
+      "event": "ranged_mode"
+     },
+     "randomInterval": true,
+     "looping": false
+    },
+    "minecraft:skin_id": {
+     "value": 1
+    },
+    "minecraft:equipment": {
+     "table": "loot_tables/dat/sword.json"
+    }
+   }
+  },
+  "components": {
+   "minecraft:attack": {
+    "damage": 1
+   },
+   "minecraft:is_hidden_when_invisible": {},
+   "minecraft:collision_box": {
+    "width": 0.6,
+    "height": 1.9
+   },
+   "minecraft:type_family": {
+    "family": [
+     "rus1"
+    ]
+   },
+   "minecraft:conditional_bandwidth_optimization": {},
+   "minecraft:experience_reward": {
+    "on_death": "query.last_hit_by_player ? 10 : 0"
+   },
+   "minecraft:breathable": {
+    "total_supply": 15,
+    "suffocate_time": 0
+   },
+   "minecraft:health": {
+    "value": 30,
+    "max": 35
+   },
+   "minecraft:hurt_on_condition": {
+    "damage_conditions": [
+     {
+      "filters": {
+       "test": "in_lava",
+       "subject": "self",
+       "operator": "==",
+       "value": true
+      },
+      "cause": "lava",
+      "damage_per_tick": 4
+     }
+    ]
+   },
+   "minecraft:movement": {
+    "value": 0.3
+   },
+   "minecraft:navigation.walk": {
+    "can_path_over_water": true,
+    "can_open_doors": true,
+    "avoid_water": true
+   },
+   "minecraft:annotation.open_door": {},
+   "minecraft:movement.basic": {},
+   "minecraft:jump.static": {},
+   "minecraft:nameable": {},
+   "minecraft:behavior.hurt_by_target": {
+    "priority": 1,
+    "entity_types": [
+     {
+      "filters": {
+       "all_of": [
+        {
+         "test": "has_tag",
+         "subject": "other",
+         "operator": "!=",
+         "value": "red_team"
+        },
+        {
+         "test": "is_family",
+         "subject": "other",
+         "value": "player"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "minecraft:behavior.look_at_player": {
+    "priority": 8,
+    "look_distance": 8
+   },
+   "minecraft:physics": {},
+   "minecraft:pushable": {
+    "is_pushable": true,
+    "is_pushable_by_piston": true
+   },
+   "minecraft:follow_range": {
+    "value": 128
+   },
+   "minecraft:damage_sensor": {
+    "triggers": [
+     {
+      "on_damage": {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "rus1"
+         },
+         {
+          "test": "has_damage",
+          "operator": "==",
+          "value": "attack"
+         }
+        ]
+       }
+      },
+      "deals_damage": false
+     },
+     {
+      "on_damage": {
+       "filters": {
+        "all_of": [
+         {
+          "test": "has_tag",
+          "subject": "other",
+          "value": "rus1"
+         },
+         {
+          "test": "has_damage",
+          "operator": "==",
+          "value": "attack"
+         }
+        ]
+       }
+      },
+      "deals_damage": false
+     }
+    ]
+   },
+   "minecraft:behavior.float": {
+    "priority": 0
+   },
+   "minecraft:interact": {
+    "interactions": [
+     {
+      "use_item": true,
+      "interact_text": "Expert",
+      "on_interact": {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "player"
+         },
+         {
+          "test": "is_family",
+          "subject": "self",
+          "value": "rus1"
+         },
+         {
+          "test": "has_tag",
+          "subject": "player",
+          "operator": "==",
+          "value": "rus1"
+         },
+         {
+          "test": "is_mark_variant",
+          "subject": "self",
+          "operator": "==",
+          "value": 1
+         },
+         {
+          "test": "has_equipment",
+          "subject": "other",
+          "domain": "hand",
+          "value": "minecraft:gold_block"
+         }
+        ]
+       },
+       "event": "expert",
+       "target": "self"
+      }
+     },
+     {
+      "use_item": true,
+      "interact_text": "Elite",
+      "on_interact": {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "player"
+         },
+         {
+          "test": "is_family",
+          "subject": "self",
+          "value": "rus1"
+         },
+         {
+          "test": "has_tag",
+          "subject": "player",
+          "operator": "==",
+          "value": "rus1"
+         },
+         {
+          "test": "is_mark_variant",
+          "subject": "self",
+          "operator": "==",
+          "value": 2
+         },
+         {
+          "test": "has_equipment",
+          "subject": "other",
+          "domain": "hand",
+          "value": "minecraft:gold_block"
+         }
+        ]
+       },
+       "event": "elite",
+       "target": "self"
+      }
+     },
+     {
+      "use_item": true,
+      "interact_text": "caption",
+      "on_interact": {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "player"
+         },
+         {
+          "test": "is_family",
+          "subject": "self",
+          "value": "rus1"
+         },
+         {
+          "test": "has_tag",
+          "subject": "player",
+          "operator": "==",
+          "value": "rus1"
+         },
+         {
+          "test": "is_mark_variant",
+          "subject": "self",
+          "operator": "==",
+          "value": 3
+         },
+         {
+          "test": "is_variant",
+          "subject": "self",
+          "operator": "!=",
+          "value": 2
+         },
+         {
+          "test": "has_equipment",
+          "subject": "other",
+          "domain": "hand",
+          "value": "minecraft:diamond_block"
+         }
+        ]
+       },
+       "event": "caption",
+       "target": "self"
+      }
+     }
+    ]
+   },
+   "minecraft:behavior.move_to_land": {
+    "priority": 5,
+    "goal_radius": 0.5,
+    "search_range": 16,
+    "search_height": 5,
+    "speed_multiplier": 1
+   },
+   "minecraft:healable": {
+    "items": [
+     {
+      "item": "minecraft:bread",
+      "heal_amount": 5
+     },
+     {
+      "item": "golden_apple",
+      "heal_amount": 15,
+      "effects": [
+       {
+        "name": "regeneration",
+        "amplifier": 2,
+        "duration": 10
+       },
+       {
+        "name": "resistance",
+        "amplifier": 1,
+        "duration": 120
+       }
+      ]
+     },
+     {
+      "item": "enchanted_golden_apple",
+      "heal_amount": 15,
+      "effects": [
+       {
+        "name": "regeneration",
+        "amplifier": 2,
+        "duration": 20
+       },
+       {
+        "name": "resistance",
+        "amplifier": 1,
+        "duration": 280
+       },
+       {
+        "name": "absorption",
+        "amplifier": 4,
+        "duration": 120
+       },
+       {
+        "name": "fire_resistance",
+        "amplifier": 1,
+        "duration": 280
+       }
+      ]
+     }
+    ]
+   },
+   "minecraft:tick_world": {
+    "never_despawn": true
+   },
+   "minecraft:can_climb": {},
+   "minecraft:equip_item": {},
+   "minecraft:behavior.equip_item": {
+    "priority": 2
+   }
+  },
+  "events": {
+   "minecraft:entity_spawned": {
+    "add": {
+     "component_groups": [
+      "trained",
+      "ranged_mode",
+      "soldier",
+      "check_mode",
+      "soldier_attack",
+      "normal"
+     ]
+    }
+   },
+   "ranged_mode": {
+    "remove": {
+     "component_groups": [
+      "melee_mode"
+     ]
+    },
+    "add": {
+     "component_groups": [
+      "ranged_mode"
+     ]
+    }
+   },
+   "melee_mode": {
+    "add": {
+     "component_groups": [
+      "melee_mode"
+     ]
+    },
+    "remove": {
+     "component_groups": [
+      "ranged_mode"
+     ]
+    }
+   },
+   "caption": {
+    "remove": {
+     "component_groups": [
+      "soldier"
+     ]
+    },
+    "add": {
+     "component_groups": [
+      "caption"
+     ]
+    }
+   },
+   "expert": {
+    "remove": {
+     "component_groups": [
+      "elite",
+      "trained",
+      "caption"
+     ]
+    },
+    "add": {
+     "component_groups": [
+      "soldier",
+      "expert"
+     ]
+    }
+   },
+   "elite": {
+    "remove": {
+     "component_groups": [
+      "expert",
+      "trained",
+      "caption"
+     ]
+    },
+    "add": {
+     "component_groups": [
+      "soldier",
+      "elite"
+     ]
+    }
+   }
+  }
+ }
+}

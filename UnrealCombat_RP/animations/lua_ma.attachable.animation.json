@@ -1,0 +1,22 @@
+{
+	"format_version": "1.10.0",
+	"animations": {
+		"animation.lua_ma.attachable.fp_attack": {
+			"loop": true,
+			"bones": {
+				"rightitem": {
+					"rotation": [
+						"v.is_first_person ? -(math.sin((1 - math.pow((1 - variable.attack_time), 4)) * 180) * 0.5 + math.sin(variable.attack_time * 180)) * -25.0 : 0",
+						"v.is_first_person ? -(math.sin((1 - math.pow((1 - variable.attack_time), 4)) * 180) ? (0.0 * math.sin((1 - math.pow((1 - variable.attack_time), 4)) * 180)) + 30.0 : 0.0) : 0",
+						0
+					],
+					"position": [
+						"v.is_first_person && v.attack_time ? -1 : 0",
+						"v.is_first_person && v.attack_time ? 1 : 0",
+						"v.is_first_person && v.attack_time ? 4 : 0"
+					]
+				}
+			}
+		}
+	}
+}

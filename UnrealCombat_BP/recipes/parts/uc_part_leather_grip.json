@@ -1,0 +1,32 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:part_leather_grip"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "L",
+   "K"
+  ],
+  "key": {
+   "L": {
+    "item": "minecraft:leather"
+   },
+   "K": {
+    "item": "minecraft:stick"
+   }
+  },
+  "unlock": [
+   {
+    "item": "minecraft:leather"
+   }
+  ],
+  "result": {
+   "item": "uc:part_leather_grip",
+   "count": 2
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+	"format_version": "1.16.0",
+	"animation_controllers": {
+		"controller.animation.fire": {
+			"states": {
+				"default": {
+					"transitions": [{
+						"shooting": "(1.0)"
+					}],
+					"on_entry": ["/particle dat:fire_particle ~~~"
+					
+					]
+				},
+				"shooting": {
+					"transitions": [{
+						"default": "(1.0)"
+					}],
+					"on_entry": ["/particle dat:fire_particle ~~~"]
+				}
+			}
+		}
+	}
+}

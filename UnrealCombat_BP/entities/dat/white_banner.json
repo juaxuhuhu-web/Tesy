@@ -1,0 +1,159 @@
+{
+ "format_version": "1.18",
+ "minecraft:entity": {
+  "description": {
+   "identifier": "dat:mon_banner",
+   "is_spawnable": true,
+   "is_summonable": true,
+   "is_experimental": false,
+   "animations": {
+    "flag": "animation.mon_banner"
+   },
+   "scripts": {
+    "animate": [
+     "flag"
+    ]
+   }
+  },
+  "component_groups": {
+   "despawn": {
+    "minecraft:instant_despawn": {}
+   }
+  },
+  "components": {
+   "minecraft:navigation.generic": {
+    "can_sink": false
+   },
+   "minecraft:knockback_resistance": {
+    "value": 99
+   },
+   "minecraft:damage_sensor": {
+    "triggers": [
+     {
+      "on_damage": {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "mon"
+         },
+         {
+          "test": "has_damage",
+          "operator": "==",
+          "value": "attack"
+         }
+        ]
+       }
+      },
+      "deals_damage": false
+     },
+     {
+      "on_damage": {
+       "filters": {
+        "all_of": [
+         {
+          "test": "has_tag",
+          "subject": "other",
+          "value": "mon"
+         },
+         {
+          "test": "has_damage",
+          "operator": "==",
+          "value": "attack"
+         }
+        ]
+       }
+      },
+      "deals_damage": false
+     }
+    ]
+   },
+   "minecraft:interact": {
+    "interactions": [
+     {
+      "add_items": {
+       "table": "loot_tables/dat/flag/mon_banner_item.json"
+      },
+      "interact_text": "Take",
+      "on_interact": {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "player"
+         },
+         {
+          "test": "is_sneaking",
+          "subject": "other",
+          "value": true
+         },
+         {
+          "test": "has_tag",
+          "subject": "player",
+          "operator": "==",
+          "value": "mon"
+         }
+        ]
+       },
+       "event": "despawn",
+       "target": "self"
+      }
+     }
+    ]
+   },
+   "minecraft:follow_range": {
+    "value": 160
+   },
+   "minecraft:navigation.walk": {
+    "can_path_over_water": true,
+    "avoid_water": true
+   },
+   "minecraft:movement": {
+    "value": 0
+   },
+   "minecraft:collision_box": {
+    "width": 0.4,
+    "height": 6
+   },
+   "minecraft:health": {
+    "value": 300,
+    "max": 300
+   },
+   "minecraft:persistent": {},
+   "minecraft:physics": {
+    "has_gravity": true,
+    "has_collision": true
+   },
+   "minecraft:pushable": {
+    "is_pushable": false,
+    "is_pushable_by_piston": false
+   },
+   "minecraft:type_family": {
+    "family": [
+     "mon_banner"
+    ]
+   },
+   "minecraft:fire_immune": false,
+   "minecraft:breathable": {
+    "breathes_solids": true,
+    "breathes_water": true,
+    "breathes_lava": false
+   },
+   "minecraft:tick_world": {
+    "never_despawn": true,
+    "radius": 2
+   }
+  },
+  "events": {
+   "despawn": {
+    "add": {
+     "component_groups": [
+      "despawn"
+     ]
+    }
+   }
+  }
+ }
+}

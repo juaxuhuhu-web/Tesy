@@ -1,0 +1,25 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "uc:blueprint_board_layout",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/uc_blueprint_layout"
+   },
+   "geometry": {
+    "default": "geometry.uc_blueprint_layout"
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ],
+   "scripts": {
+    "initialize": [
+     "variable.is_first_person = 0.0;"
+    ]
+   }
+  }
+ }
+}

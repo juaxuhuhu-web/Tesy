@@ -1,0 +1,95 @@
+{
+	"format_version": "1.21.80",
+	"animations": {
+		"animation.knight.attack": {
+			"animation_length": 2.68,
+			"loop": "hold_on_last_frame",
+			"timeline": {
+				"0.0": [
+					"@s invincible"
+				],
+				"0.51": [
+					"/summon knights:enemy_footsoldier_hit ~ ~ ~"
+				],
+				"0.52": [
+					"@s no_invincible"
+				],
+				"1.41": [
+					"/summon knights:enemy_footsoldier_hit ~ ~ ~",
+					"@s invincible"
+				],
+				"2.45": [
+					"/summon knights:enemy_footsoldier_hit ~ ~ ~"
+				],
+				"2.68": [
+					"@s no_invincible"
+				]
+			}
+		},
+		"animation.knight.attack_0": {
+			"animation_length": 1.3333,
+			"loop": "hold_on_last_frame",
+			"timeline": {
+				"0.0": [
+					"@s invincible"
+				],
+				"0.66": [
+					"/summon knights:enemy_footsoldier_hit ~ ~ ~"
+				],
+				"0.67": [
+					"@s no_invincible"
+				],
+				"0.7": [
+					"@s invincible"
+				],
+				"1.21": [
+					"/summon knights:enemy_footsoldier_hit ~ ~ ~"
+				],
+				"1.22": [
+					"@s no_invincible"
+				]
+			}
+		},
+		"animation.knight.attack_1": {
+			"animation_length": 0.97,
+			"loop": "hold_on_last_frame",
+			"timeline": {
+				"0.0": [
+					"@s hold_ground"
+				],
+				"0.95": [
+					"@s invincible",
+					"/summon knights:enemy_footsoldier_thrust ~ ~ ~"
+				],
+				"0.97": [
+					"@s no_invincible"
+				]
+			}
+		},
+		"animation.knight.attack_2": {
+			"animation_length": 2.36,
+			"loop": "hold_on_last_frame",
+			"timeline": {
+				"0.0": [
+					"@s invincible"
+				],
+				"0.51": [
+					"/summon knights:enemy_footsoldier_hit ~ ~ ~"
+				],
+				"0.52": [
+					"@s no_invincible"
+				],
+				"1.41": [
+					"/summon knights:enemy_footsoldier_hit ~ ~ ~",
+					"@s invincible"
+				],
+				"2.20": [
+					"/summon knights:enemy_footsoldier_thrust ~ ~ ~"
+				],
+				"2.21": [
+					"@s no_invincible"
+				]
+			}
+		}
+	}
+}

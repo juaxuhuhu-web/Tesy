@@ -1,0 +1,51 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:block": {
+  "description": {
+   "identifier": "sc:mug_empty",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "sc_mug_empty",
+     "render_method": "alpha_test"
+    }
+   },
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 0.1
+   },
+   "minecraft:destructible_by_explosion": {
+    "explosion_resistance": 1
+   },
+   "minecraft:display_name": "tile.sc:mug_empty.name",
+   "minecraft:geometry": "geometry.mug",
+   "minecraft:selection_box": {
+    "origin": [
+     -3,
+     0,
+     -3
+    ],
+    "size": [
+     6,
+     7,
+     6
+    ]
+   },
+   "minecraft:collision_box": false,
+   "minecraft:light_dampening": 0,
+   "minecraft:placement_filter": {
+    "conditions": [
+     {
+      "allowed_faces": [
+       "up"
+      ]
+     }
+    ]
+   },
+   "minecraft:loot": "loot_tables/sc/mug_empty.json"
+  }
+ }
+}

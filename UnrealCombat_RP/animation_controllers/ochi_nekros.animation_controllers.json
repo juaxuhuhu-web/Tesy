@@ -1,0 +1,123 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.ochi_nekros.walk_controller": {
+			"states": {
+				"default": {
+					"animations": [
+						{
+							"idle": "1"
+						}
+					],
+					"transitions": [
+						{
+							"walking": "query.modified_move_speed > 0.2"
+						}
+					],
+					"blend_transition": 0.5
+				},
+				"walking": {
+					"animations": [
+						{
+							"walk": "1"
+						}
+					],
+					"transitions": [
+						{
+							"default": "query.modified_move_speed <= 0.2"
+						}
+					],
+					"blend_transition": 0.5
+				}
+			}
+		},
+		"controller.animation.ochi_nekros.attack_controller": {
+			"states": {
+				"default": {
+					"transitions": [
+						{
+							"attack": "query.is_delayed_attacking"
+						}
+					],
+					"blend_transition": 0.2
+				},
+				"attack": {
+					"animations": [
+						"attack"
+					],
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking"
+						}
+					],
+					"blend_transition": 0
+				}
+			}
+		},
+		"controller.animation.ochi_nekros.riding_controller": {
+			"states": {
+				"default": {
+					"transitions": [
+						{
+							"ranged_attack": "query.is_riding"
+						}
+					],
+					"blend_transition": 0.2
+				},
+				"ranged_attack": {
+					"animations": [
+						"riding"
+					],
+					"transitions": [
+						{
+							"default": " !query.is_riding"
+						}
+					],
+					"blend_transition": 0.2
+				}
+			}
+		},
+		"controller.animation.ochi_nekros.ranged_attack_controller": {
+			"states": {
+				"default": {
+					"transitions": [
+						{
+							"ranged_attack": "query.has_target && query.is_ignited"
+						},
+						{
+							"attack": "query.is_delayed_attacking"
+						}
+					],
+					"blend_transition": 0.2
+				},
+				"ranged_attack": {
+					"animations": [
+						"ranged_attack_spear"
+					],
+					"transitions": [
+						{
+							"default": " !query.has_target"
+						},
+						{
+							"attack": "query.is_delayed_attacking"
+						}
+					],
+					"blend_transition": 0.2
+				},
+				"attack": {
+					"animations": [
+						{
+							"attack": "1"
+						}
+					],
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking"
+						}
+					],
+					"blend_transition": 0.2
+				}
+			}
+		}
+	}
+}

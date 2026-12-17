@@ -1,0 +1,215 @@
+{
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "item",
+     "name": "minecraft:written_book",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_book_contents",
+       "author": "The King",
+       "title": "The King's Diary",
+       "pages": [
+        "The council sat again till the candles were stubs. Grain is short in the east villages, and every lord at the table wants the crown to pay for his walls first.",
+        "Rode the walls at dawn with the captain. The masons have the north parapet standing out over the moat now, with loops for the archers. Good work. I told them so.",
+        "My son fenced with his tutor in the yard today. He drops his guard on the left when he tires. So did I, at his age. I will not tell him yet.",
+        "The treasury was counted. Gold enough for one hard winter, not two. I have doubled the guard on the vault and ordered the iron doors kept shut.",
+        "Scouts speak of siege engines being built beyond the hills. Let them come. These walls were raised by my grandfather and they have never fallen."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "min": 3,
+    "max": 6
+   },
+   "entries": [
+    {
+     "type": "item",
+     "name": "uc:gold_coin",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 3,
+        "max": 9
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:gold_ingot",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 2,
+        "max": 5
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:emerald",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:diamond",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:map",
+     "weight": 4
+    },
+    {
+     "type": "item",
+     "name": "minecraft:paper",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 3,
+        "max": 8
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:ink_sac",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:feather",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:clock",
+     "weight": 2
+    },
+    {
+     "type": "item",
+     "name": "minecraft:compass",
+     "weight": 2
+    },
+    {
+     "type": "item",
+     "name": "minecraft:book",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "enchant_with_levels",
+       "levels": {
+        "min": 15,
+        "max": 30
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:candle",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:honey_bottle",
+     "weight": 2
+    },
+    {
+     "type": "item",
+     "name": "uc:steel_sword",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "enchant_with_levels",
+       "levels": {
+        "min": 15,
+        "max": 30
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:golden_helmet",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "enchant_with_levels",
+       "levels": {
+        "min": 15,
+        "max": 30
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:spyglass",
+     "weight": 2
+    }
+   ]
+  }
+ ]
+}

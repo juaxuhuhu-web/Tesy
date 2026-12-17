@@ -1,0 +1,29 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "dat:signboard",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "texture1": "textures/entity/signboard/none",
+    "texture2": "textures/entity/signboard/house_lvl1",
+    "texture3": "textures/entity/signboard/house_lvl2",
+    "texture4": "textures/entity/signboard/treasury",
+    "texture5": "textures/entity/signboard/treasury",
+    "texture6": "textures/entity/signboard/treasury"
+   },
+   "geometry": {
+    "default": "geometry.signboard"
+   },
+   "spawn_egg": {
+    "texture": "dat_signboard_item",
+    "texture_index": 0
+   },
+   "render_controllers": [
+    "controller.render.texture_custom"
+   ]
+  }
+ }
+}

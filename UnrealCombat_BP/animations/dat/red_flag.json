@@ -1,0 +1,18 @@
+{
+	"format_version": "1.10.0",
+	"animations": {
+		"animation.red_flag": {
+			"timeline": {
+				"0.0": [
+					"/execute as @s at @s if entity @e[family=rus1,r=30] run effect @e[family=rus1,r=30] strength 8 0 true"
+				],
+				"5.0": [
+					"/execute as @s at @s if entity @e[tag=rus1,r=30] run effect @e[tag=rus1,r=30] strength 8 0 true",
+					"/execute as @s at @s run tp ~~~ facing ~100~~50"
+				]
+			},
+			"animation_length": 6.0,
+			"loop": true
+		}
+	}
+}

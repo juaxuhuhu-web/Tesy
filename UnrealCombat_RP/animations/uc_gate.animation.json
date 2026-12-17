@@ -1,0 +1,67 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.uc.gate.attack_rotations": {
+   "loop": true,
+   "bones": {
+    "body": {
+     "rotation": [
+      0.0,
+      "(v.uc_ours ? 0 : (variable.attack_body_rot_y))",
+      0.0
+     ]
+    },
+    "leftarm": {
+     "rotation": [
+      "(v.uc_ours ? 0 : (-(math.sin((1 - math.pow((1 - variable.attack_time), 4)) * 180) * 1.2 + math.sin(variable.attack_time * 180)) * 10.0))",
+      0.0,
+      0.0
+     ]
+    },
+    "rightarm": {
+     "rotation": [
+      "(v.uc_ours ? 0 : (-(math.sin((1 - math.pow((1 - variable.attack_time), 4)) * 180) * 1.2 + math.sin(variable.attack_time * 180)) * 30.0))",
+      "(v.uc_ours ? 0 : (-(math.sin((1 - math.pow((1 - variable.attack_time), 4)) * 180) ? (-90.0 * math.sin((1 - math.pow((1 - variable.attack_time), 4)) * 180)) + 30.0 : 0.0)))",
+      0.0
+     ]
+    }
+   }
+  },
+  "animation.uc.gate.holding": {
+   "loop": true,
+   "bones": {
+    "leftarm": {
+     "rotation": [
+      "(v.uc_ours ? 0 : (variable.is_holding_left ? (-this * 0.5 - 18.0) : 0.0))",
+      0.0,
+      0.0
+     ]
+    },
+    "rightarm": {
+     "rotation": [
+      "(v.uc_ours ? 0 : (variable.is_holding_right ? (-this * 0.5 - 18.0) : 0.0))",
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "animation.uc.gate.first_person_attack_rotation": {
+   "loop": true,
+   "bones": {
+    "rightarm": {
+     "position": [
+      "(v.uc_ours ? 0 : (math.clamp(-15.5 * math.sin(variable.first_person_item_rotation_factor * variable.attack_time * 112.0), -7.0, 999.0) * math.sin(variable.first_person_item_rotation_factor * variable.attack_time * 112.0)))",
+      "(v.uc_ours ? 0 : (math.sin(variable.first_person_item_rotation_factor * (1.0 - variable.attack_time) * (1.0 - variable.attack_time) * 200.0) * 7.5 - variable.first_person_item_rotation_factor * variable.attack_time * 15.0 + variable.short_arm_offset_right))",
+      "(v.uc_ours ? 0 : (math.sin(variable.first_person_item_rotation_factor * variable.attack_time * 120.0) * 1.75))"
+     ],
+     "rotation": [
+      "(v.uc_ours ? 0 : (math.sin(variable.first_person_item_rotation_factor * (1.0 - variable.attack_time) * (1.0 - variable.attack_time) * 280.0) * -60.0))",
+      "(v.uc_ours ? 0 : (math.sin(variable.first_person_item_rotation_factor * (1.0 - variable.attack_time) * (1.0 - variable.attack_time) * 280.0) * 40.0))",
+      "(v.uc_ours ? 0 : (math.sin(variable.first_person_item_rotation_factor * (1.0 - variable.attack_time) * (1.0 - variable.attack_time) * 280.0) * 20.0))"
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+	"format_version": "1.20.10",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "lua_ma:steel_plate"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"pattern": [
+			"AAA",
+			"AAA"
+		],
+		"key": {
+			"A": {
+				"item": "lua_ma:raw_steel"
+			}
+		},
+		"unlock": {
+            "context": "AlwaysUnlocked"
+          },
+		"result": {
+			"item": "lua_ma:steel_plate",
+            "count": 2
+		}
+	}
+}

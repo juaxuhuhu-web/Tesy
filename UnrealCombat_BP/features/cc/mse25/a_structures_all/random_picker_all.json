@@ -1,0 +1,13 @@
+{
+  "format_version": "1.21.132",
+
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "cc_mse25:cc/mse25/a_structures_all/random_picker_all"
+    },
+    "features": [
+      ["cc_mse25:cc/mse25/a_structures_all/random_land_16x16_picker", 45],
+      ["cc_mse25:cc/mse25/a_structures_all/random_land_32x32_picker", 55]
+    ]
+  }
+}

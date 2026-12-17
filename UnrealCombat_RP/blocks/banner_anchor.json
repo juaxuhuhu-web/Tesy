@@ -1,0 +1,20 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:block": {
+    "description": {
+      "identifier": "knights:banner_anchor"
+    },
+    "components": {
+      "minecraft:material_instances": {
+       "*": {
+          "texture": "banner_anchor",
+          "render_method": "blend"
+        }
+
+      }
+
+    }
+
+  }
+
+}

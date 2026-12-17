@@ -1,0 +1,90 @@
+{
+ "format_version": "1.21.20",
+ "minecraft:template_pool": {
+  "description": {
+   "identifier": "fc:undead_dungeon_e"
+  },
+  "elements": [
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "undead_dungeon_1/uroom1e",
+     "processors": "fc:stone_replacement"
+    },
+    "weight": 2
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "undead_dungeon_1/ustonehallwaye",
+     "processors": "fc:stone_replacement"
+    },
+    "weight": 1
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "undead_dungeon_1/uhallwaytshapee",
+     "processors": "fc:stone_replacement"
+    },
+    "weight": 2
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "undead_dungeon_1/uroom2e",
+     "processors": "fc:stone_replacement"
+    },
+    "weight": 2
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "undead_dungeon_1/ustonestairse",
+     "processors": "fc:stone_replacement"
+    },
+    "weight": 3
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "undead_dungeon_1/uroom3e",
+     "processors": "fc:stone_replacement"
+    },
+    "weight": 3
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "undead_dungeon_1/uroom4e",
+     "processors": "fc:stone_replacement"
+    },
+    "weight": 2
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "undead_dungeon_1/uroom5e",
+     "processors": "fc:stone_replacement"
+    },
+    "weight": 2
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "undead_dungeon_1/uroom7ew",
+     "processors": "fc:stone_replacement"
+    },
+    "weight": 3
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "undead_dungeon_1/necromancer_boss_roome",
+     "processors": "fc:stone_replacement"
+    },
+    "weight": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "format_version": "1.21.20",
+ "minecraft:template_pool": {
+  "description": {
+   "identifier": "fc:undead_dungeon_nupper_floor"
+  },
+  "elements": [
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "undead_dungeon_1/ustonehallwaynupfl",
+     "processors": "fc:stone_replacement"
+    },
+    "weight": 4
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "undead_dungeon_1/ustonestairsnupper",
+     "processors": "fc:stone_replacement"
+    },
+    "weight": 3
+   }
+  ]
+ }
+}

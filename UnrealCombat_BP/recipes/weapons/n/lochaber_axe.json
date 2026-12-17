@@ -1,0 +1,1 @@
+{"format_version": "1.17", "minecraft:recipe_smithing_transform": {"description": {"identifier": "lua_ma:netherite_lochaber_axe"}, "tags": ["smithing_table"], "template": "minecraft:netherite_upgrade_smithing_template", "base": "lua_ma:diamond_lochaber_axe", "addition": "uc:dark_steel_ingot", "result": "lua_ma:netherite_lochaber_axe"}}

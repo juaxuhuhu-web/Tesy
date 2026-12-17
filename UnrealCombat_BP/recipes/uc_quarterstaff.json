@@ -1,0 +1,32 @@
+{
+ "format_version": "1.21.0",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:quarterstaff"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "  N",
+   " S ",
+   "S  "
+  ],
+  "key": {
+   "N": {
+    "item": "minecraft:iron_nugget"
+   },
+   "S": {
+    "item": "minecraft:stick"
+   }
+  },
+  "unlock": [
+   {
+    "item": "minecraft:stick"
+   }
+  ],
+  "result": {
+   "item": "uc:quarterstaff"
+  }
+ }
+}

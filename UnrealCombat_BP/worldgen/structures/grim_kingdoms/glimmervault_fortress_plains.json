@@ -1,0 +1,63 @@
+{
+ "format_version": "1.21.80",
+ "minecraft:jigsaw": {
+  "description": {
+   "identifier": "grim_kingdoms:glimmervault_fortress_plains"
+  },
+  "step": "surface_structures",
+  "biome_filters": {
+   "all_of": [
+    {
+     "any_of": [
+      {
+       "test": "has_biome_tag",
+       "operator": "==",
+       "value": "birch"
+      },
+      {
+       "test": "has_biome_tag",
+       "operator": "==",
+       "value": "forest"
+      },
+      {
+       "test": "has_biome_tag",
+       "operator": "==",
+       "value": "grove"
+      },
+      {
+       "test": "has_biome_tag",
+       "operator": "==",
+       "value": "plains"
+      },
+      {
+       "test": "has_biome_tag",
+       "operator": "==",
+       "value": "savanna"
+      }
+     ]
+    },
+    {
+     "test": "has_biome_tag",
+     "operator": "!=",
+     "value": "ocean"
+    },
+    {
+     "test": "has_biome_tag",
+     "operator": "!=",
+     "value": "river"
+    }
+   ]
+  },
+  "start_pool": "grim_kingdoms:glimmervault_fortress_plains",
+  "max_depth": 7,
+  "terrain_adaptation": "none",
+  "liquid_settings": "ignore_waterlogging",
+  "heightmap_projection": "world_surface",
+  "start_height": {
+   "type": "constant",
+   "value": {
+    "absolute": 0
+   }
+  }
+ }
+}

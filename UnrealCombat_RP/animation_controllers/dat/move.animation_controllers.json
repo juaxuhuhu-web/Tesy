@@ -1,0 +1,131 @@
+{
+	"format_version" : "1.10.0",
+	"animation_controllers" : {
+		"controller.animation.soldier_lance" : {
+			"initial_state" : "lance_idle",
+			"states" : {
+				"lance_idle" : {
+					"animations" : [ "lance_idle" ],
+					"transitions" : [
+						{"lance_run": "query.ground_speed >= 0.5&&query.has_target&&!query.is_delayed_attacking"},
+						{"lance_move": "query.ground_speed >= 0.5&&!query.has_target"}
+					],"blend_transition": 0.3
+				},
+				"lance_move" : {
+					"animations" : [ "lance_move" ],
+					"transitions" : [
+						{"lance_idle": "query.ground_speed < 0.5" },
+						{"lance_run": "query.has_target"}
+						],
+						"blend_transition": 0.3
+				},
+				"lance_run" : {
+					"animations" : [ "lance_run" ],
+					"transitions" : [
+						{"lance_move": "!query.has_target"},
+						{"lance_idle": "query.ground_speed < 0.5" }
+						],
+						"blend_transition": 0.3
+				}
+			}
+		},
+		"controller.animation.soldier_pike" : {
+			"initial_state" : "pike_idle",
+			"states" : {
+				"pike_idle" : {
+					"animations" : [ "pike_idle" ],
+					"transitions" : [
+						{"pike_run": "query.ground_speed >= 0.5&&query.has_target&&!query.is_delayed_attacking"},
+						{"pike_move": "query.ground_speed >= 0.5&&!query.has_target"}
+					],"blend_transition": 0.3
+				},
+				"pike_move" : {
+					"animations" : [ "pike_move" ],
+					"transitions" : [
+						{"pike_idle": "query.ground_speed < 0.5" },
+						{"pike_run": "query.has_target"}
+						],
+						"blend_transition": 0.3
+				},
+				"pike_run" : {
+					"animations" : [ "pike_run" ],
+					"transitions" : [
+						{"pike_move": "!query.has_target"},
+						{"pike_idle": "query.ground_speed < 0.5" }
+						],
+						"blend_transition": 0.3
+				}
+			}
+		},
+		"controller.animation.soldier_heavy" : {
+			"initial_state" : "idle_heavy",
+			"states" : {
+				"idle_heavy" : {
+					"animations" : [ "idle_heavy" ],
+					"transitions" : [
+						{"heavy_move": "query.ground_speed >= 0.5"}
+					],"blend_transition": 0.3
+				},
+				"heavy_move" : {
+					"animations" : [ "heavy_move" ],
+					"transitions" : [
+						{"idle_heavy": "query.ground_speed < 0.5" }
+						],
+						"blend_transition": 0.3
+				}
+			}
+		},
+		"controller.animation.soldier_short" : {
+			"initial_state" : "short_idle",
+			"states" : {
+				"short_idle" : {
+					"animations" : [ "short_idle" ],
+					"transitions" : [
+						{"short_move": "query.ground_speed >= 0.5"}
+					],"blend_transition": 0.3
+				},
+				"short_move" : {
+					"animations" : [ "short_move" ],
+					"transitions" : [
+						{"short_idle": "query.ground_speed < 0.5" }
+						],
+						"blend_transition": 0.3
+				}
+			}
+		},
+		"controller.animation.bow.soldier" : {
+			"initial_state" : "idle",
+			"states" : {
+				"idle" : {
+					"animations" : [ "idle" ],
+					"transitions" : [{"walk": "query.ground_speed >= 0.5"},
+						{"charge": "query.facing_target_to_range_attack"}
+					],"blend_transition": 0.3
+				},
+				"walk" : {
+					"animations" : [ "walk" ],
+					"transitions" : [
+						{"idle": "query.ground_speed < 0.5" },
+						{"charge": "query.facing_target_to_range_attack"}
+						],
+						"blend_transition": 0.3
+				},
+				"charge" : {
+					"animations" : [ "charge" ],
+					"transitions" : [
+						{"bow_attack": "query.all_animations_finished" },
+						{"idle": "!query.facing_target_to_range_attack" }
+						],
+						"blend_transition": 0.3
+				},
+				"bow_attack" : {
+					"animations" : [ "bow_attack" ],
+					"transitions" : [
+						{ "charge": "query.all_animations_finished"}
+						],
+						"blend_transition": 0.3
+				}
+			}
+		}
+	}
+}

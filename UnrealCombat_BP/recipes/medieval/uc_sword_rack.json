@@ -1,0 +1,36 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:sword_rack"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "S S",
+   "IPI",
+   "S S"
+  ],
+  "key": {
+   "S": {
+    "item": "minecraft:stick"
+   },
+   "I": {
+    "item": "minecraft:iron_ingot"
+   },
+   "P": {
+    "tag": "minecraft:planks"
+   }
+  },
+  "unlock": [
+   {
+    "item": "minecraft:stick"
+   }
+  ],
+  "result": {
+   "item": "uc:sword_rack",
+   "count": 1
+  }
+ }
+}

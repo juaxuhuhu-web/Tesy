@@ -1,0 +1,18 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.nekros_colossus.heavy_attack": {
+			"animation_length": 2.4583,
+			"timeline": {
+				"1.25": [
+					"/scriptevent fc:colossus_attack"
+				]
+			},
+			"loop": false
+		},
+		"animation.nekros_colossus.spawn": {
+			"animation_length": 1.2583,
+			"loop": false
+		}
+	}
+}

@@ -1,0 +1,21 @@
+{
+ "namespace": "server_form",
+ "main_screen_content": {
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "replace",
+    "control_name": "server_form_factory",
+    "value": {
+     "server_form_factory": {
+      "type": "factory",
+      "control_ids": {
+       "long_form": "@uc_skill.form_switch",
+       "custom_form": "@server_form.custom_form"
+      }
+     }
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "pools": [
+  {
+   "rolls": {
+    "min": 2,
+    "max": 4
+   },
+   "entries": [
+    {
+     "type": "item",
+     "weight": 3,
+     "name": "minecraft:bone",
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 4,
+        "max": 8
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

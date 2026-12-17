@@ -1,0 +1,23 @@
+{
+  "format_version":"1.10.0",
+  "animation_controllers":{
+    "controller.animation.cavalry":{
+      "initial_state":"default",
+      "states":{
+        "default":{
+            "transitions":[
+                { "cooldown": "query.is_delayed_attacking" }
+            ],
+            "on_entry": ["/event entity @s attack1"]
+        },
+        "cooldown":{
+            "transitions": [
+                { "default": "(10.0)" },
+                { "default":"!query.has_target" }
+            ],
+            "on_entry": ["/event entity @s attack2"]
+        }
+      }
+    }
+  }
+}

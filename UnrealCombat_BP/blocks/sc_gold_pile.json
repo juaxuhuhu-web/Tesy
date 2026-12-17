@@ -1,0 +1,51 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:block": {
+  "description": {
+   "identifier": "sc:gold_pile",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "sc_gold_pile",
+     "render_method": "alpha_test"
+    }
+   },
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 0.4
+   },
+   "minecraft:destructible_by_explosion": {
+    "explosion_resistance": 1
+   },
+   "minecraft:display_name": "tile.sc:gold_pile.name",
+   "minecraft:geometry": "geometry.block_layer_1",
+   "minecraft:selection_box": {
+    "origin": [
+     -8,
+     0,
+     -8
+    ],
+    "size": [
+     16,
+     2,
+     16
+    ]
+   },
+   "minecraft:collision_box": false,
+   "minecraft:light_dampening": 0,
+   "minecraft:placement_filter": {
+    "conditions": [
+     {
+      "allowed_faces": [
+       "up"
+      ]
+     }
+    ]
+   },
+   "minecraft:loot": "loot_tables/sc/gold_pile.json"
+  }
+ }
+}

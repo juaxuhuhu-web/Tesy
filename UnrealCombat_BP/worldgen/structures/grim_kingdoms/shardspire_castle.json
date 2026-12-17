@@ -1,0 +1,44 @@
+{
+ "format_version": "1.21.80",
+ "minecraft:jigsaw": {
+  "description": {
+   "identifier": "grim_kingdoms:shardspire_castle"
+  },
+  "step": "surface_structures",
+  "biome_filters": {
+   "any_of": [
+    {
+     "test": "has_biome_tag",
+     "operator": "==",
+     "value": "beach"
+    },
+    {
+     "test": "has_biome_tag",
+     "operator": "==",
+     "value": "frozen"
+    },
+    {
+     "test": "has_biome_tag",
+     "operator": "==",
+     "value": "river"
+    },
+    {
+     "test": "has_biome_tag",
+     "operator": "==",
+     "value": "taiga"
+    }
+   ]
+  },
+  "start_pool": "grim_kingdoms:shardspire_castle",
+  "max_depth": 7,
+  "terrain_adaptation": "none",
+  "liquid_settings": "ignore_waterlogging",
+  "heightmap_projection": "world_surface",
+  "start_height": {
+   "type": "constant",
+   "value": {
+    "absolute": 0
+   }
+  }
+ }
+}

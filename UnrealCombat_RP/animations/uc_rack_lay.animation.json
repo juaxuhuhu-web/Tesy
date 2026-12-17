@@ -1,0 +1,888 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.uc.rack.lay1": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      4.54,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      6.0,
+      0,
+      12.85
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay2": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      2.49,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      -0.0,
+      0,
+      13.4
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay3": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      0.48,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      6.0,
+      0,
+      5.0
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay4": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      2.11,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      -6.0,
+      0,
+      13.55
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay5": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      2.11,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      -6.0,
+      0,
+      13.55
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay6": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      2.11,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      -6.0,
+      0,
+      13.55
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay7": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      2.11,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      -6.0,
+      0,
+      13.55
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay8": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      0.8,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      6.0,
+      0,
+      8.1
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay9": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      2.58,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      6.0,
+      0,
+      29.4
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay10": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      6.09,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      6.0,
+      0,
+      13.7
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay11": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      0.86,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      -6.0,
+      0,
+      -4.9
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay12": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      1.74,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      -6.0,
+      0,
+      14.4
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay13": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      1.74,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      -6.0,
+      0,
+      14.4
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay14": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      1.74,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      -6.0,
+      0,
+      14.4
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay15": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      1.74,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      -6.0,
+      0,
+      14.4
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay16": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      0.85,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      -6.0,
+      0,
+      12.1
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay17": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      1.15,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      6.0,
+      0,
+      13.0
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay18": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      0.92,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      -6.0,
+      0,
+      12.3
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay19": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      -3.8,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      -6.0,
+      0,
+      14.41
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay20": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      -5.48,
+      0,
+      12.9
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay21": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      0.6,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      6.0,
+      0,
+      -8.9
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay22": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      0.55,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      6.0,
+      0,
+      -2.5
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay23": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      2.5,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      0.6,
+      0,
+      13.15
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay24": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      2.36,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      6.0,
+      0,
+      8.1
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay25": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      2.36,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      6.0,
+      0,
+      8.1
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay26": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      2.36,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      6.0,
+      0,
+      8.1
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay27": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      2.36,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      6.0,
+      0,
+      8.1
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay28": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      17.66,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      -7.2,
+      0,
+      12.0
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay29": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      17.66,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      -7.2,
+      0,
+      12.0
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay30": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      17.66,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      -7.2,
+      0,
+      12.0
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay31": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      17.66,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      -7.2,
+      0,
+      12.0
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  },
+  "animation.uc.rack.lay0": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      -90,
+      0
+     ],
+     "position": [
+      0,
+      2.36,
+      0
+     ]
+    },
+    "waist": {
+     "position": [
+      6.0,
+      0,
+      8.1
+     ],
+     "rotation": [
+      0,
+      0,
+      180
+     ]
+    }
+   }
+  }
+ }
+}

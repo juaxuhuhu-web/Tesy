@@ -1,0 +1,28 @@
+{
+ "format_version": "1.21.60",
+ "minecraft:block": {
+  "description": {
+   "identifier": "uc:castle_stone",
+   "menu_category": {
+    "category": "construction",
+    "group": "minecraft:itemGroup.name.stoneBrick"
+   }
+  },
+  "components": {
+   "minecraft:geometry": "minecraft:geometry.full_block",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "uc_m_castle_stone",
+     "render_method": "opaque"
+    }
+   },
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 2.5
+   },
+   "minecraft:destructible_by_explosion": {
+    "explosion_resistance": 7.5
+   },
+   "minecraft:map_color": "#807e7a"
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "format_version": "1.21.132",
+
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "cc_mse25:cc/mse25/house32x32/random_house"
+    },
+    "features": [
+      ["cc_mse25:cc/mse25/house32x32/house_1_structure", 1],
+      ["cc_mse25:cc/mse25/house32x32/house_2_structure", 1],
+      ["cc_mse25:cc/mse25/house32x32/house_3_structure", 1],
+      ["cc_mse25:cc/mse25/house32x32/house_4_structure", 1],
+      ["cc_mse25:cc/mse25/house32x32/house_5_structure", 1]
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.dat_flag",
+				"texture_width": 256,
+				"texture_height": 256,
+				"visible_bounds_width": 6,
+				"visible_bounds_height": 10.5,
+				"visible_bounds_offset": [0, 4.75, 0]
+			},
+			"bones": [
+				{
+					"name": "Pole",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-1, 0, -1],
+							"size": [2, 151, 2],
+							"uv": {
+								"north": {"uv": [36, 0], "uv_size": [2, 151]},
+								"east": {"uv": [38, 0], "uv_size": [2, 151]},
+								"south": {"uv": [40, 0], "uv_size": [2, 151]},
+								"west": {"uv": [42, 0], "uv_size": [2, 151]},
+								"up": {"uv": [44, 0], "uv_size": [2, 2]},
+								"down": {"uv": [44, 4], "uv_size": [2, -2]}
+							}
+						}
+					]
+				},
+				{
+					"name": "Flag",
+					"parent": "Pole",
+					"pivot": [0, 147, 0],
+					"cubes": [
+						{
+							"origin": [-12, 123, 0],
+							"size": [12, 26, 0],
+							"uv": {
+								"north": {"uv": [184, 0], "uv_size": [24, 52]},
+								"east": {"uv": [0, 0], "uv_size": [0, 26]},
+								"south": {"uv": [12, 0], "uv_size": [12, 26]},
+								"west": {"uv": [0, 0], "uv_size": [0, 26]},
+								"up": {"uv": [0, 0], "uv_size": [12, 0]},
+								"down": {"uv": [0, 0], "uv_size": [12, 0]}
+							}
+						}
+					]
+				},
+				{
+					"name": "Flag2",
+					"parent": "Flag",
+					"pivot": [-12, 147, 0],
+					"cubes": [
+						{
+							"origin": [-23.5, 123, 0],
+							"size": [12, 26, 0],
+							"uv": {
+								"north": {"uv": [208, 0], "uv_size": [24, 52]},
+								"east": {"uv": [0, 0], "uv_size": [0, 26]},
+								"south": {"uv": [0, 26], "uv_size": [12, 26]},
+								"west": {"uv": [0, 0], "uv_size": [0, 26]},
+								"up": {"uv": [0, 0], "uv_size": [12, 0]},
+								"down": {"uv": [0, 0], "uv_size": [12, 0]}
+							}
+						},
+						{
+							"origin": [-23.5, 123, -0.1],
+							"size": [12, 26, 0.2],
+							"uv": {
+								"north": {"uv": [160, 0], "uv_size": [24, 52]},
+								"east": {"uv": [0, 0], "uv_size": [0, 26]},
+								"south": {"uv": [184, 0], "uv_size": [-24, 52]},
+								"west": {"uv": [0, 0], "uv_size": [0, 26]},
+								"up": {"uv": [0, 0], "uv_size": [12, 0]},
+								"down": {"uv": [0, 0], "uv_size": [12, 0]}
+							}
+						}
+					]
+				},
+				{
+					"name": "Flag3",
+					"parent": "Flag2",
+					"pivot": [-24, 147, 0],
+					"cubes": [
+						{
+							"origin": [-35, 123, 0],
+							"size": [12, 26, 0],
+							"uv": {
+								"north": {"uv": [232, 0], "uv_size": [24, 52]},
+								"east": {"uv": [0, 0], "uv_size": [0, 26]},
+								"south": {"uv": [24, 26], "uv_size": [12, 26]},
+								"west": {"uv": [0, 0], "uv_size": [0, 26]},
+								"up": {"uv": [0, 0], "uv_size": [12, 0]},
+								"down": {"uv": [0, 0], "uv_size": [12, 0]}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,1 @@
+structure load "cc_mse25/chests/healers_cottage/chest1" ~ ~-1 ~

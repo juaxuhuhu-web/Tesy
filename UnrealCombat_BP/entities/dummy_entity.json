@@ -1,0 +1,93 @@
+{
+  "format_version": "1.21.70",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "lua_mk:dummy_entity",
+      "is_spawnable": false,
+      "is_summonable": true
+    },
+    "component_groups": {
+      "lua_mk:tamed": {
+        "minecraft:is_tamed": {}
+      },
+      "lua_mk:despawn": {
+        "minecraft:instant_despawn": {
+          "remove_child_entities": false
+        }
+      }
+    },
+    "components": {
+      "minecraft:health": {
+        "value": 100
+      },
+      "minecraft:mob_effect_immunity": {
+        "mob_effects": [
+          "poison",
+          "fatal_poison",
+          "darkness",
+          "bad_omen",
+          "hunger",
+          "infested",
+          "mining_fatigue",
+          "instant_damage",
+          "wither",
+          "wind_charged",
+          "weakness",
+          "weaving",
+          "levitation",
+          "slowness",
+          "oozing",
+          "nausea"
+        ]
+      },
+      "minecraft:knockback_resistance": {
+        "value": 1,
+        "max": 1
+      },
+      "minecraft:physics": {
+        "has_collision": false,
+        "has_gravity": false
+      },
+      "minecraft:custom_hit_test": {
+        "hitboxes": [
+          {
+            "width": 1.5,
+            "height": 2,
+            "pivot": [0, 1, 0]
+          }
+        ]
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "all",
+            "deals_damage": "no"
+          }
+        ]
+      },
+      "minecraft:tameable": {
+        "probability": 1,
+        "tame_event": {
+          "event": "lua_mk:tamed",
+          "target": "self"
+        }
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      }
+    },
+    "events": {
+      "lua_mk:tamed": {
+        "add": {
+          "component_groups": ["lua_mk:tamed"]
+        }
+      },
+      "lua_mk:despawn": {
+        "add": {
+          "component_groups": ["lua_mk:despawn"]
+        }
+      }
+    }
+  }
+}

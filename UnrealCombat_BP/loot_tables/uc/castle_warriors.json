@@ -1,0 +1,364 @@
+{
+ "pools": [
+  {
+   "rolls": {
+    "min": 3,
+    "max": 6
+   },
+   "entries": [
+    {
+     "type": "item",
+     "name": "minecraft:iron_sword",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.35,
+        "max": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "uc:steel_sword",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.35,
+        "max": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:iron_axe",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.35,
+        "max": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:shield",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.35,
+        "max": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:bow",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.35,
+        "max": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:arrow",
+     "weight": 8,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 8,
+        "max": 24
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:iron_helmet",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.35,
+        "max": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:iron_chestplate",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.35,
+        "max": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:iron_leggings",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.35,
+        "max": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:iron_boots",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.35,
+        "max": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:chainmail_chestplate",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.35,
+        "max": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:bread",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 2,
+        "max": 5
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:cooked_beef",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:cooked_mutton",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:leather",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:iron_ingot",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:flint",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:torch",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 2,
+        "max": 6
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:string",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "uc:copper_coin",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 3,
+        "max": 10
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "uc:silver_coin",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:potion",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "set_data",
+       "data": 21
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:paper",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "min": 0,
+    "max": 1
+   },
+   "entries": [
+    {
+     "type": "item",
+     "name": "minecraft:written_book",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_book_contents",
+       "author": "A soldier",
+       "title": "Letter home",
+       "pages": [
+        "Mother - the drill is hard and the captain harder, but the food is good and the walls are strong. Tell little Wil I have learned to shoot. Back at harvest."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:goat_horn",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "minecraft:spyglass",
+     "weight": 1
+    }
+   ]
+  }
+ ]
+}

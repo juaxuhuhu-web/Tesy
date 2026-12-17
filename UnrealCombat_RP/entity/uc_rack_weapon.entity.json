@@ -1,0 +1,220 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "uc:rack_weapon",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/uc_off",
+    "w1": "textures/entity/uc_mw_machete",
+    "w2": "textures/entity/uc_fang",
+    "w3": "textures/entity/uc_mw_hatchet",
+    "w4": "textures/entity/uc_katana",
+    "w5": "textures/entity/uc_katana_crimson",
+    "w6": "textures/entity/uc_katana_golden",
+    "w7": "textures/entity/uc_katana_obsidian",
+    "w8": "textures/entity/uc_mw_kunai",
+    "w9": "textures/entity/uc_mw_lance",
+    "w10": "textures/entity/uc_mw_longsword",
+    "w11": "textures/entity/uc_mw_naginata",
+    "w12": "textures/entity/uc_nodachi",
+    "w13": "textures/entity/uc_nodachi_crimson",
+    "w14": "textures/entity/uc_nodachi_golden",
+    "w15": "textures/entity/uc_nodachi_obsidian",
+    "w16": "textures/entity/uc_mw_rondel",
+    "w17": "textures/entity/uc_mw_machete",
+    "w18": "textures/entity/uc_mw_tanto",
+    "w19": "textures/entity/uc_arming_sword",
+    "w20": "textures/entity/uc_mw_messer",
+    "w21": "textures/entity/uc_quarterstaff",
+    "w22": "textures/entity/uc_yari",
+    "w23": "textures/entity/uc_fang",
+    "w24": "textures/entity/uc_katana",
+    "w25": "textures/entity/uc_katana_crimson",
+    "w26": "textures/entity/uc_katana_golden",
+    "w27": "textures/entity/uc_katana_obsidian",
+    "w28": "textures/entity/uc_nodachi",
+    "w29": "textures/entity/uc_nodachi_crimson",
+    "w30": "textures/entity/uc_nodachi_golden",
+    "w31": "textures/entity/uc_nodachi_obsidian"
+   },
+   "geometry": {
+    "default": "geometry.uc_stuck_holder",
+    "w1": "geometry.uc_ek_machete",
+    "w2": "geometry.uc_fang",
+    "w3": "geometry.uc_ek_hatchet",
+    "w4": "geometry.uc_katana",
+    "w5": "geometry.uc_katana",
+    "w6": "geometry.uc_katana",
+    "w7": "geometry.uc_katana",
+    "w8": "geometry.uc_ek_kunai",
+    "w9": "geometry.uc_ek_lance",
+    "w10": "geometry.uc_ek_longsword",
+    "w11": "geometry.uc_ek_naginata",
+    "w12": "geometry.uc_nodachi",
+    "w13": "geometry.uc_nodachi",
+    "w14": "geometry.uc_nodachi",
+    "w15": "geometry.uc_nodachi",
+    "w16": "geometry.uc_ek_rondel",
+    "w17": "geometry.uc_ek_machete",
+    "w18": "geometry.uc_ek_tanto",
+    "w19": "geometry.uc_kite_shield",
+    "w20": "geometry.uc_machete_plain",
+    "w21": "geometry.uc_quarterstaff",
+    "w22": "geometry.uc_yari",
+    "w23": "geometry.uc_rackk_1",
+    "w24": "geometry.uc_rackk_2",
+    "w25": "geometry.uc_rackk_3",
+    "w26": "geometry.uc_rackk_4",
+    "w27": "geometry.uc_rackk_5",
+    "w28": "geometry.uc_rackk_6",
+    "w29": "geometry.uc_rackk_7",
+    "w30": "geometry.uc_rackk_8",
+    "w31": "geometry.uc_rackk_9"
+   },
+   "enable_attachables": true,
+   "animations": {
+    "lay1": "animation.uc.rack.lay1",
+    "lay2": "animation.uc.rack.lay2",
+    "lay3": "animation.uc.rack.lay3",
+    "lay4": "animation.uc.rack.lay4",
+    "lay5": "animation.uc.rack.lay5",
+    "lay6": "animation.uc.rack.lay6",
+    "lay7": "animation.uc.rack.lay7",
+    "lay8": "animation.uc.rack.lay8",
+    "lay9": "animation.uc.rack.lay9",
+    "lay10": "animation.uc.rack.lay10",
+    "lay11": "animation.uc.rack.lay11",
+    "lay12": "animation.uc.rack.lay12",
+    "lay13": "animation.uc.rack.lay13",
+    "lay14": "animation.uc.rack.lay14",
+    "lay15": "animation.uc.rack.lay15",
+    "lay16": "animation.uc.rack.lay16",
+    "lay17": "animation.uc.rack.lay17",
+    "lay18": "animation.uc.rack.lay18",
+    "lay19": "animation.uc.rack.lay19",
+    "lay20": "animation.uc.rack.lay20",
+    "lay21": "animation.uc.rack.lay21",
+    "lay22": "animation.uc.rack.lay22",
+    "lay23": "animation.uc.rack.lay23",
+    "lay24": "animation.uc.rack.lay24",
+    "lay25": "animation.uc.rack.lay25",
+    "lay26": "animation.uc.rack.lay26",
+    "lay27": "animation.uc.rack.lay27",
+    "lay28": "animation.uc.rack.lay28",
+    "lay29": "animation.uc.rack.lay29",
+    "lay30": "animation.uc.rack.lay30",
+    "lay31": "animation.uc.rack.lay31",
+    "lay0": "animation.uc.rack.lay0"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "lay0": "q.property('uc:lay') && q.property('uc:w') == 0"
+     },
+     {
+      "lay1": "q.property('uc:lay') && q.property('uc:w') == 1"
+     },
+     {
+      "lay2": "q.property('uc:lay') && q.property('uc:w') == 2"
+     },
+     {
+      "lay3": "q.property('uc:lay') && q.property('uc:w') == 3"
+     },
+     {
+      "lay4": "q.property('uc:lay') && q.property('uc:w') == 4"
+     },
+     {
+      "lay5": "q.property('uc:lay') && q.property('uc:w') == 5"
+     },
+     {
+      "lay6": "q.property('uc:lay') && q.property('uc:w') == 6"
+     },
+     {
+      "lay7": "q.property('uc:lay') && q.property('uc:w') == 7"
+     },
+     {
+      "lay8": "q.property('uc:lay') && q.property('uc:w') == 8"
+     },
+     {
+      "lay9": "q.property('uc:lay') && q.property('uc:w') == 9"
+     },
+     {
+      "lay10": "q.property('uc:lay') && q.property('uc:w') == 10"
+     },
+     {
+      "lay11": "q.property('uc:lay') && q.property('uc:w') == 11"
+     },
+     {
+      "lay12": "q.property('uc:lay') && q.property('uc:w') == 12"
+     },
+     {
+      "lay13": "q.property('uc:lay') && q.property('uc:w') == 13"
+     },
+     {
+      "lay14": "q.property('uc:lay') && q.property('uc:w') == 14"
+     },
+     {
+      "lay15": "q.property('uc:lay') && q.property('uc:w') == 15"
+     },
+     {
+      "lay16": "q.property('uc:lay') && q.property('uc:w') == 16"
+     },
+     {
+      "lay17": "q.property('uc:lay') && q.property('uc:w') == 17"
+     },
+     {
+      "lay18": "q.property('uc:lay') && q.property('uc:w') == 18"
+     },
+     {
+      "lay19": "q.property('uc:lay') && q.property('uc:w') == 19"
+     },
+     {
+      "lay20": "q.property('uc:lay') && q.property('uc:w') == 20"
+     },
+     {
+      "lay21": "q.property('uc:lay') && q.property('uc:w') == 21"
+     },
+     {
+      "lay22": "q.property('uc:lay') && q.property('uc:w') == 22"
+     },
+     {
+      "lay23": "q.property('uc:lay') && q.property('uc:w') == 23"
+     },
+     {
+      "lay24": "q.property('uc:lay') && q.property('uc:w') == 24"
+     },
+     {
+      "lay25": "q.property('uc:lay') && q.property('uc:w') == 25"
+     },
+     {
+      "lay26": "q.property('uc:lay') && q.property('uc:w') == 26"
+     },
+     {
+      "lay27": "q.property('uc:lay') && q.property('uc:w') == 27"
+     },
+     {
+      "lay28": "q.property('uc:lay') && q.property('uc:w') == 28"
+     },
+     {
+      "lay29": "q.property('uc:lay') && q.property('uc:w') == 29"
+     },
+     {
+      "lay30": "q.property('uc:lay') && q.property('uc:w') == 30"
+     },
+     {
+      "lay31": "q.property('uc:lay') && q.property('uc:w') == 31"
+     }
+    ],
+    "initialize": [
+     "variable.is_first_person = 0.0;"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.uc_rack"
+   ]
+  }
+ }
+}

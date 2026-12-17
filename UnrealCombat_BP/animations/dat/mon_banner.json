@@ -1,0 +1,17 @@
+{
+	"format_version": "1.10.0",
+	"animations": {
+		"animation.mon_banner": {
+			"timeline": {
+				"0.0": [
+					"/execute as @s at @s if entity @e[family=mon,r=30] run effect @e[family=mon,r=30] strength 10 0 true"
+				],
+				"5.0": [
+					"/execute as @s at @s if entity @e[tag=mon,r=30] run effect @e[tag=mon,r=30] strength 10 0 true"
+				]
+			},
+			"animation_length": 30.0,
+			"loop": true
+		}
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"format_version": "1.10.0",
+	"animations": {
+		"animation.running_dust": {
+			"timeline": {
+				"0.0": [
+					"/execute as @s at @s run particle dat:running_dust_particle ~~~"
+				],
+				"0.2": [
+					"/execute as @s at @s run particle dat:running_dust_particle ~~0.2~"
+				]
+			},
+			"animation_length": 0.3,
+			"loop": true
+		}
+	}
+}

@@ -1,0 +1,17 @@
+export default {
+    'lua_ma:netherite_spear': ['§r§aTwo-Handed +4 Damage'],
+    'lua_ma:diamond_spear': ['§r§aTwo-Handed +4 Damage'],
+    'lua_ma:spear': ['§r§aTwo-Handed +4 Damage'],
+    'lua_ma:netherite_ranseur': ['§r§aTwo-Handed', '§r§a+2 Damage', '§r§aArea Damage'],
+    'lua_ma:diamond_ranseur': ['§r§aTwo-Handed', '§r§a+2 Damage', '§r§aArea Damage'],
+    'lua_ma:ranseur': ['§r§aTwo-Handed', '§r§ +2 Damage', '§r§Area Damage'],
+    'lua_ma:netherite_claymore': ['§r§cTwo-Handed -1 Damage'],
+    'lua_ma:diamond_claymore': ['§r§cTwo-Handed -1 Damage'],
+    'lua_ma:claymore': ['§r§cTwo-Handed -1 Damage'],
+    'lua_ma:netherite_greatsword': ['§r§cTwo-Handed -3 Damage'],
+    'lua_ma:diamond_greatsword': ['§r§cTwo-Handed -3 Damage'],
+    'lua_ma:greatsword': ['§r§cTwo-Handed -3 Damage'],
+    'lua_ma:netherite_zweihander': ['§r§cTwo-Handed -3 Damage'],
+    'lua_ma:diamond_zweihander': ['§r§cTwo-Handed -3 Damage'],
+    'lua_ma:zweihander': ['§r§cTwo-Handed -3 Damage'],
+};

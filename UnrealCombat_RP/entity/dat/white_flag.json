@@ -1,0 +1,34 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "dat:white_flag",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"expert": "textures/entity/white_flag/white_flag1",
+				"elite": "textures/entity/flag_icon/plus_icon"
+			},
+			"geometry": {
+				"default": "geometry.dat_flag"
+			},
+			"scripts": {
+				"animate": [
+					"flutter"
+				]
+			},
+			"animations": {
+				"flutter": "animation.Flag.flutter"
+			},
+			"spawn_egg": {
+				"texture": "dat_white_flag_item",
+				"texture_index": 0
+			},
+			"render_controllers": [
+				"controller.render.elite",
+				"controller.render.expert"
+			]
+		}
+	}
+}

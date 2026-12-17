@@ -1,0 +1,32 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_tibetan_leggings"
+  },
+  "tags": [
+   "uc_armour"
+  ],
+  "pattern": [
+   "ABA",
+   "B B",
+   "B B"
+  ],
+  "key": {
+   "A": {
+    "item": "lua_ma:leather_plate"
+   },
+   "B": {
+    "item": "minecraft:leather"
+   }
+  },
+  "unlock": {
+   "context": "AlwaysUnlocked"
+  },
+  "result": [
+   {
+    "item": "lua_ma:lua_ma_tibetan_leggings"
+   }
+  ]
+ }
+}

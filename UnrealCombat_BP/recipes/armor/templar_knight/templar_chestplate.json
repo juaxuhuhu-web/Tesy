@@ -1,0 +1,35 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_templar_knight_chestplate"
+  },
+  "tags": [
+   "uc_armour"
+  ],
+  "pattern": [
+   "ACA",
+   "AAA",
+   "ABA"
+  ],
+  "key": {
+   "A": {
+    "item": "lua_ma:heavy_plate"
+   },
+   "B": {
+    "item": "lua_ma:iron_plate"
+   },
+   "C": {
+    "item": "minecraft:wool"
+   }
+  },
+  "unlock": {
+   "context": "AlwaysUnlocked"
+  },
+  "result": [
+   {
+    "item": "lua_ma:lua_ma_templar_knight_chestplate"
+   }
+  ]
+ }
+}

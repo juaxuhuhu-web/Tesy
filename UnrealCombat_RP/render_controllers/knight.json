@@ -1,0 +1,37 @@
+{
+	"format_version": "1.21.0",
+	"render_controllers": {
+		"controller.render.knight": {
+			"arrays": {
+				"textures": {
+					"Array.Xskins": [
+						"Texture.knight1",
+						"Texture.knight2",
+						"Texture.knight3",
+						"Texture.knight4",
+						"Texture.knight5",
+						"Texture.knight6",
+						"Texture.knight7",
+						"Texture.knight8",
+						"Texture.knight9",
+						"Texture.knight10",
+						"Texture.knight11",
+						"Texture.knight12",
+						"Texture.knight13",
+						"Texture.knight14",
+						"Texture.knight15"
+					]
+				}
+			},
+			"geometry": "geometry.default",
+			"materials": [
+				{
+					"*": "material.default"
+				}
+			],
+			"textures": [
+				"array.xskins[variable.xvar]"
+			]
+		}
+	}
+}

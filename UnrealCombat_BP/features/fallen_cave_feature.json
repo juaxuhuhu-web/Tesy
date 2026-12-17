@@ -1,0 +1,29 @@
+{
+ "format_version": "1.13.0",
+ "minecraft:single_block_feature": {
+  "description": {
+   "identifier": "uc:fallen_cave_feature"
+  },
+  "places_block": "uc:spawn_fallen_cave",
+  "enforce_placement_rules": false,
+  "enforce_survivability_rules": false,
+  "may_attach_to": {
+   "min_sides_must_attach": 1,
+   "bottom": [
+    "minecraft:stone",
+    "minecraft:deepslate",
+    "minecraft:tuff",
+    "minecraft:andesite",
+    "minecraft:granite",
+    "minecraft:diorite",
+    "minecraft:gravel",
+    "minecraft:dirt",
+    "minecraft:cobbled_deepslate",
+    "minecraft:calcite"
+   ]
+  },
+  "may_replace": [
+   "minecraft:air"
+  ]
+ }
+}

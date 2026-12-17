@@ -1,0 +1,68 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "uc:bladesmith",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "skin0": "textures/entity/uc_bladesmith",
+    "skin1": "textures/entity/uc_bladesmith",
+    "kit0": "textures/entity/uc_npc_rogue",
+    "kit1": "textures/entity/uc_npc_rogue",
+    "ekw0": "textures/entity/uc_mw_kunai",
+    "ekw1": "textures/entity/uc_mw_kunai"
+   },
+   "geometry": {
+    "default": "geometry.humanoid.custom",
+    "kit0": "geometry.uc_npc_rogue",
+    "kit1": "geometry.uc_npc_rogue",
+    "ekw0": "geometry.uc_npc_ek_rogue",
+    "ekw1": "geometry.uc_npc_ek_rogue"
+   },
+   "animations": {
+    "look_at_target_default": "animation.humanoid.look_at_target.default",
+    "move": "animation.humanoid.move",
+    "bob": "animation.humanoid.bob",
+    "work": "animation.uc.smith.rogue",
+    "ctrl": "controller.animation.uc.smith.bladesmith",
+    "fa_walk_arms": "animation.uc.life.walk.arms",
+    "fa_walk_legs": "animation.uc.life.walk.legs",
+    "fa_run_arms": "animation.uc.life.run.arms",
+    "fa_run_legs": "animation.uc.life.run.legs",
+    "life": "controller.animation.uc.life.bladesmith"
+   },
+   "scripts": {
+    "initialize": [
+     "variable.gliding_speed_value = 1.0;",
+     "v.uc_pl = 0;",
+     "variable.is_first_person = 0.0;"
+    ],
+    "pre_animation": [
+     "variable.tcos0 = (math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;"
+    ],
+    "animate": [
+     "look_at_target_default",
+     {
+      "move": "!v.uc_pl"
+     },
+     {
+      "bob": "!v.uc_pl"
+     },
+     "ctrl",
+     "life"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.uc_mob_skin",
+    "controller.render.uc_npc_kit_ek_bladesmith",
+    "controller.render.uc_npc_ekw"
+   ],
+   "spawn_egg": {
+    "base_color": "#3a3828",
+    "overlay_color": "#6a1e1e"
+   }
+  }
+ }
+}

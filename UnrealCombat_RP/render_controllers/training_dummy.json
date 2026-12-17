@@ -1,0 +1,20 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.training_dummy": {
+      "materials": [
+        {
+          "*": "Material.entity"
+        }
+      ],
+      "geometry": "Geometry.default",
+      "textures": ["Texture.default"],
+      "is_hurt_color": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "format_version": "1.12",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "sc:ale"
+  },
+  "tags": [
+   "sc_keg"
+  ],
+  "pattern": [
+   "XXX",
+   "XXX",
+   "###"
+  ],
+  "key": {
+   "#": {
+    "item": "sc:mug"
+   },
+   "X": {
+    "item": "minecraft:wheat"
+   }
+  },
+  "result": [
+   {
+    "item": "sc:ale",
+    "count": 1
+   },
+   {
+    "item": "sc:ale",
+    "count": 1
+   },
+   {
+    "item": "sc:ale",
+    "count": 1
+   }
+  ]
+ }
+}

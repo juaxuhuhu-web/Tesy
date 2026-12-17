@@ -1,0 +1,29 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:part_tamahagane_blade"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   " T",
+   "T "
+  ],
+  "key": {
+   "T": {
+    "item": "uc:tamahagane_ingot"
+   }
+  },
+  "unlock": [
+   {
+    "item": "uc:tamahagane_ingot"
+   }
+  ],
+  "result": {
+   "item": "uc:part_tamahagane_blade",
+   "count": 1
+  }
+ }
+}

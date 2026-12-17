@@ -1,0 +1,58 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:item": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_ainu_hunter_chestplate",
+   "menu_category": {
+    "category": "equipment",
+    "group": "minecraft:itemGroup.name.chestplate"
+   }
+  },
+  "components": {
+   "lua_ma:lore": [
+    "\u00a7r\u00a7c+3.5 Quick Extinguish"
+   ],
+   "lua_ma:on_fire_time": {
+    "value": -3.5
+   },
+   "minecraft:tags": {
+    "tags": [
+     "minecraft:transformable_items"
+    ]
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:enchantable": {
+    "value": 15,
+    "slot": "armor_torso"
+   },
+   "minecraft:durability": {
+    "max_durability": 240,
+    "damage_chance": {
+     "min": 60,
+     "max": 100
+    }
+   },
+   "minecraft:dyeable": {},
+   "minecraft:icon": {
+    "textures": {
+     "default": "lua_ma:lua_ma_ainu_hunter_chestplate",
+     "dyed": "lua_ma:lua_ma_ainu_hunter_chestplate_dyed"
+    }
+   },
+   "minecraft:wearable": {
+    "protection": 4,
+    "slot": "slot.armor.chest"
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "minecraft:leather"
+      ],
+      "repair_amount": "query.max_durability * 0.25"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "format_version": "1.21.60",
+ "minecraft:block": {
+  "description": {
+   "identifier": "uc:ochre_plaster",
+   "menu_category": {
+    "category": "construction",
+    "group": "minecraft:itemGroup.name.stoneBrick"
+   }
+  },
+  "components": {
+   "minecraft:geometry": "minecraft:geometry.full_block",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "uc_m_ochre_plaster",
+     "render_method": "opaque"
+    }
+   },
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 1.0
+   },
+   "minecraft:destructible_by_explosion": {
+    "explosion_resistance": 3.0
+   },
+   "minecraft:map_color": "#cea662"
+  }
+ }
+}

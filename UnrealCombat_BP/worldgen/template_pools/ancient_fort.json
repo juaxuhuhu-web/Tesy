@@ -1,0 +1,19 @@
+{
+ "format_version": "1.21.20",
+ "minecraft:template_pool": {
+  "description": {
+   "identifier": "fc:ancient_fort"
+  },
+  "elements": [
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "ancient_fort",
+     "processors": "fc:ancient_structures"
+    },
+    "weight": 1,
+    "projection": "minecraft:terrain_matching"
+   }
+  ]
+ }
+}

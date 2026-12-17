@@ -1,0 +1,36 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:chair"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "P  ",
+   "PWP",
+   "S S"
+  ],
+  "key": {
+   "P": {
+    "tag": "minecraft:planks"
+   },
+   "W": {
+    "item": "minecraft:red_wool"
+   },
+   "S": {
+    "item": "minecraft:stick"
+   }
+  },
+  "unlock": [
+   {
+    "tag": "minecraft:planks"
+   }
+  ],
+  "result": {
+   "item": "uc:chair",
+   "count": 2
+  }
+ }
+}

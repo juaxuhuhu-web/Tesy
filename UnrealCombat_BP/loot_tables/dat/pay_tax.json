@@ -1,0 +1,42 @@
+{
+    "pools": [
+        {
+            "rolls": {
+                "min": 2,
+                "max": 6
+            },
+            "entries": [
+                {
+                    "type": "item",
+                    "weight": 25,
+                    "name": "minecraft:emerald"
+                },
+                {
+                    "type": "item",
+                    "weight": 5,
+                    "name": "minecraft:emerald_block"
+                },
+                {
+                    "type": "item",
+                    "weight": 5,
+                    "name": "minecraft:diamond"
+                },
+                {
+                    "type": "item",
+                    "weight": 1,
+                    "name": "minecraft:diamond_block"
+                },
+                {
+                    "type": "item",
+                    "weight": 75,
+                    "name": "minecraft:gold_ingot"
+                },
+                {
+                    "type": "item",
+                    "weight": 25,
+                    "name": "minecraft:gold_block"
+                }
+            ]
+        }
+    ]
+}

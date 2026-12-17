@@ -1,0 +1,91 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.uc.noble.royal": {
+   "loop": true,
+   "animation_length": 4.0,
+   "bones": {
+    "rightArm": {
+     "rotation": [
+      22,
+      0,
+      -7
+     ]
+    },
+    "leftArm": {
+     "rotation": [
+      22,
+      0,
+      7
+     ]
+    },
+    "head": {
+     "rotation": {
+      "0.00": [
+       -6,
+       0,
+       0
+      ],
+      "2.00": [
+       -4,
+       0,
+       0
+      ],
+      "4.00": [
+       -6,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "animation.uc.noble.grace": {
+   "loop": true,
+   "animation_length": 4.0,
+   "bones": {
+    "rightArm": {
+     "rotation": [
+      -34,
+      26,
+      0
+     ]
+    },
+    "leftArm": {
+     "rotation": [
+      -34,
+      -26,
+      0
+     ]
+    },
+    "head": {
+     "rotation": {
+      "0.00": [
+       4,
+       0,
+       0
+      ],
+      "2.00": [
+       2,
+       0,
+       0
+      ],
+      "4.00": [
+       4,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "animation.uc.noble.child_head": {
+   "loop": true,
+   "bones": {
+    "head": {
+     "scale": 1.3
+    }
+   }
+  }
+ }
+}

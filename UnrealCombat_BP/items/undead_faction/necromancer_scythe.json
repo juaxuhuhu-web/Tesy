@@ -1,0 +1,67 @@
+{
+ "format_version": "1.20.80",
+ "minecraft:item": {
+  "description": {
+   "identifier": "fc:necromancer_scythe",
+   "menu_category": {
+    "category": "none"
+   }
+  },
+  "components": {
+   "minecraft:custom_components": [
+    "fc:magic_ability",
+    "fc:tool_durability"
+   ],
+   "minecraft:tags": {
+    "tags": [
+     "minecraft:is_sword"
+    ]
+   },
+   "minecraft:display_name": {
+    "value": "necromancer Scythe"
+   },
+   "minecraft:damage": {
+    "value": 7
+   },
+   "minecraft:durability": {
+    "max_durability": 550
+   },
+   "minecraft:max_stack_size": {
+    "value": 1
+   },
+   "minecraft:hand_equipped": {
+    "value": true
+   },
+   "minecraft:cooldown": {
+    "category": "necromancer_scythe",
+    "duration": 25
+   },
+   "minecraft:icon": {
+    "textures": {
+     "default": "necromancerscythe"
+    }
+   },
+   "minecraft:can_destroy_in_creative": false,
+   "minecraft:enchantable": {
+    "value": 10,
+    "slot": "sword"
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "fc:necromancer_scythe"
+      ],
+      "repair_amount": "context.other->query.remaining_durability+0.12*context.other->query.max_durability"
+     },
+     {
+      "items": [
+       "minecraft:netherite_ingot"
+      ],
+      "repair_amount": "query.max_durability*0.25"
+     }
+    ]
+   }
+  }
+ }
+}

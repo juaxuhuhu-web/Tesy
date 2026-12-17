@@ -1,0 +1,425 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.target_dummy": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "transitions": [
+            {
+              "hurt_front": "v.hurt_direction == 'front'"
+            },
+            {
+              "hurt_front_right": "v.hurt_direction == 'front_right'"
+            },
+            {
+              "hurt_right": "v.hurt_direction == 'right'"
+            },
+            {
+              "hurt_back_left": "v.hurt_direction == 'back_left'"
+            },
+            {
+              "hurt_back": "v.hurt_direction == 'back'"
+            },
+            {
+              "hurt_back_right": "v.hurt_direction == 'back_right'"
+            },
+            {
+              "hurt_left": "v.hurt_direction == 'left'"
+            },
+            {
+              "hurt_front_left": "v.hurt_direction == 'front_left'"
+            },
+            {
+              "hurt_undef_right": "v.hurt_direction == 'undef_right'"
+            },
+            {
+              "hurt_undef_left": "v.hurt_direction == 'undef_left'"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "hurt_front": {
+          "animations": [
+            "hurt_front"
+          ],
+          "transitions": [
+            {
+              "idle": "v.hurt_direction == 'undefined'"
+            },
+            {
+              "hurt_front_right": "v.hurt_direction == 'front_right'"
+            },
+            {
+              "hurt_right": "v.hurt_direction == 'right'"
+            },
+            {
+              "hurt_back_left": "v.hurt_direction == 'back_left'"
+            },
+            {
+              "hurt_back": "v.hurt_direction == 'back'"
+            },
+            {
+              "hurt_back_right": "v.hurt_direction == 'back_right'"
+            },
+            {
+              "hurt_left": "v.hurt_direction == 'left'"
+            },
+            {
+              "hurt_front_left": "v.hurt_direction == 'front_left'"
+            },
+            {
+              "hurt_undef_right": "v.hurt_direction == 'undef_right'"
+            },
+            {
+              "hurt_undef_left": "v.hurt_direction == 'undef_left'"
+            }
+          ],
+          "blend_transition": 0.1
+        },
+        "hurt_front_right": {
+          "animations": [
+            "hurt_front_right"
+          ],
+          "transitions": [
+            {
+              "idle": "v.hurt_direction == 'undefined'"
+            },
+            {
+              "hurt_front": "v.hurt_direction == 'front'"
+            },
+            {
+              "hurt_right": "v.hurt_direction == 'right'"
+            },
+            {
+              "hurt_back_left": "v.hurt_direction == 'back_left'"
+            },
+            {
+              "hurt_back": "v.hurt_direction == 'back'"
+            },
+            {
+              "hurt_back_right": "v.hurt_direction == 'back_right'"
+            },
+            {
+              "hurt_left": "v.hurt_direction == 'left'"
+            },
+            {
+              "hurt_front_left": "v.hurt_direction == 'front_left'"
+            },
+            {
+              "hurt_undef_right": "v.hurt_direction == 'undef_right'"
+            },
+            {
+              "hurt_undef_left": "v.hurt_direction == 'undef_left'"
+            }
+          ],
+          "blend_transition": 0.1
+        },
+        "hurt_right": {
+          "animations": [
+            "hurt_right"
+          ],
+          "transitions": [
+            {
+              "idle": "v.hurt_direction == 'undefined'"
+            },
+            {
+              "hurt_front": "v.hurt_direction == 'front'"
+            },
+            {
+              "hurt_front_right": "v.hurt_direction == 'front_right'"
+            },
+            {
+              "hurt_back_left": "v.hurt_direction == 'back_left'"
+            },
+            {
+              "hurt_back": "v.hurt_direction == 'back'"
+            },
+            {
+              "hurt_back_right": "v.hurt_direction == 'back_right'"
+            },
+            {
+              "hurt_left": "v.hurt_direction == 'left'"
+            },
+            {
+              "hurt_front_left": "v.hurt_direction == 'front_left'"
+            },
+            {
+              "hurt_undef_right": "v.hurt_direction == 'undef_right'"
+            },
+            {
+              "hurt_undef_left": "v.hurt_direction == 'undef_left'"
+            }
+          ],
+          "blend_transition": 0.1
+        },
+        "hurt_back_left": {
+          "animations": [
+            "hurt_back_left"
+          ],
+          "transitions": [
+            {
+              "idle": "v.hurt_direction == 'undefined'"
+            },
+            {
+              "hurt_front": "v.hurt_direction == 'front'"
+            },
+            {
+              "hurt_front_right": "v.hurt_direction == 'front_right'"
+            },
+            {
+              "hurt_right": "v.hurt_direction == 'right'"
+            },
+            {
+              "hurt_back": "v.hurt_direction == 'back'"
+            },
+            {
+              "hurt_back_right": "v.hurt_direction == 'back_right'"
+            },
+            {
+              "hurt_left": "v.hurt_direction == 'left'"
+            },
+            {
+              "hurt_front_left": "v.hurt_direction == 'front_left'"
+            },
+            {
+              "hurt_undef_right": "v.hurt_direction == 'undef_right'"
+            },
+            {
+              "hurt_undef_left": "v.hurt_direction == 'undef_left'"
+            }
+          ],
+          "blend_transition": 0.1
+        },
+        "hurt_back": {
+          "animations": [
+            "hurt_back"
+          ],
+          "transitions": [
+            {
+              "idle": "v.hurt_direction == 'undefined'"
+            },
+            {
+              "hurt_front": "v.hurt_direction == 'front'"
+            },
+            {
+              "hurt_front_right": "v.hurt_direction == 'front_right'"
+            },
+            {
+              "hurt_right": "v.hurt_direction == 'right'"
+            },
+            {
+              "hurt_back_left": "v.hurt_direction == 'back_left'"
+            },
+            {
+              "hurt_back_right": "v.hurt_direction == 'back_right'"
+            },
+            {
+              "hurt_left": "v.hurt_direction == 'left'"
+            },
+            {
+              "hurt_front_left": "v.hurt_direction == 'front_left'"
+            },
+            {
+              "hurt_undef_right": "v.hurt_direction == 'undef_right'"
+            },
+            {
+              "hurt_undef_left": "v.hurt_direction == 'undef_left'"
+            }
+          ],
+          "blend_transition": 0.1
+        },
+        "hurt_back_right": {
+          "animations": [
+            "hurt_back_right"
+          ],
+          "transitions": [
+            {
+              "idle": "v.hurt_direction == 'undefined'"
+            },
+            {
+              "hurt_front": "v.hurt_direction == 'front'"
+            },
+            {
+              "hurt_front_right": "v.hurt_direction == 'front_right'"
+            },
+            {
+              "hurt_right": "v.hurt_direction == 'right'"
+            },
+            {
+              "hurt_back_left": "v.hurt_direction == 'back_left'"
+            },
+            {
+              "hurt_back": "v.hurt_direction == 'back'"
+            },
+            {
+              "hurt_left": "v.hurt_direction == 'left'"
+            },
+            {
+              "hurt_front_left": "v.hurt_direction == 'front_left'"
+            },
+            {
+              "hurt_undef_right": "v.hurt_direction == 'undef_right'"
+            },
+            {
+              "hurt_undef_left": "v.hurt_direction == 'undef_left'"
+            }
+          ],
+          "blend_transition": 0.1
+        },
+        "hurt_left": {
+          "animations": [
+            "hurt_left"
+          ],
+          "transitions": [
+            {
+              "idle": "v.hurt_direction == 'undefined'"
+            },
+            {
+              "hurt_front": "v.hurt_direction == 'front'"
+            },
+            {
+              "hurt_front_right": "v.hurt_direction == 'front_right'"
+            },
+            {
+              "hurt_right": "v.hurt_direction == 'right'"
+            },
+            {
+              "hurt_back_left": "v.hurt_direction == 'back_left'"
+            },
+            {
+              "hurt_back": "v.hurt_direction == 'back'"
+            },
+            {
+              "hurt_back_right": "v.hurt_direction == 'back_right'"
+            },
+            {
+              "hurt_front_left": "v.hurt_direction == 'front_left'"
+            },
+            {
+              "hurt_undef_right": "v.hurt_direction == 'undef_right'"
+            },
+            {
+              "hurt_undef_left": "v.hurt_direction == 'undef_left'"
+            }
+          ],
+          "blend_transition": 0.1
+        },
+        "hurt_front_left": {
+          "animations": [
+            "hurt_front_left"
+          ],
+          "transitions": [
+            {
+              "idle": "v.hurt_direction == 'undefined'"
+            },
+            {
+              "hurt_front": "v.hurt_direction == 'front'"
+            },
+            {
+              "hurt_front_right": "v.hurt_direction == 'front_right'"
+            },
+            {
+              "hurt_right": "v.hurt_direction == 'right'"
+            },
+            {
+              "hurt_back_left": "v.hurt_direction == 'back_left'"
+            },
+            {
+              "hurt_back": "v.hurt_direction == 'back'"
+            },
+            {
+              "hurt_back_right": "v.hurt_direction == 'back_right'"
+            },
+            {
+              "hurt_left": "v.hurt_direction == 'left'"
+            },
+            {
+              "hurt_undef_right": "v.hurt_direction == 'undef_right'"
+            },
+            {
+              "hurt_undef_left": "v.hurt_direction == 'undef_left'"
+            }
+          ],
+          "blend_transition": 0.1
+        },
+        "hurt_undef_right": {
+          "animations": [
+            "hurt_undef_right"
+          ],
+          "transitions": [
+            {
+              "idle": "v.hurt_direction == 'undefined'"
+            },
+            {
+              "hurt_front": "v.hurt_direction == 'front'"
+            },
+            {
+              "hurt_front_right": "v.hurt_direction == 'front_right'"
+            },
+            {
+              "hurt_right": "v.hurt_direction == 'right'"
+            },
+            {
+              "hurt_back_left": "v.hurt_direction == 'back_left'"
+            },
+            {
+              "hurt_back": "v.hurt_direction == 'back'"
+            },
+            {
+              "hurt_back_right": "v.hurt_direction == 'back_right'"
+            },
+            {
+              "hurt_left": "v.hurt_direction == 'left'"
+            },
+            {
+              "hurt_front_left": "v.hurt_direction == 'front_left'"
+            },
+            {
+              "hurt_undef_left": "v.hurt_direction == 'undef_left'"
+            }
+          ],
+          "blend_transition": 0.1
+        },
+        "hurt_undef_left": {
+          "animations": [
+            "hurt_undef_left"
+          ],
+          "transitions": [
+            {
+              "idle": "v.hurt_direction == 'undefined'"
+            },
+            {
+              "hurt_front": "v.hurt_direction == 'front'"
+            },
+            {
+              "hurt_front_right": "v.hurt_direction == 'front_right'"
+            },
+            {
+              "hurt_right": "v.hurt_direction == 'right'"
+            },
+            {
+              "hurt_back_left": "v.hurt_direction == 'back_left'"
+            },
+            {
+              "hurt_back": "v.hurt_direction == 'back'"
+            },
+            {
+              "hurt_back_right": "v.hurt_direction == 'back_right'"
+            },
+            {
+              "hurt_left": "v.hurt_direction == 'left'"
+            },
+            {
+              "hurt_front_left": "v.hurt_direction == 'front_left'"
+            },
+            {
+              "hurt_undef_right": "v.hurt_direction == 'undef_right'"
+            }
+          ],
+          "blend_transition": 0.1
+        }
+      }
+    }
+  }
+}

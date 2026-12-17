@@ -1,0 +1,51 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:attachable": {
+  "description": {
+   "identifier": "lua_ma:nubian_recurve_bow",
+   "materials": {
+    "default": "entity_alphatest",
+    "enchanted": "entity_alphatest_glint"
+   },
+   "textures": {
+    "default": "textures/lua/ma/items/nubian_recurve_bow_standby",
+    "bow_pulling_0": "textures/lua/ma/items/nubian_recurve_bow_0",
+    "bow_pulling_1": "textures/lua/ma/items/nubian_recurve_bow_1",
+    "bow_pulling_2": "textures/lua/ma/items/nubian_recurve_bow_2",
+    "enchanted": "textures/misc/enchanted_item_glint"
+   },
+   "geometry": {
+    "default": "geometry.bow_standby",
+    "bow_pulling_0": "geometry.bow_pulling_0",
+    "bow_pulling_1": "geometry.bow_pulling_1",
+    "bow_pulling_2": "geometry.bow_pulling_2"
+   },
+   "animations": {
+    "wield": "animation.bow.wield",
+    "wield_first_person_pull": "animation.bow.wield_first_person_pull"
+   },
+   "scripts": {
+    "initialize": [
+     "v.uc_t0 = 0;",
+     "v.charge_amount = 0;",
+     "v.uc_frame = 0;"
+    ],
+    "pre_animation": [
+     "v.is_first_person = c.is_first_person;",
+     "v.uc_t0 = q.is_using_item ? (v.uc_t0 > 0 ? v.uc_t0 : q.time_stamp) : 0;",
+     "v.charge_amount = q.is_using_item ? math.clamp((q.time_stamp - v.uc_t0) / 20, 0, 1) : 0;",
+     "v.uc_frame = q.is_using_item ? (v.charge_amount >= 0.9 ? 3 : (v.charge_amount >= 0.45 ? 2 : 1)) : 0;"
+    ],
+    "animate": [
+     "wield",
+     {
+      "wield_first_person_pull": "q.is_using_item && c.is_first_person"
+     }
+    ]
+   },
+   "render_controllers": [
+    "controller.render.uc_longbow_draw"
+   ]
+  }
+ }
+}

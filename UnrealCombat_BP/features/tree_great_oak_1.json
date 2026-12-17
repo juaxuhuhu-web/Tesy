@@ -1,0 +1,41 @@
+{
+ "format_version": "1.13.0",
+ "minecraft:structure_template_feature": {
+  "description": {
+   "identifier": "uc:tree_great_oak_1"
+  },
+  "structure_name": "uctrees:great_oak_1",
+  "adjustment_radius": 4,
+  "facing_direction": "random",
+  "constraints": {
+   "grounded": {},
+   "unburied": {},
+   "block_intersection": {
+    "block_allowlist": [
+     "minecraft:air",
+     "minecraft:grass_block",
+     "minecraft:dirt",
+     "minecraft:coarse_dirt",
+     "minecraft:podzol",
+     "minecraft:gravel",
+     "minecraft:stone",
+     "minecraft:mud",
+     "minecraft:clay",
+     "minecraft:snow",
+     "minecraft:short_grass",
+     "minecraft:tall_grass",
+     "minecraft:fern",
+     "minecraft:large_fern",
+     "minecraft:snow_layer",
+     "minecraft:oak_leaves",
+     "minecraft:birch_leaves",
+     "minecraft:spruce_leaves",
+     "minecraft:dark_oak_leaves",
+     "minecraft:dandelion",
+     "minecraft:poppy",
+     "minecraft:vine"
+    ]
+   }
+  }
+ }
+}

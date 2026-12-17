@@ -1,0 +1,72 @@
+{
+ "format_version": "1.21.100",
+ "minecraft:item": {
+  "description": {
+   "identifier": "fiery_combat:netherite_rapier",
+   "menu_category": {
+    "category": "none"
+   }
+  },
+  "components": {
+   "minecraft:display_name": {
+    "value": "item.fiery_combat:netherite_rapier.name"
+   },
+   "minecraft:icon": "fiery_combat:netherite_rapier",
+   "minecraft:damage": {
+    "value": 8
+   },
+   "minecraft:durability": {
+    "max_durability": 2031
+   },
+   "minecraft:hand_equipped": true,
+   "minecraft:tags": {
+    "tags": [
+     "minecraft:is_sword",
+     "minecraft:is_tool",
+     "minecraft:netherite_tier",
+     "fiery_combat:is_rapier"
+    ]
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:rarity": "common",
+   "minecraft:can_destroy_in_creative": false,
+   "minecraft:enchantable": {
+    "value": 15,
+    "slot": "sword"
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "minecraft:netherite_ingot"
+      ],
+      "repair_amount": "query.max_durability * 0.25"
+     },
+     {
+      "items": [
+       "fiery_combat:netherite_rapier"
+      ],
+      "repair_amount": "context.other->query.remaining_durability+0.12*context.other->query.max_durability"
+     }
+    ]
+   },
+   "minecraft:digger": {
+    "use_efficiency": true,
+    "destroy_speeds": [
+     {
+      "block": "minecraft:web",
+      "speed": 12
+     },
+     {
+      "block": "minecraft:bamboo",
+      "speed": 16
+     },
+     {
+      "block": "minecraft:bamboo_sapling",
+      "speed": 16
+     }
+    ]
+   }
+  }
+ }
+}

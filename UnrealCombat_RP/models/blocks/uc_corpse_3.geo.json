@@ -1,0 +1,1835 @@
+{
+ "format_version": "1.16.0",
+ "minecraft:geometry": [
+  {
+   "description": {
+    "identifier": "geometry.uc_corpse_3",
+    "texture_width": 64,
+    "texture_height": 64,
+    "visible_bounds_width": 3,
+    "visible_bounds_height": 2,
+    "visible_bounds_offset": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "body",
+     "pivot": [
+      0.0,
+      17.9478,
+      0.0055
+     ],
+     "parent": "waist",
+     "cubes": [
+      {
+       "origin": [
+        -3.2277,
+        8.2648,
+        -1.6084
+       ],
+       "size": [
+        6.4553,
+        9.683,
+        3.2277
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          20,
+          40.0
+         ],
+         "uv_size": [
+          8,
+          24.0
+         ]
+        },
+        "south": {
+         "uv": [
+          32,
+          40.0
+         ],
+         "uv_size": [
+          8,
+          24.0
+         ]
+        },
+        "west": {
+         "uv": [
+          16,
+          40.0
+         ],
+         "uv_size": [
+          4,
+          24.0
+         ]
+        },
+        "east": {
+         "uv": [
+          28,
+          40.0
+         ],
+         "uv_size": [
+          4,
+          24.0
+         ]
+        },
+        "up": {
+         "uv": [
+          20,
+          32.0
+         ],
+         "uv_size": [
+          8,
+          8.0
+         ]
+        },
+        "down": {
+         "uv": [
+          28,
+          32.0
+         ],
+         "uv_size": [
+          8,
+          8.0
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "waist",
+     "pivot": [
+      0.0,
+      8.2648,
+      0.0055
+     ],
+     "rotation": [
+      14,
+      0,
+      0
+     ],
+     "cubes": []
+    },
+    {
+     "name": "head",
+     "pivot": [
+      0.0,
+      17.9478,
+      0.0055
+     ],
+     "parent": "body",
+     "rotation": [
+      38,
+      0,
+      0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -3.2277,
+        17.9478,
+        -3.2222
+       ],
+       "size": [
+        6.4553,
+        6.4553,
+        6.4553
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          8,
+          16.0
+         ],
+         "uv_size": [
+          8,
+          16.0
+         ]
+        },
+        "south": {
+         "uv": [
+          24,
+          16.0
+         ],
+         "uv_size": [
+          8,
+          16.0
+         ]
+        },
+        "west": {
+         "uv": [
+          0,
+          16.0
+         ],
+         "uv_size": [
+          8,
+          16.0
+         ]
+        },
+        "east": {
+         "uv": [
+          16,
+          16.0
+         ],
+         "uv_size": [
+          8,
+          16.0
+         ]
+        },
+        "up": {
+         "uv": [
+          8,
+          0.0
+         ],
+         "uv_size": [
+          8,
+          16.0
+         ]
+        },
+        "down": {
+         "uv": [
+          16,
+          0.0
+         ],
+         "uv_size": [
+          8,
+          16.0
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "rightArm",
+     "pivot": [
+      -4.0346,
+      16.334,
+      0.0055
+     ],
+     "parent": "body",
+     "rotation": [
+      -58,
+      -18,
+      0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -4.8415,
+        8.2648,
+        -0.8014
+       ],
+       "size": [
+        1.6138,
+        9.683,
+        1.6138
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          42,
+          36.0
+         ],
+         "uv_size": [
+          2,
+          24.0
+         ]
+        },
+        "south": {
+         "uv": [
+          46,
+          36.0
+         ],
+         "uv_size": [
+          2,
+          24.0
+         ]
+        },
+        "west": {
+         "uv": [
+          40,
+          36.0
+         ],
+         "uv_size": [
+          2,
+          24.0
+         ]
+        },
+        "east": {
+         "uv": [
+          44,
+          36.0
+         ],
+         "uv_size": [
+          2,
+          24.0
+         ]
+        },
+        "up": {
+         "uv": [
+          42,
+          32.0
+         ],
+         "uv_size": [
+          2,
+          4.0
+         ]
+        },
+        "down": {
+         "uv": [
+          44,
+          32.0
+         ],
+         "uv_size": [
+          2,
+          4.0
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "rightItem",
+     "pivot": [
+      -4.8415,
+      10.6856,
+      0.8124
+     ],
+     "parent": "rightArm",
+     "rotation": [
+      150,
+      0,
+      0
+     ],
+     "cubes": []
+    },
+    {
+     "name": "leftArm",
+     "pivot": [
+      4.0346,
+      16.334,
+      0.0055
+     ],
+     "parent": "body",
+     "rotation": [
+      -58,
+      18,
+      0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        3.2277,
+        8.2648,
+        -0.8014
+       ],
+       "size": [
+        1.6138,
+        9.683,
+        1.6138
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          42,
+          36.0
+         ],
+         "uv_size": [
+          2,
+          24.0
+         ]
+        },
+        "south": {
+         "uv": [
+          46,
+          36.0
+         ],
+         "uv_size": [
+          2,
+          24.0
+         ]
+        },
+        "west": {
+         "uv": [
+          44,
+          36.0
+         ],
+         "uv_size": [
+          2,
+          24.0
+         ]
+        },
+        "east": {
+         "uv": [
+          40,
+          36.0
+         ],
+         "uv_size": [
+          2,
+          24.0
+         ]
+        },
+        "up": {
+         "uv": [
+          42,
+          32.0
+         ],
+         "uv_size": [
+          2,
+          4.0
+         ]
+        },
+        "down": {
+         "uv": [
+          44,
+          32.0
+         ],
+         "uv_size": [
+          2,
+          4.0
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "leftItem",
+     "pivot": [
+      4.8415,
+      10.6856,
+      0.8124
+     ],
+     "parent": "leftArm",
+     "cubes": []
+    },
+    {
+     "name": "rightLeg",
+     "pivot": [
+      -1.6138,
+      8.2648,
+      0.0055
+     ],
+     "parent": "body",
+     "rotation": [
+      -70,
+      0,
+      0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -2.4207,
+        -1.4182,
+        -0.8014
+       ],
+       "size": [
+        1.6138,
+        9.683,
+        1.6138
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          2,
+          36.0
+         ],
+         "uv_size": [
+          2,
+          24.0
+         ]
+        },
+        "south": {
+         "uv": [
+          6,
+          36.0
+         ],
+         "uv_size": [
+          2,
+          24.0
+         ]
+        },
+        "west": {
+         "uv": [
+          0,
+          36.0
+         ],
+         "uv_size": [
+          2,
+          24.0
+         ]
+        },
+        "east": {
+         "uv": [
+          4,
+          36.0
+         ],
+         "uv_size": [
+          2,
+          24.0
+         ]
+        },
+        "up": {
+         "uv": [
+          2,
+          32.0
+         ],
+         "uv_size": [
+          2,
+          4.0
+         ]
+        },
+        "down": {
+         "uv": [
+          4,
+          32.0
+         ],
+         "uv_size": [
+          2,
+          4.0
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "leftLeg",
+     "pivot": [
+      1.6138,
+      8.2648,
+      0.0055
+     ],
+     "parent": "body",
+     "rotation": [
+      80,
+      0,
+      0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        0.8069,
+        -1.4182,
+        -0.8014
+       ],
+       "size": [
+        1.6138,
+        9.683,
+        1.6138
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          2,
+          36.0
+         ],
+         "uv_size": [
+          2,
+          24.0
+         ]
+        },
+        "south": {
+         "uv": [
+          6,
+          36.0
+         ],
+         "uv_size": [
+          2,
+          24.0
+         ]
+        },
+        "west": {
+         "uv": [
+          4,
+          36.0
+         ],
+         "uv_size": [
+          2,
+          24.0
+         ]
+        },
+        "east": {
+         "uv": [
+          0,
+          36.0
+         ],
+         "uv_size": [
+          2,
+          24.0
+         ]
+        },
+        "up": {
+         "uv": [
+          2,
+          32.0
+         ],
+         "uv_size": [
+          2,
+          4.0
+         ]
+        },
+        "down": {
+         "uv": [
+          4,
+          32.0
+         ],
+         "uv_size": [
+          2,
+          4.0
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "uc_helmet_head",
+     "parent": "head",
+     "pivot": [
+      0.0,
+      17.9478,
+      0.0055
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -4.0346,
+        17.1409,
+        -4.0291
+       ],
+       "size": [
+        8.0692,
+        8.0692,
+        8.0692
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          8.0,
+          8.0
+         ],
+         "uv_size": [
+          8.0,
+          8.0
+         ],
+         "material_instance": "armor"
+        },
+        "south": {
+         "uv": [
+          24.0,
+          8.0
+         ],
+         "uv_size": [
+          8.0,
+          8.0
+         ],
+         "material_instance": "armor"
+        },
+        "west": {
+         "uv": [
+          0.0,
+          8.0
+         ],
+         "uv_size": [
+          8.0,
+          8.0
+         ],
+         "material_instance": "armor"
+        },
+        "east": {
+         "uv": [
+          16.0,
+          8.0
+         ],
+         "uv_size": [
+          8.0,
+          8.0
+         ],
+         "material_instance": "armor"
+        },
+        "down": {
+         "uv": [
+          16.0,
+          0.0
+         ],
+         "uv_size": [
+          8.0,
+          8.0
+         ],
+         "material_instance": "armor"
+        },
+        "up": {
+         "uv": [
+          8.0,
+          0.0
+         ],
+         "uv_size": [
+          8.0,
+          8.0
+         ],
+         "material_instance": "armor"
+        }
+       }
+      },
+      {
+       "origin": [
+        -4.317,
+        16.8585,
+        -4.3115
+       ],
+       "size": [
+        8.634,
+        8.634,
+        8.634
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          40.0,
+          8.0
+         ],
+         "uv_size": [
+          8.0,
+          8.0
+         ],
+         "material_instance": "armor"
+        },
+        "south": {
+         "uv": [
+          56.0,
+          8.0
+         ],
+         "uv_size": [
+          8.0,
+          8.0
+         ],
+         "material_instance": "armor"
+        },
+        "west": {
+         "uv": [
+          32.0,
+          8.0
+         ],
+         "uv_size": [
+          8.0,
+          8.0
+         ],
+         "material_instance": "armor"
+        },
+        "east": {
+         "uv": [
+          48.0,
+          8.0
+         ],
+         "uv_size": [
+          8.0,
+          8.0
+         ],
+         "material_instance": "armor"
+        },
+        "down": {
+         "uv": [
+          48.0,
+          0.0
+         ],
+         "uv_size": [
+          8.0,
+          8.0
+         ],
+         "material_instance": "armor"
+        },
+        "up": {
+         "uv": [
+          40.0,
+          0.0
+         ],
+         "uv_size": [
+          8.0,
+          8.0
+         ],
+         "material_instance": "armor"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "uc_chestplate_body",
+     "parent": "body",
+     "pivot": [
+      0.0,
+      17.9478,
+      0.0055
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -4.0346,
+        7.4579,
+        -2.4153
+       ],
+       "size": [
+        8.0692,
+        11.2968,
+        4.8415
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          20.0,
+          20.0
+         ],
+         "uv_size": [
+          8.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "south": {
+         "uv": [
+          32.0,
+          20.0
+         ],
+         "uv_size": [
+          8.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "west": {
+         "uv": [
+          16.0,
+          20.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "east": {
+         "uv": [
+          28.0,
+          20.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "down": {
+         "uv": [
+          28.0,
+          16.0
+         ],
+         "uv_size": [
+          8.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "up": {
+         "uv": [
+          20.0,
+          16.0
+         ],
+         "uv_size": [
+          8.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        }
+       },
+       "inflate": 0.02
+      },
+      {
+       "origin": [
+        -4.317,
+        7.1755,
+        -2.6977
+       ],
+       "size": [
+        8.634,
+        11.8617,
+        5.4063
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          20.0,
+          36.0
+         ],
+         "uv_size": [
+          8.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "south": {
+         "uv": [
+          32.0,
+          36.0
+         ],
+         "uv_size": [
+          8.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "west": {
+         "uv": [
+          16.0,
+          36.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "east": {
+         "uv": [
+          28.0,
+          36.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "down": {
+         "uv": [
+          28.0,
+          32.0
+         ],
+         "uv_size": [
+          8.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "up": {
+         "uv": [
+          20.0,
+          32.0
+         ],
+         "uv_size": [
+          8.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        }
+       },
+       "inflate": 0.02
+      }
+     ]
+    },
+    {
+     "name": "uc_chestplate_rightArm",
+     "parent": "rightArm",
+     "pivot": [
+      -4.0346,
+      16.334,
+      0.0055
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -7.2622,
+        7.4579,
+        -2.4153
+       ],
+       "size": [
+        4.8415,
+        11.2968,
+        4.8415
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          44.0,
+          20.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "south": {
+         "uv": [
+          52.0,
+          20.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "west": {
+         "uv": [
+          40.0,
+          20.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "east": {
+         "uv": [
+          48.0,
+          20.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "down": {
+         "uv": [
+          48.0,
+          16.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "up": {
+         "uv": [
+          44.0,
+          16.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        }
+       },
+       "inflate": 0.04
+      },
+      {
+       "origin": [
+        -7.5447,
+        7.1755,
+        -2.6977
+       ],
+       "size": [
+        5.4063,
+        11.8617,
+        5.4063
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          44.0,
+          36.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "south": {
+         "uv": [
+          52.0,
+          36.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "west": {
+         "uv": [
+          40.0,
+          36.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "east": {
+         "uv": [
+          48.0,
+          36.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "down": {
+         "uv": [
+          48.0,
+          32.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "up": {
+         "uv": [
+          44.0,
+          32.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        }
+       },
+       "inflate": 0.04
+      }
+     ]
+    },
+    {
+     "name": "uc_chestplate_leftArm",
+     "parent": "leftArm",
+     "pivot": [
+      4.0346,
+      16.334,
+      0.0055
+     ],
+     "cubes": [
+      {
+       "origin": [
+        2.4207,
+        7.4579,
+        -2.4153
+       ],
+       "size": [
+        4.8415,
+        11.2968,
+        4.8415
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          36.0,
+          52.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "south": {
+         "uv": [
+          44.0,
+          52.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "west": {
+         "uv": [
+          32.0,
+          52.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "east": {
+         "uv": [
+          40.0,
+          52.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "down": {
+         "uv": [
+          40.0,
+          48.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "up": {
+         "uv": [
+          36.0,
+          48.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        }
+       },
+       "inflate": 0.04
+      },
+      {
+       "origin": [
+        2.1383,
+        7.1755,
+        -2.6977
+       ],
+       "size": [
+        5.4063,
+        11.8617,
+        5.4063
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          52.0,
+          52.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "south": {
+         "uv": [
+          60.0,
+          52.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "west": {
+         "uv": [
+          48.0,
+          52.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "east": {
+         "uv": [
+          56.0,
+          52.0
+         ],
+         "uv_size": [
+          4.0,
+          12.0
+         ],
+         "material_instance": "armor"
+        },
+        "down": {
+         "uv": [
+          56.0,
+          48.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "up": {
+         "uv": [
+          52.0,
+          48.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        }
+       },
+       "inflate": 0.04
+      }
+     ]
+    },
+    {
+     "name": "uc_boots_rightLeg",
+     "parent": "rightLeg",
+     "pivot": [
+      -1.5331,
+      8.2648,
+      0.0055
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -3.9539,
+        -2.2251,
+        -2.4153
+       ],
+       "size": [
+        4.8415,
+        4.8415,
+        4.8415
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          4.0,
+          28.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "south": {
+         "uv": [
+          12.0,
+          28.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "west": {
+         "uv": [
+          0.0,
+          28.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "east": {
+         "uv": [
+          8.0,
+          28.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "down": {
+         "uv": [
+          8.0,
+          16.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        }
+       }
+      },
+      {
+       "origin": [
+        -4.2363,
+        -2.5075,
+        -2.6977
+       ],
+       "size": [
+        5.4063,
+        5.4063,
+        5.4063
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          4.0,
+          44.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "south": {
+         "uv": [
+          12.0,
+          44.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "west": {
+         "uv": [
+          0.0,
+          44.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "east": {
+         "uv": [
+          8.0,
+          44.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "down": {
+         "uv": [
+          8.0,
+          32.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "uc_boots_leftLeg",
+     "parent": "leftLeg",
+     "pivot": [
+      1.5331,
+      8.2648,
+      0.0055
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -0.8876,
+        -2.2251,
+        -2.4153
+       ],
+       "size": [
+        4.8415,
+        4.8415,
+        4.8415
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          20.0,
+          60.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "south": {
+         "uv": [
+          28.0,
+          60.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "west": {
+         "uv": [
+          16.0,
+          60.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "east": {
+         "uv": [
+          24.0,
+          60.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "down": {
+         "uv": [
+          24.0,
+          48.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        }
+       }
+      },
+      {
+       "origin": [
+        -1.17,
+        -2.5075,
+        -2.6977
+       ],
+       "size": [
+        5.4063,
+        5.4063,
+        5.4063
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          4.0,
+          60.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "south": {
+         "uv": [
+          12.0,
+          60.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "west": {
+         "uv": [
+          0.0,
+          60.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "east": {
+         "uv": [
+          8.0,
+          60.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        },
+        "down": {
+         "uv": [
+          8.0,
+          48.0
+         ],
+         "uv_size": [
+          4.0,
+          4.0
+         ],
+         "material_instance": "armor"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "sword",
+     "parent": "rightItem",
+     "pivot": [
+      -4.8415,
+      10.6856,
+      0.8124
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -5.0432,
+        8.2648,
+        -11.1001
+       ],
+       "size": [
+        0.4035,
+        1.6138,
+        10.2987
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          0,
+          0
+         ],
+         "uv_size": [
+          2,
+          2
+         ],
+         "material_instance": "sword"
+        },
+        "south": {
+         "uv": [
+          0,
+          0
+         ],
+         "uv_size": [
+          2,
+          2
+         ],
+         "material_instance": "sword"
+        },
+        "east": {
+         "uv": [
+          0,
+          0
+         ],
+         "uv_size": [
+          2,
+          2
+         ],
+         "material_instance": "sword"
+        },
+        "west": {
+         "uv": [
+          0,
+          0
+         ],
+         "uv_size": [
+          2,
+          2
+         ],
+         "material_instance": "sword"
+        },
+        "up": {
+         "uv": [
+          0,
+          0
+         ],
+         "uv_size": [
+          2,
+          2
+         ],
+         "material_instance": "sword"
+        },
+        "down": {
+         "uv": [
+          0,
+          0
+         ],
+         "uv_size": [
+          2,
+          2
+         ],
+         "material_instance": "sword"
+        }
+       }
+      },
+      {
+       "origin": [
+        -6.8588,
+        8.6683,
+        -0.8014
+       ],
+       "size": [
+        4.0346,
+        0.8069,
+        0.8069
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          0,
+          8
+         ],
+         "uv_size": [
+          2,
+          2
+         ],
+         "material_instance": "sword"
+        },
+        "south": {
+         "uv": [
+          0,
+          8
+         ],
+         "uv_size": [
+          2,
+          2
+         ],
+         "material_instance": "sword"
+        },
+        "east": {
+         "uv": [
+          0,
+          8
+         ],
+         "uv_size": [
+          2,
+          2
+         ],
+         "material_instance": "sword"
+        },
+        "west": {
+         "uv": [
+          0,
+          8
+         ],
+         "uv_size": [
+          2,
+          2
+         ],
+         "material_instance": "sword"
+        },
+        "up": {
+         "uv": [
+          0,
+          8
+         ],
+         "uv_size": [
+          2,
+          2
+         ],
+         "material_instance": "sword"
+        },
+        "down": {
+         "uv": [
+          0,
+          8
+         ],
+         "uv_size": [
+          2,
+          2
+         ],
+         "material_instance": "sword"
+        }
+       },
+       "inflate": 0.02
+      },
+      {
+       "origin": [
+        -5.245,
+        8.6683,
+        0.0055
+       ],
+       "size": [
+        0.8069,
+        0.8069,
+        2.8242
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          0,
+          12
+         ],
+         "uv_size": [
+          2,
+          2
+         ],
+         "material_instance": "sword"
+        },
+        "south": {
+         "uv": [
+          0,
+          12
+         ],
+         "uv_size": [
+          2,
+          2
+         ],
+         "material_instance": "sword"
+        },
+        "east": {
+         "uv": [
+          0,
+          12
+         ],
+         "uv_size": [
+          2,
+          2
+         ],
+         "material_instance": "sword"
+        },
+        "west": {
+         "uv": [
+          0,
+          12
+         ],
+         "uv_size": [
+          2,
+          2
+         ],
+         "material_instance": "sword"
+        },
+        "up": {
+         "uv": [
+          0,
+          12
+         ],
+         "uv_size": [
+          2,
+          2
+         ],
+         "material_instance": "sword"
+        },
+        "down": {
+         "uv": [
+          0,
+          12
+         ],
+         "uv_size": [
+          2,
+          2
+         ],
+         "material_instance": "sword"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

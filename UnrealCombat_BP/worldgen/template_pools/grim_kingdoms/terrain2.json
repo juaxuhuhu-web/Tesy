@@ -1,0 +1,19 @@
+{
+ "format_version": "1.21.20",
+ "minecraft:template_pool": {
+  "description": {
+   "identifier": "grim_kingdoms:terrain2"
+  },
+  "elements": [
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "grim_kingdoms/taiga/terrain2/terrain2"
+    },
+    "weight": 1,
+    "projection": "minecraft:rigid"
+   }
+  ],
+  "fallback": "grim_kingdoms:terrain2"
+ }
+}

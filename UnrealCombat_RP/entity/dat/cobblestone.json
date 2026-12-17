@@ -1,0 +1,20 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "dat:cobblestone",
+			"materials": {
+				"default": "arrow"
+			},
+			"textures": {
+				"default": "textures/entity/Trebuchet_bullet"
+			},
+			"geometry": {
+				"default": "geometry.Trebuchet_bullet"
+			},
+			"render_controllers": [
+				"controller.render.arrow"
+			]
+		}
+	}
+}

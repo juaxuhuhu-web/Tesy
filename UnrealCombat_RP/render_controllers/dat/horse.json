@@ -1,0 +1,25 @@
+{
+  "format_version": "1.10.0",
+  "render_controllers": {
+    "controller.render.cavalry_horse": {
+      "geometry": "geometry.horse",
+      "materials": [ { "*": "Material.default" } ],
+      "textures": [ "texture.horse" ]
+    },
+    "controller.render.soldier_armor": {
+      "geometry": "geometry.soldier_armor",
+      "materials": [ { "*": "Material.default" } ],
+      "textures": [ "texture.soldier_armor" ]
+    },
+    "controller.render.cavalry_horse_armor": {
+      "geometry": "geometry.horse_armor",
+      "materials": [ { "*": "Material.default" } ],
+      "textures": [ "texture.horse_armor" ]
+    },
+    "controller.render.cavalry_horse_armor2": {
+      "geometry": "geometry.horse_armor2",
+      "materials": [ { "*": "Material.default" } ],
+      "textures": [ "texture.horse_armor2" ]
+    }
+  }
+}

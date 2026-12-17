@@ -1,0 +1,32 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_crusader_2_leggings"
+  },
+  "tags": [
+   "uc_armour"
+  ],
+  "pattern": [
+   "BAB",
+   "A A",
+   "A A"
+  ],
+  "key": {
+   "A": {
+    "item": "lua_ma:iron_plate"
+   },
+   "B": {
+    "item": "minecraft:wool"
+   }
+  },
+  "unlock": {
+   "context": "AlwaysUnlocked"
+  },
+  "result": [
+   {
+    "item": "lua_ma:lua_ma_crusader_2_leggings"
+   }
+  ]
+ }
+}

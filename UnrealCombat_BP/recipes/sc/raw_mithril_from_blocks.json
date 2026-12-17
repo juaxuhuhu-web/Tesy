@@ -1,0 +1,25 @@
+{
+ "format_version": "1.12",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "sc:raw_mithril_from_blocks"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "#"
+  ],
+  "key": {
+   "#": {
+    "item": "sc:raw_mithril_block"
+   }
+  },
+  "result": [
+   {
+    "item": "sc:raw_mithril_nugget",
+    "count": 9
+   }
+  ]
+ }
+}

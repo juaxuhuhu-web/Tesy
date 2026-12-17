@@ -1,0 +1,19 @@
+{
+  "format_version": "1.21.132",
+
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "cc_mse25:cc/mse25/cave32x32/random_caves"
+    },
+    "features": [
+      ["cc_mse25:cc/mse25/cave32x32/cave_1_structure", 1],
+      ["cc_mse25:cc/mse25/cave32x32/cave_2_structure", 1],
+      ["cc_mse25:cc/mse25/cave32x32/cave_3_structure", 1],
+      ["cc_mse25:cc/mse25/cave32x32/cave_4_structure", 1],
+      ["cc_mse25:cc/mse25/cave32x32/cave_5_structure", 1],
+      ["cc_mse25:cc/mse25/cave32x32/cave_6_structure", 1],
+      ["cc_mse25:cc/mse25/cave32x32/cave_7_structure", 1],
+      ["cc_mse25:cc/mse25/cave32x32/cave_8_structure", 1]
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:item": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_pawn_chestplate_black",
+   "menu_category": {
+    "category": "equipment"
+   }
+  },
+  "components": {
+   "minecraft:tags": {
+    "tags": [
+     "minecraft:transformable_items"
+    ]
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:enchantable": {
+    "value": 15,
+    "slot": "armor_torso"
+   },
+   "minecraft:durability": {
+    "max_durability": 240,
+    "damage_chance": {
+     "min": 60,
+     "max": 100
+    }
+   },
+   "minecraft:dyeable": {
+    "default_color": "#815333"
+   },
+   "minecraft:icon": {
+    "textures": {
+     "default": "lua_ma:lua_ma_pawn_chestplate_black",
+     "dyed": "lua_ma:lua_ma_pawn_chestplate_black"
+    }
+   },
+   "minecraft:wearable": {
+    "protection": 6,
+    "slot": "slot.armor.chest"
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "lua_ma:chainmail_plate"
+      ],
+      "repair_amount": "query.max_durability * 0.25"
+     }
+    ]
+   }
+  }
+ }
+}

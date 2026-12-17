@@ -1,0 +1,59 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.fiery_combat.item_mesh_24.hold": {
+   "loop": "hold_on_last_frame",
+   "bones": {
+    "rightitem": {
+     "rotation": [
+      0,
+      45,
+      -90
+     ],
+     "position": [
+      0,
+      14.02206,
+      -10.08272
+     ],
+     "scale": 0.9375
+    }
+   }
+  },
+  "animation.fiery_combat.first_person.hold": {
+   "loop": true,
+   "bones": {
+    "rightItem": {
+     "rotation": [
+      -62.4345,
+      -38.6199,
+      -72.4935
+     ],
+     "position": [
+      2.31072,
+      -0.27876,
+      9.2463
+     ]
+    }
+   }
+  },
+  "animation.fiery_combat.gauntlet.hold": {
+   "loop": "hold_on_last_frame",
+   "bones": {
+    "leftArm": {
+     "position": [
+      -6,
+      8.9,
+      -1
+     ]
+    },
+    "rightArm": {
+     "position": [
+      6,
+      9,
+      -1
+     ]
+    }
+   }
+  }
+ }
+}

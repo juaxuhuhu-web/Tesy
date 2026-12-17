@@ -1,0 +1,164 @@
+{
+ "format_version": "1.21.40",
+ "minecraft:entity": {
+  "description": {
+   "identifier": "uc:fallen",
+   "is_spawnable": true,
+   "is_summonable": true
+  },
+  "component_groups": {
+   "uc:v0": {
+    "minecraft:mark_variant": {
+     "value": 0
+    }
+   },
+   "uc:v1": {
+    "minecraft:mark_variant": {
+     "value": 1
+    }
+   },
+   "uc:v2": {
+    "minecraft:mark_variant": {
+     "value": 2
+    }
+   },
+   "uc:v3": {
+    "minecraft:mark_variant": {
+     "value": 3
+    }
+   },
+   "uc:v4": {
+    "minecraft:mark_variant": {
+     "value": 4
+    }
+   },
+   "uc:v5": {
+    "minecraft:mark_variant": {
+     "value": 5
+    }
+   },
+   "uc:wakes": {
+    "minecraft:variant": {
+     "value": 1
+    }
+   }
+  },
+  "events": {
+   "minecraft:entity_spawned": {
+    "sequence": [
+     {
+      "randomize": [
+       {
+        "weight": 1,
+        "add": {
+         "component_groups": [
+          "uc:v0"
+         ]
+        }
+       },
+       {
+        "weight": 1,
+        "add": {
+         "component_groups": [
+          "uc:v1"
+         ]
+        }
+       },
+       {
+        "weight": 1,
+        "add": {
+         "component_groups": [
+          "uc:v2"
+         ]
+        }
+       },
+       {
+        "weight": 1,
+        "add": {
+         "component_groups": [
+          "uc:v3"
+         ]
+        }
+       },
+       {
+        "weight": 1,
+        "add": {
+         "component_groups": [
+          "uc:v4"
+         ]
+        }
+       },
+       {
+        "weight": 1,
+        "add": {
+         "component_groups": [
+          "uc:v5"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "randomize": [
+       {
+        "weight": 1,
+        "add": {
+         "component_groups": [
+          "uc:wakes"
+         ]
+        }
+       },
+       {
+        "weight": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "components": {
+   "minecraft:type_family": {
+    "family": [
+     "fallen",
+     "inanimate",
+     "mob"
+    ]
+   },
+   "minecraft:health": {
+    "value": 8,
+    "max": 8
+   },
+   "minecraft:collision_box": {
+    "width": 0.9,
+    "height": 0.5
+   },
+   "minecraft:physics": {},
+   "minecraft:pushable": {
+    "is_pushable": false,
+    "is_pushable_by_piston": false
+   },
+   "minecraft:knockback_resistance": {
+    "value": 1.0
+   },
+   "minecraft:persistent": {},
+   "minecraft:variant": {
+    "value": 0
+   },
+   "minecraft:damage_sensor": {
+    "triggers": [
+     {
+      "cause": "fall",
+      "deals_damage": "no"
+     },
+     {
+      "cause": "suffocation",
+      "deals_damage": "no"
+     }
+    ]
+   },
+   "minecraft:loot": {
+    "table": "loot_tables/uc/fallen.json"
+   }
+  }
+ }
+}

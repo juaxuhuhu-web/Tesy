@@ -1,0 +1,49 @@
+{
+ "format_version": "1.21.40",
+ "minecraft:item": {
+  "description": {
+   "identifier": "uc:shogun_leggings",
+   "menu_category": {
+    "category": "equipment",
+    "group": "minecraft:itemGroup.name.leggings"
+   }
+  },
+  "components": {
+   "minecraft:icon": {
+    "textures": {
+     "default": "knights_samurai_leggings_red"
+    }
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:display_name": {
+    "value": "Shogun's O-yoroi - Haidate\n\u00a77Lacquered lamellar of Shogun Kagetora. Black and gold, built to be seen on a battlefield.\n\u00a79+6 Armour"
+   },
+   "minecraft:wearable": {
+    "slot": "slot.armor.legs",
+    "protection": 6
+   },
+   "minecraft:durability": {
+    "max_durability": 495
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "minecraft:gold_ingot"
+      ],
+      "repair_amount": "context.other->query.remaining_durability + 0.12 * context.other->query.max_durability"
+     }
+    ]
+   },
+   "minecraft:enchantable": {
+    "slot": "armor_legs",
+    "value": 18
+   },
+   "minecraft:tags": {
+    "tags": [
+     "uc:armor"
+    ]
+   }
+  }
+ }
+}

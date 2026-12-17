@@ -1,0 +1,7 @@
+{
+ "ui_defs": [
+  "ui/uc_hp.json",
+  "ui/uc_craft.json",
+  "ui/uc_skill.json"
+ ]
+}

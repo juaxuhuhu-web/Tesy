@@ -1,0 +1,18 @@
+{
+ "format_version": "1.21.20",
+ "minecraft:template_pool": {
+  "description": {
+   "identifier": "fc:undead_dungeon_w2nd_floor"
+  },
+  "elements": [
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "undead_dungeon_1/ustonehallwayw2nd",
+     "processors": "fc:stone_replacement"
+    },
+    "weight": 4
+   }
+  ]
+ }
+}

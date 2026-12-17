@@ -1,0 +1,1 @@
+structure load "cc_mse25/chests/towers/chest2" ~ ~-1 ~

@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:carp_ochre_timber_frame"
+  },
+  "tags": [
+   "uc_carpenter"
+  ],
+  "pattern": [
+   "SPS",
+   "PSP",
+   "SPS"
+  ],
+  "key": {
+   "S": {
+    "item": "minecraft:stick"
+   },
+   "P": {
+    "item": "uc:ochre_plaster"
+   }
+  },
+  "unlock": [
+   {
+    "item": "minecraft:stick"
+   }
+  ],
+  "result": {
+   "item": "uc:ochre_timber_frame",
+   "count": 4
+  }
+ }
+}

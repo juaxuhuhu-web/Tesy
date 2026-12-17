@@ -1,0 +1,315 @@
+{
+ "format_version": "1.21.40",
+ "uc:camp_dirt": {
+  "sound": "gravel"
+ },
+ "uc:shrine_gravel": {
+  "sound": "gravel"
+ },
+ "uc:outpost_cobble": {
+  "sound": "stone"
+ },
+ "uc:temple_floor": {
+  "sound": "stone"
+ },
+ "uc:smithy_floor": {
+  "sound": "stone"
+ },
+ "uc:forge_floor": {
+  "sound": "stone"
+ },
+ "uc:stall_floor": {
+  "sound": "wood"
+ },
+ "uc:castle_cobble": {
+  "sound": "stone"
+ },
+ "uc:town_path": {
+  "sound": "stone"
+ },
+ "uc:throne_floor": {
+  "sound": "stone"
+ },
+ "uc:market_floor": {
+  "sound": "wood"
+ },
+ "uc:duel_floor": {
+  "sound": "wood"
+ },
+ "uc:weapon_forge": {
+  "sound": "anvil"
+ },
+ "fc:fc_bandit_dummy": {
+  "textures": "dev_block",
+  "sound": "stone"
+ },
+ "fc:fc_cave_spider_matriarch_dummy": {
+  "textures": "dev_block",
+  "sound": "stone"
+ },
+ "fc:snagarc_dummy": {
+  "textures": "dev_block",
+  "sound": "stone"
+ },
+ "fc:fc_warg_dummy": {
+  "textures": "dev_block",
+  "sound": "stone"
+ },
+ "fc:orc_ringleader_dummy": {
+  "textures": "dev_block",
+  "sound": "stone"
+ },
+ "fc:orc_berserker_dummy": {
+  "textures": "dev_block",
+  "sound": "stone"
+ },
+ "fc:wild_orc_dummy": {
+  "textures": "dev_block",
+  "sound": "stone"
+ },
+ "fc:stone_bricks_chiseled_nekros_colossus": {
+  "textures": "stone_bricks_chiseled_nekros_colossus",
+  "sound": "stone"
+ },
+ "fc:brass_block": {
+  "textures": "brass_block",
+  "sound": "metal"
+ },
+ "fc:silver_block": {
+  "textures": "silver_block",
+  "sound": "metal"
+ },
+ "fc:necromancy_table": {
+  "sound": "stone"
+ },
+ "fc:silver_ore": {
+  "textures": "silver_ore",
+  "sound": "stone"
+ },
+ "fc:stonebrick_burned": {
+  "textures": "stonebrick_burned",
+  "sound": "stone"
+ },
+ "fc:rocks_burned": {
+  "textures": "rocks_burned",
+  "sound": "stone"
+ },
+ "fc:ashes": {
+  "textures": "ashes",
+  "sound": "sand"
+ },
+ "fc:cobweb_carpet": {
+  "sound": "web"
+ },
+ "fc:spider_nest_closed": {
+  "sound": "web"
+ },
+ "fc:spider_nest_opened": {
+  "sound": "web"
+ },
+ "fc:vessels_pack1": {
+  "sound": "decorated_pot"
+ },
+ "fc:orc_flag1": {
+  "sound": "wood"
+ },
+ "fc:ancient_flag1": {
+  "sound": "wood"
+ },
+ "sc:mug_ale": {
+  "sound": "glass"
+ },
+ "sc:mug_cider": {
+  "sound": "glass"
+ },
+ "sc:mug_mead": {
+  "sound": "glass"
+ },
+ "sc:mug_wine": {
+  "sound": "glass"
+ },
+ "sc:mug_empty": {
+  "sound": "glass"
+ },
+ "sc:keg": {
+  "sound": "wood"
+ },
+ "sc:gold_pile": {
+  "sound": "metal"
+ },
+ "sc:iron_pile": {
+  "sound": "metal"
+ },
+ "sc:mithril_ore": {
+  "sound": "stone"
+ },
+ "sc:deepslate_mithril_ore": {
+  "sound": "stone"
+ },
+ "sc:argent_ore": {
+  "sound": "stone"
+ },
+ "sc:deepslate_argent_ore": {
+  "sound": "stone"
+ },
+ "sc:mithril_block": {
+  "sound": "stone"
+ },
+ "sc:argent_block": {
+  "sound": "stone"
+ },
+ "sc:raw_mithril_block": {
+  "sound": "stone"
+ },
+ "sc:raw_argent_block": {
+  "sound": "stone"
+ },
+ "knights:fir_log": {
+  "sound": "wood",
+  "textures": {
+   "up": "fir_log_top",
+   "down": "fir_log_top",
+   "side": "fir_log_side"
+  }
+ },
+ "knights:stripped_fir_log": {
+  "sound": "wood",
+  "textures": {
+   "up": "stripped_fir_log_top",
+   "down": "stripped_fir_log_top",
+   "side": "stripped_fir_log_side"
+  }
+ },
+ "knights:fir_wood": {
+  "sound": "wood",
+  "textures": "fir_log_side"
+ },
+ "knights:stripped_fir_wood": {
+  "sound": "wood",
+  "textures": "stripped_fir_log_side"
+ },
+ "knights:fir_planks": {
+  "sound": "wood",
+  "textures": "fir_planks"
+ },
+ "uc:plaster": {
+  "sound": "stone"
+ },
+ "uc:ochre_plaster": {
+  "sound": "stone"
+ },
+ "uc:timber_frame": {
+  "sound": "wood"
+ },
+ "uc:timber_frame_post": {
+  "sound": "wood"
+ },
+ "uc:timber_frame_rail": {
+  "sound": "wood"
+ },
+ "uc:timber_frame_cross": {
+  "sound": "wood"
+ },
+ "uc:timber_frame_left": {
+  "sound": "wood"
+ },
+ "uc:timber_frame_right": {
+  "sound": "wood"
+ },
+ "uc:ochre_timber_frame": {
+  "sound": "wood"
+ },
+ "uc:wattle_daub": {
+  "sound": "wood"
+ },
+ "uc:thatch": {
+  "sound": "grass"
+ },
+ "uc:castle_stone": {
+  "sound": "stone"
+ },
+ "uc:flagstone": {
+  "sound": "stone"
+ },
+ "uc:mossy_flagstone": {
+  "sound": "stone"
+ },
+ "uc:cobbled_road": {
+  "sound": "stone"
+ },
+ "uc:dark_beam": {
+  "sound": "wood"
+ },
+ "uc:dead_wood": {
+  "sound": "wood"
+ },
+ "uc:medieval_workbench": {
+  "sound": "wood"
+ },
+ "uc:fletching_table": {
+  "sound": "wood"
+ },
+ "uc:armour_bench": {
+  "sound": "wood"
+ },
+ "uc:steel_ore": {
+  "sound": "stone"
+ },
+ "uc:deepslate_steel_ore": {
+  "sound": "deepslate"
+ },
+ "uc:tamahagane_ore": {
+  "sound": "stone"
+ },
+ "uc:deepslate_tamahagane_ore": {
+  "sound": "deepslate"
+ },
+ "uc:ale_barrel": {
+  "sound": "wood"
+ },
+ "uc:banner_stand": {
+  "sound": "wood"
+ },
+ "uc:wall_shield": {
+  "sound": "wood"
+ },
+ "uc:barley_crop": {
+  "sound": "grass"
+ },
+ "uc:rice_crop": {
+  "sound": "grass"
+ },
+ "uc:flax_crop": {
+  "sound": "grass"
+ },
+ "uc:throne": {
+  "sound": "wood"
+ },
+ "uc:chair": {
+  "sound": "wood"
+ },
+ "uc:table": {
+  "sound": "wood"
+ },
+ "uc:king_throne": {
+  "sound": "wood"
+ },
+ "uc:katana_rack": {
+  "sound": "wood"
+ },
+ "uc:katana_rack_wall": {
+  "sound": "wood"
+ },
+ "uc:sword_rack": {
+  "sound": "wood"
+ },
+ "uc:bow_rack": {
+  "sound": "wood"
+ },
+ "uc:spear_stand": {
+  "sound": "wood"
+ },
+ "uc:shield_rack": {
+  "sound": "wood"
+ }
+}

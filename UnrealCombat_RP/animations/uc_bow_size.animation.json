@@ -1,0 +1,21 @@
+{
+ "format_version": "1.10.0",
+ "animations": {
+  "animation.uc.bow.long": {
+   "loop": true,
+   "bones": {
+    "rightitem": {
+     "scale": "c.is_first_person ? 1.0 : 1.75"
+    }
+   }
+  },
+  "animation.uc.bow.yumi": {
+   "loop": true,
+   "bones": {
+    "rightitem": {
+     "scale": "c.is_first_person ? 1.0 : 1.95"
+    }
+   }
+  }
+ }
+}

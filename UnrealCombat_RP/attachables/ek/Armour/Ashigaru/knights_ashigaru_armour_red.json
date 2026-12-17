@@ -1,0 +1,28 @@
+{
+ "format_version": "1.8.0",
+ "minecraft:attachable": {
+  "description": {
+   "identifier": "knights:ashigaru_armour_red",
+   "materials": {
+    "default": "armor",
+    "enchanted": "armor_enchanted"
+   },
+   "textures": {
+    "default": "textures/models/armor/knights_ashigaru_armour_red",
+    "enchanted": "textures/misc/enchanted_item_glint"
+   },
+   "geometry": {
+    "default": "geometry.knights_ashigaru_armour"
+   },
+   "scripts": {
+    "parent_setup": "variable.chest_layer_visible = 0.0;",
+    "pre_animation": [
+     "v.is_first_person = c.is_first_person;"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.armor"
+   ]
+  }
+ }
+}

@@ -1,0 +1,1 @@
+structure load "cc_mse25/chests/bandit_camp/chest1" ~ ~-1 ~

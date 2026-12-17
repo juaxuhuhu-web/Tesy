@@ -1,0 +1,1006 @@
+{
+ "individual_event_sounds": {
+  "events": {}
+ },
+ "block_sounds": {},
+ "entity_sounds": {
+  "entities": {
+   "fc:cairn_wight": {
+    "events": {
+     "ambient": "ghost_all_time",
+     "hurt": "ghost_all_time",
+     "death": "ghost_all_time"
+    },
+    "pitch": [
+     0.3,
+     0.7
+    ],
+    "volume": 10
+   },
+   "fc:fc_mercenary": {
+    "events": {
+     "ambient": "mob.villager.idle",
+     "death": "mob.villager.death",
+     "death.to.zombie": "mob.villager.death",
+     "haggle": "mob.villager.haggle",
+     "haggle.no": "mob.villager.no",
+     "haggle.yes": "mob.villager.yes",
+     "hurt": "mob.villager.hit"
+    },
+    "pitch": [
+     0.5,
+     0.7
+    ],
+    "volume": 10
+   },
+   "fc:fc_bandit": {
+    "events": {
+     "ambient": "mob.pillager.idle",
+     "death": "mob.pillager.death",
+     "hurt": "mob.pillager.hurt"
+    },
+    "pitch": [
+     0.8,
+     1.1
+    ],
+    "volume": 1
+   },
+   "fc:fc_fire_drake": {
+    "events": {
+     "ambient": "fire_drake_idle"
+    },
+    "pitch": [
+     0.7,
+     1
+    ],
+    "volume": 15
+   },
+   "fc:fc_wyvern": {
+    "events": {
+     "ambient": "wyvern_idle",
+     "death": "wyvern_dead",
+     "hurt": "wyvern_hurt",
+     "attack": "wyvern_attack"
+    },
+    "pitch": [
+     0.6,
+     1
+    ],
+    "volume": 5
+   },
+   "fc:fc_warg": {
+    "events": {
+     "ambient": "warg_idle",
+     "death": "warg_dead",
+     "hurt": "warg_hurt",
+     "attack": "warg_attack"
+    },
+    "pitch": [
+     0.6,
+     1
+    ],
+    "volume": 5
+   },
+   "fc:fc_cave_spider_matriarch": {
+    "events": {
+     "ambient": "monsterscreech",
+     "death": "mob.spider.death",
+     "hurt": "spider_hurt"
+    },
+    "pitch": [
+     0.5,
+     1
+    ],
+    "volume": 5
+   },
+   "fc:cave_spiderling": {
+    "events": {
+     "ambient": {
+      "pitch": [
+       1.2,
+       1
+      ],
+      "sound": "mob.spider.say",
+      "volume": 0.5
+     },
+     "death": "mob.spider.death",
+     "hurt": "mob.spider.say",
+     "step": {
+      "pitch": [
+       0.7,
+       0.9
+      ],
+      "sound": "mob.spider.step",
+      "volume": 0.2
+     },
+     "attack": "mob.spider.bite"
+    },
+    "pitch": [
+     0.7,
+     1
+    ],
+    "volume": 2
+   },
+   "fc:fc_cave_freezing_spider": {
+    "events": {
+     "ambient": "monsterscreech",
+     "death": "mob.spider.death",
+     "hurt": {
+      "pitch": [
+       0.8,
+       1.4
+      ],
+      "sound": "spider_hurt",
+      "volume": 1
+     },
+     "step": {
+      "pitch": [
+       0.8,
+       1.1
+      ],
+      "sound": "mob.spider.step",
+      "volume": 1
+     },
+     "attack": "mob.spider.bite"
+    },
+    "pitch": [
+     1,
+     1.4
+    ],
+    "volume": 5
+   },
+   "fc:fc_cave_spider": {
+    "events": {
+     "ambient": "monsterscreech",
+     "death": "mob.spider.death",
+     "hurt": {
+      "pitch": [
+       0.5,
+       1
+      ],
+      "sound": "spider_hurt",
+      "volume": 1
+     },
+     "step": {
+      "pitch": [
+       0.5,
+       0.8
+      ],
+      "sound": "mob.spider.step",
+      "volume": 1
+     },
+     "attack": "mob.spider.bite"
+    },
+    "pitch": [
+     1,
+     1.4
+    ],
+    "volume": 5
+   },
+   "fc:orc_warlord_v2": {
+    "events": {
+     "ambient": {
+      "sound": "orc_idle",
+      "volume": 5
+     },
+     "hurt": {
+      "sound": "orc_hurt",
+      "volume": 5
+     }
+    },
+    "pitch": [
+     0.4,
+     0.8
+    ],
+    "volume": 10
+   },
+   "fc:wild_orc": {
+    "events": {
+     "ambient": {
+      "sound": "orc_idle",
+      "volume": 5
+     },
+     "attack": {
+      "sound": "universal_swing_heavy",
+      "volume": 5
+     },
+     "hurt": {
+      "sound": "orc_hurt",
+      "volume": 5
+     }
+    },
+    "pitch": [
+     0.4,
+     0.8
+    ],
+    "volume": 10
+   },
+   "fc:orc_berserker": {
+    "events": {
+     "ambient": {
+      "sound": "orc_idle",
+      "volume": 5
+     },
+     "attack": {
+      "sound": "universal_swing_heavy",
+      "volume": 5
+     },
+     "hurt": {
+      "sound": "orc_hurt",
+      "volume": 5
+     }
+    },
+    "pitch": [
+     0.4,
+     0.8
+    ],
+    "volume": 10
+   },
+   "fc:orc_warlord": {
+    "events": {
+     "ambient": "orc_warlord_idle",
+     "death": "troll_death2",
+     "hurt": {
+      "sound": "orc_hurt",
+      "volume": 0.7
+     }
+    },
+    "pitch": [
+     0.3,
+     0.9
+    ],
+    "volume": 1.2
+   },
+   "fc:new_elf": {
+    "events": {
+     "hurt": {
+      "sound": "elf_hurt_male",
+      "volume": 2
+     }
+    },
+    "pitch": [
+     1.2,
+     1
+    ],
+    "volume": 2
+   },
+   "fc:necromancer": {
+    "events": {
+     "ambient": {
+      "sound": "lich_idle",
+      "volume": 4
+     }
+    },
+    "pitch": [
+     0.6,
+     1
+    ],
+    "volume": 5
+   },
+   "fc:orc_warlord_shield": {
+    "events": {
+     "hurt": {
+      "sound": "item.shield.block",
+      "volume": 1
+     }
+    },
+    "pitch": [
+     0.8,
+     1
+    ],
+    "volume": 1
+   },
+   "fc:shield_allied": {
+    "events": {
+     "hurt": {
+      "sound": "item.shield.block",
+      "volume": 1
+     }
+    },
+    "pitch": [
+     0.8,
+     1
+    ],
+    "volume": 1
+   },
+   "fc:orc_ringleader": {
+    "events": {
+     "ambient": {
+      "sound": "orc_idle",
+      "volume": 5
+     },
+     "attack": {
+      "sound": "universal_swing_heavy",
+      "volume": 5
+     },
+     "hurt": {
+      "sound": "orc_hurt",
+      "volume": 5
+     }
+    },
+    "pitch": [
+     0.2,
+     0.6
+    ],
+    "volume": 15
+   },
+   "fc:darrat": {
+    "events": {
+     "ambient": {
+      "sound": "imp_idle",
+      "volume": 5,
+      "pitch": 0.1
+     },
+     "hurt": {
+      "sound": "imp_hurt",
+      "volume": 5
+     }
+    },
+    "pitch": [
+     0.7,
+     1
+    ],
+    "volume": 15
+   },
+   "fc:blood_troll": {
+    "events": {
+     "ambient": {
+      "sound": "troll_idle1",
+      "volume": 3
+     },
+     "death": {
+      "sound": "troll_death1",
+      "volume": 5
+     },
+     "hurt": {
+      "sound": "troll_hurt1",
+      "volume": 5
+     },
+     "step": {
+      "pitch": 1,
+      "sound": "troll_step1",
+      "volume": 3
+     }
+    },
+    "pitch": [
+     0.2,
+     0.6
+    ],
+    "volume": 15
+   },
+   "fc:nekros_knight": {
+    "events": {
+     "ambient": "ochi_nekros_hurt",
+     "death": "ochi_nekros_hurt",
+     "hurt": {
+      "sound": "ochi_nekros_hurt",
+      "volume": 0.6
+     },
+     "step": {
+      "pitch": 0.9,
+      "sound": "ochi_nekros_walk",
+      "volume": 1
+     }
+    },
+    "pitch": [
+     0.5,
+     0.8
+    ],
+    "volume": 1
+   },
+   "fc:ochi_nekros": {
+    "events": {
+     "ambient": "ochi_nekros_hurt",
+     "death": "ochi_nekros_hurt",
+     "attack": "universal_swing",
+     "hurt": {
+      "sound": "ochi_nekros_hurt",
+      "volume": 0.7
+     },
+     "step": {
+      "pitch": 1,
+      "sound": "ochi_nekros_walk",
+      "volume": 1
+     }
+    },
+    "pitch": [
+     0.8,
+     1.2
+    ],
+    "volume": 1
+   },
+   "fc:nekros_aberration": {
+    "events": {
+     "ambient": "ochi_nekros_hurt",
+     "death": "ochi_nekros_hurt",
+     "attack": "universal_swing",
+     "hurt": {
+      "sound": "ochi_nekros_hurt",
+      "volume": 0.7
+     },
+     "step": {
+      "pitch": 1,
+      "sound": "ochi_nekros_walk",
+      "volume": 1
+     }
+    },
+    "pitch": [
+     1.0,
+     1.5
+    ],
+    "volume": 1
+   },
+   "fc:ghost": {
+    "events": {
+     "ambient": "ghost_all_time2",
+     "death": "ghost_all_time"
+    },
+    "pitch": [
+     0.5,
+     1.2
+    ],
+    "volume": 1
+   },
+   "fc:nekros_colossus": {
+    "events": {
+     "ambient": "ochi_nekros_hurt",
+     "death": "ochi_nekros_hurt",
+     "hurt": {
+      "sound": "ochi_nekros_hurt1",
+      "volume": 0.9
+     },
+     "step": {
+      "pitch": 0.6,
+      "sound": "ochi_nekros_walk",
+      "volume": 1
+     }
+    },
+    "pitch": [
+     0.5,
+     0.7
+    ],
+    "volume": 1
+   },
+   "fc:nekros_colossus_conjured": {
+    "events": {
+     "ambient": "ochi_nekros_hurt",
+     "attack": "giants_hit_hurt_idk",
+     "death": "ochi_nekros_hurt",
+     "hurt": {
+      "sound": "ochi_nekros_hurt1",
+      "volume": 0.9
+     },
+     "step": {
+      "pitch": 0.6,
+      "sound": "ochi_nekros_walk",
+      "volume": 1
+     }
+    },
+    "pitch": [
+     0.5,
+     0.7
+    ],
+    "volume": 1
+   },
+   "fc:spider_matriarch_green": {
+    "events": {
+     "ambient": "monsterscreech",
+     "death": "mob.spider.death",
+     "hurt": "mob.spider.say",
+     "step": {
+      "pitch": [
+       0.5,
+       0.8
+      ],
+      "sound": "mob.spider.step",
+      "volume": 1
+     },
+     "attack": "mob.spider.bite"
+    },
+    "pitch": [
+     0.5,
+     0.8
+    ],
+    "volume": 5
+   },
+   "fc:spider_matriarch_dark_blue": {
+    "events": {
+     "ambient": "monsterscreech",
+     "death": "mob.spider.death",
+     "hurt": "mob.spider.say",
+     "step": {
+      "pitch": [
+       0.5,
+       0.8
+      ],
+      "sound": "mob.spider.step",
+      "volume": 1
+     },
+     "attack": "mob.spider.bite"
+    },
+    "pitch": [
+     0.5,
+     0.8
+    ],
+    "volume": 15
+   },
+   "fc:ruined_guardian": {
+    "events": {
+     "attack": "golem_attack",
+     "hurt": {
+      "sounds": "golem_hurt",
+      "volume": 0.9
+     },
+     "step": {
+      "pitch": 0.8,
+      "sound": "golem_step",
+      "volume": 1
+     }
+    },
+    "pitch": [
+     0.8,
+     1.2
+    ],
+    "volume": 1
+   },
+   "knights:black_bear": {
+    "volume": 1,
+    "pitch": [
+     0.8,
+     1
+    ],
+    "events": {
+     "ambient": "mob.black_bear.idle",
+     "hurt": {
+      "sound": "mon.black_bear.hurt",
+      "volume": 0.7
+     },
+     "death": "mob.black_bear.death",
+     "step": {
+      "sound": "mob.black_bear.step",
+      "volume": 0.2,
+      "pitch": [
+       0.8,
+       1
+      ]
+     },
+     "roar": {
+      "sound": "mob.black_bear.warning",
+      "volume": 1,
+      "pitch": 1
+     },
+     "attack": {
+      "sound": "mob.black_bear.warning",
+      "volume": 0.7,
+      "pitch": 0.8
+     }
+    }
+   },
+   "knights:deer": {
+    "volume": 1,
+    "pitch": [
+     1,
+     1
+    ],
+    "events": {
+     "ambient": "mob.deer.idle",
+     "hurt": {
+      "sound": "mob.deer.hurt"
+     },
+     "death": "mob.deer.death",
+     "step": {
+      "sound": "mob.horse.soft",
+      "pitch": [
+       0.8,
+       1
+      ]
+     }
+    }
+   },
+   "knights:enemy_footsoldier": {
+    "volume": 1,
+    "pitch": [
+     1,
+     1
+    ],
+    "events": {
+     "ambient": {
+      "sound": "mob.pillager.idle",
+      "volume": 5
+     },
+     "attack": {
+      "sound": "mob.knight.attack",
+      "volume": 5
+     },
+     "hurt": {
+      "sound": "mob.knight.hurt",
+      "volume": 5
+     },
+     "angry": {
+      "sound": "mob.vindicator.idle",
+      "volume": 5
+     },
+     "step": {
+      "sound": "mob.knight.step",
+      "volume": 5
+     },
+     "death": {
+      "sound": "mob.pillager.death",
+      "volume": 5
+     }
+    }
+   },
+   "knights:enemy_samurai_swordsman": {
+    "pitch": [
+     1,
+     1
+    ],
+    "volume": 1,
+    "events": {
+     "ambient": {
+      "sound": "mob.pillager.idle",
+      "volume": 5
+     },
+     "attack": {
+      "sound": "mob.knight.attack",
+      "volume": 5
+     },
+     "hurt": {
+      "sound": "mob.knight.hurt",
+      "volume": 5
+     },
+     "angry": {
+      "sound": "mob.vindicator.idle",
+      "volume": 5
+     },
+     "step": {
+      "sound": "mob.knight.step",
+      "volume": 5
+     },
+     "death": {
+      "sound": "mob.pillager.death",
+      "volume": 5
+     }
+    }
+   },
+   "knights:allied_samurai_swordsman": {
+    "pitch": [
+     1,
+     1
+    ],
+    "volume": 1,
+    "events": {
+     "ambient": {
+      "sound": "mob.villager.idle",
+      "volume": 5,
+      "pitch": [
+       0.75,
+       0.9
+      ]
+     },
+     "attack": {
+      "sound": "mob.knight.attack",
+      "volume": 5
+     },
+     "hurt": {
+      "sound": "mob.knight.hurt",
+      "volume": 5
+     },
+     "angry": {
+      "sound": "mob.villager.idle",
+      "volume": 5,
+      "pitch": [
+       0.5,
+       0.7
+      ]
+     },
+     "step": {
+      "sound": "mob.knight.step",
+      "volume": 5
+     },
+     "death": {
+      "sound": "mob.villager.death",
+      "volume": 5,
+      "pitch": [
+       0.75,
+       0.9
+      ]
+     }
+    }
+   },
+   "knights:enemy_ashigaru_swordsman": {
+    "pitch": [
+     1,
+     1
+    ],
+    "volume": 1,
+    "events": {
+     "step": {
+      "sound": "mob.knight.step",
+      "volume": 5
+     },
+     "angry": {
+      "pitch": [
+       0.95,
+       0.9
+      ],
+      "sound": "mob.vindicator.idle",
+      "volume": 5
+     },
+     "ambient": {
+      "pitch": [
+       0.95,
+       0.95
+      ],
+      "sound": "mob.pillager.idle",
+      "volume": 5
+     },
+     "attack": {
+      "sound": "mob.knight.attack",
+      "volume": 5
+     },
+     "hurt": {
+      "sound": "mob.knight.hurt",
+      "volume": 5
+     },
+     "death": {
+      "sound": "mob.pillager.death",
+      "volume": 5
+     }
+    }
+   },
+   "knights:enemy_kensei": {
+    "pitch": [
+     1,
+     1
+    ],
+    "volume": 1,
+    "events": {
+     "step": {
+      "sound": "mob.knight.step",
+      "volume": 5
+     },
+     "angry": {
+      "pitch": [
+       0.65,
+       0.6
+      ],
+      "sound": "mob.vindicator.idle",
+      "volume": 5
+     },
+     "ambient": {
+      "pitch": [
+       0.6,
+       0.6
+      ],
+      "sound": "mob.pillager.idle",
+      "volume": 5
+     },
+     "attack": {
+      "sound": "mob.knight.attack",
+      "volume": 5
+     },
+     "hurt": {
+      "sound": "mob.knight.hurt",
+      "volume": 5
+     },
+     "death": {
+      "sound": "mob.pillager.death",
+      "volume": 5
+     }
+    }
+   },
+   "knights:the_oni": {
+    "pitch": [
+     1,
+     1
+    ],
+    "volume": 1,
+    "events": {
+     "step": {
+      "pitch": [
+       0.65,
+       0.6
+      ],
+      "sound": "mob.knight.step",
+      "volume": 5
+     },
+     "angry": {
+      "pitch": [
+       0.65,
+       0.6
+      ],
+      "sound": "mob.vindicator.idle",
+      "volume": 5
+     },
+     "ambient": {
+      "pitch": [
+       0.6,
+       0.6
+      ],
+      "sound": "mob.pillager.idle",
+      "volume": 5
+     },
+     "attack": {
+      "sound": "mob.knight.attack",
+      "volume": 5
+     },
+     "hurt": {
+      "sound": "mob.knight.hurt",
+      "volume": 5
+     },
+     "death": {
+      "sound": "mob.pillager.death",
+      "volume": 5
+     }
+    }
+   },
+   "knights:allied_kensei": {
+    "pitch": [
+     1,
+     1
+    ],
+    "volume": 1,
+    "events": {
+     "step": {
+      "sound": "mob.knight.step",
+      "volume": 5
+     },
+     "angry": {
+      "pitch": [
+       0.65,
+       0.6
+      ],
+      "sound": "mob.villager.idle",
+      "volume": 5
+     },
+     "ambient": {
+      "pitch": [
+       0.6,
+       0.6
+      ],
+      "sound": "mob.villager.idle",
+      "volume": 5
+     },
+     "attack": {
+      "sound": "mob.knight.attack",
+      "volume": 5
+     },
+     "hurt": {
+      "sound": "mob.knight.hurt",
+      "volume": 5
+     },
+     "death": {
+      "sound": "mob.villager.death",
+      "volume": 5
+     }
+    }
+   },
+   "knights:allied_ashigaru_swordsman": {
+    "pitch": [
+     1,
+     1
+    ],
+    "volume": 1,
+    "events": {
+     "step": {
+      "sound": "mob.knight.step",
+      "volume": 5
+     },
+     "angry": {
+      "pitch": [
+       0.95,
+       0.9
+      ],
+      "sound": "mob.villager.idle",
+      "volume": 5
+     },
+     "ambient": {
+      "pitch": [
+       0.95,
+       0.95
+      ],
+      "sound": "mob.villager.idle",
+      "volume": 5
+     },
+     "attack": {
+      "sound": "mob.knight.attack",
+      "volume": 5
+     },
+     "hurt": {
+      "sound": "mob.knight.hurt",
+      "volume": 5
+     },
+     "death": {
+      "sound": "mob.villager.death",
+      "volume": 5
+     }
+    }
+   },
+   "knights:ronin": {
+    "pitch": [
+     1,
+     1
+    ],
+    "volume": 1,
+    "events": {
+     "ambient": {
+      "pitch": [
+       0.9,
+       0.9
+      ],
+      "sound": "mob.pillager.idle",
+      "volume": 5
+     },
+     "attack": {
+      "sound": "mob.knight.attack",
+      "volume": 5
+     },
+     "hurt": {
+      "sound": "mob.knight.hurt",
+      "volume": 5
+     },
+     "angry": {
+      "pitch": [
+       0.9,
+       0.9
+      ],
+      "sound": "mob.vindicator.idle",
+      "volume": 5
+     },
+     "step": {
+      "sound": "mob.knight.step",
+      "volume": 5
+     },
+     "death": {
+      "pitch": [
+       1.1,
+       0.9
+      ],
+      "sound": "mob.pillager.death",
+      "volume": 5
+     }
+    }
+   },
+   "knights:great_bear": {
+    "volume": 1,
+    "pitch": [
+     0.8,
+     1
+    ],
+    "events": {
+     "ambient": "mob.black_bear.idle",
+     "hurt": {
+      "sound": "mon.black_bear.hurt",
+      "volume": 0.7
+     },
+     "death": "mob.black_bear.death",
+     "step": {
+      "sound": "mob.black_bear.step",
+      "volume": 0.2,
+      "pitch": [
+       0.8,
+       1
+      ]
+     },
+     "roar": {
+      "sound": "mob.black_bear.warning",
+      "volume": 1,
+      "pitch": 1
+     },
+     "attack": {
+      "sound": "mob.black_bear.warning",
+      "volume": 0.7,
+      "pitch": 0.8
+     }
+    }
+   }
+  }
+ },
+ "individual_named_sounds": {
+  "fir_forest_ambience": {
+   "sound": "ambient.fir_forest",
+   "volume": 0.95
+  }
+ }
+}

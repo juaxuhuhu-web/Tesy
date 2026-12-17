@@ -1,0 +1,40 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+		"description": {
+			"identifier": "fc:fc_cave_spider",
+			"materials": {
+				"default": "entity_emissive_alpha"
+			},
+			"textures": {
+				"default": "textures/entities/fccave_spider_texture"
+            },
+            "geometry": {
+                "default": "geometry.fccave_spider"
+            },
+			"spawn_egg": {
+				"texture": "giant_cave_spider_spawn_egg"
+			},
+            "animations": {
+                "walk_controller": "controller.animation.ochi_nekros.walk_controller",
+                "attack_controller": "controller.animation.ochi_nekros.attack_controller",
+                "climb_controller": "controller.animation.spider_climb_controller",
+                
+                "walk": "animation.fccave_spider.walk",
+                "attack": "animation.fccave_spider.attack_1",
+                "idle": "animation.fccave_spider.idle",
+                "climb": "animation.fccave_spider.climb"
+            },
+            "scripts": {
+                "animate": [
+                    "walk_controller",
+					"attack_controller",
+                    "climb_controller"
+                ]
+            },
+            "render_controllers": [
+                "controller.render.nekros_colossus"
+            ]
+        }
+    }
+}

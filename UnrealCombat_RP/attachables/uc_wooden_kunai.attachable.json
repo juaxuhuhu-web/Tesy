@@ -1,0 +1,39 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:attachable": {
+  "description": {
+   "identifier": "uc:wooden_kunai",
+   "materials": {
+    "default": "entity_alphatest",
+    "enchanted": "entity_alphatest_glint"
+   },
+   "textures": {
+    "default": "textures/entity/uc_wood_kunai",
+    "enchanted": "textures/misc/enchanted_item_glint"
+   },
+   "geometry": {
+    "default": "geometry.uc_ek_kunai"
+   },
+   "animations": {
+    "vis": "animation.uc.ekvis.kunai.drawn",
+    "grip": "animation.uc.ekgrip.kunai",
+    "wood_hide": "animation.uc.wood.hide.kunai"
+   },
+   "scripts": {
+    "animate": [
+     "vis",
+     {
+      "grip": "!c.is_first_person"
+     },
+     "wood_hide"
+    ],
+    "pre_animation": [
+     "v.is_first_person = c.is_first_person;"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.uc_weapon"
+   ]
+  }
+ }
+}

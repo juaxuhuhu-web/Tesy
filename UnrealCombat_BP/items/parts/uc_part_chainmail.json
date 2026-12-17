@@ -1,0 +1,18 @@
+{
+ "format_version": "1.21.60",
+ "minecraft:item": {
+  "description": {
+   "identifier": "uc:part_chainmail",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "uc_part_chainmail",
+   "minecraft:display_name": {
+    "value": "Chainmail Mesh"
+   },
+   "minecraft:max_stack_size": 64
+  }
+ }
+}

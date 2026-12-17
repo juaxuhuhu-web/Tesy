@@ -1,0 +1,58 @@
+{
+ "format_version": 2,
+ "header": {
+  "name": "UnrealCombat RPG (BP)",
+  "description": "Soulslike weapons: katana, dual blades, longsword. By Tryoo.",
+  "uuid": "7e1a58c9-1f1c-421f-b0ac-5cc96b0cd106",
+  "version": [
+   2,
+   47,
+   114
+  ],
+  "min_engine_version": [
+   1,
+   21,
+   0
+  ]
+ },
+ "modules": [
+  {
+   "type": "data",
+   "uuid": "39c00644-213c-48e1-b5eb-0aef9d98181c",
+   "version": [
+    2,
+    47,
+    114
+   ]
+  },
+  {
+   "type": "script",
+   "language": "javascript",
+   "uuid": "e5605d89-a052-490b-8948-27ed85de948a",
+   "version": [
+    2,
+    47,
+    114
+   ],
+   "entry": "scripts/main.js"
+  }
+ ],
+ "dependencies": [
+  {
+   "uuid": "9ccff5b3-b9b5-4342-8c36-818df899b39c",
+   "version": [
+    2,
+    47,
+    114
+   ]
+  },
+  {
+   "module_name": "@minecraft/server",
+   "version": "2.11.0"
+  },
+  {
+   "module_name": "@minecraft/server-ui",
+   "version": "2.3.0"
+  }
+ ]
+}

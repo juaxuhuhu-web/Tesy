@@ -1,0 +1,272 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.uc.fallen.back": {
+   "loop": true,
+   "bones": {
+    "waist": {
+     "rotation": [
+      -90,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      -10,
+      0
+     ]
+    },
+    "head": {
+     "rotation": [
+      10,
+      25,
+      0
+     ]
+    },
+    "rightArm": {
+     "rotation": [
+      -20,
+      0,
+      50
+     ]
+    },
+    "leftArm": {
+     "rotation": [
+      10,
+      0,
+      -35
+     ]
+    },
+    "rightLeg": {
+     "rotation": [
+      0,
+      0,
+      8
+     ]
+    },
+    "leftLeg": {
+     "rotation": [
+      -10,
+      0,
+      -10
+     ]
+    }
+   }
+  },
+  "animation.uc.fallen.face": {
+   "loop": true,
+   "bones": {
+    "waist": {
+     "rotation": [
+      90,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      -10,
+      0
+     ]
+    },
+    "head": {
+     "rotation": [
+      -20,
+      -30,
+      0
+     ]
+    },
+    "rightArm": {
+     "rotation": [
+      -160,
+      0,
+      20
+     ]
+    },
+    "leftArm": {
+     "rotation": [
+      10,
+      0,
+      -20
+     ]
+    },
+    "rightLeg": {
+     "rotation": [
+      0,
+      0,
+      6
+     ]
+    },
+    "leftLeg": {
+     "rotation": [
+      8,
+      0,
+      -6
+     ]
+    }
+   }
+  },
+  "animation.uc.fallen.slumped": {
+   "loop": true,
+   "bones": {
+    "waist": {
+     "rotation": [
+      -18,
+      0,
+      4
+     ],
+     "position": [
+      0,
+      -10,
+      2
+     ]
+    },
+    "head": {
+     "rotation": [
+      40,
+      15,
+      12
+     ]
+    },
+    "rightArm": {
+     "rotation": [
+      -12,
+      0,
+      18
+     ]
+    },
+    "leftArm": {
+     "rotation": [
+      -8,
+      0,
+      -14
+     ]
+    },
+    "rightLeg": {
+     "rotation": [
+      -88,
+      10,
+      0
+     ]
+    },
+    "leftLeg": {
+     "rotation": [
+      -80,
+      -14,
+      0
+     ]
+    }
+   }
+  },
+  "animation.uc.fallen.kneel": {
+   "loop": true,
+   "bones": {
+    "waist": {
+     "rotation": [
+      14,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      -6,
+      0
+     ]
+    },
+    "head": {
+     "rotation": [
+      38,
+      0,
+      0
+     ]
+    },
+    "rightArm": {
+     "rotation": [
+      -58,
+      -18,
+      0
+     ]
+    },
+    "leftArm": {
+     "rotation": [
+      -58,
+      18,
+      0
+     ]
+    },
+    "rightItem": {
+     "rotation": [
+      150,
+      0,
+      0
+     ]
+    },
+    "rightLeg": {
+     "rotation": [
+      -70,
+      0,
+      0
+     ]
+    },
+    "leftLeg": {
+     "rotation": [
+      80,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "animation.uc.fallen.side": {
+   "loop": true,
+   "bones": {
+    "waist": {
+     "rotation": [
+      0,
+      0,
+      88
+     ],
+     "position": [
+      0,
+      -10,
+      0
+     ]
+    },
+    "head": {
+     "rotation": [
+      0,
+      0,
+      -20
+     ]
+    },
+    "rightArm": {
+     "rotation": [
+      -60,
+      0,
+      10
+     ]
+    },
+    "leftArm": {
+     "rotation": [
+      -40,
+      0,
+      -10
+     ]
+    },
+    "rightLeg": {
+     "rotation": [
+      -30,
+      0,
+      0
+     ]
+    },
+    "leftLeg": {
+     "rotation": [
+      -10,
+      0,
+      0
+     ]
+    }
+   }
+  }
+ }
+}

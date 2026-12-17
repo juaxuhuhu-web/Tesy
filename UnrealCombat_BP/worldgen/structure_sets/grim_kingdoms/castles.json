@@ -1,0 +1,37 @@
+{
+ "format_version": "1.21.20",
+ "minecraft:structure_set": {
+  "description": {
+   "identifier": "grim_kingdoms:castles"
+  },
+  "placement": {
+   "type": "minecraft:random_spread",
+   "salt": 73550291,
+   "separation": 28,
+   "spacing": 64,
+   "spread_type": "linear"
+  },
+  "structures": [
+   {
+    "structure": "grim_kingdoms:grain_sack_fort",
+    "weight": 1
+   },
+   {
+    "structure": "grim_kingdoms:winterhold_citadel_taiga",
+    "weight": 1
+   },
+   {
+    "structure": "grim_kingdoms:glimmervault_fortress_plains",
+    "weight": 1
+   },
+   {
+    "structure": "grim_kingdoms:shardspire_castle",
+    "weight": 1
+   },
+   {
+    "structure": "grim_kingdoms:silentgale_citadel_plains",
+    "weight": 1
+   }
+  ]
+ }
+}

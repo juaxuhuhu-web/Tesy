@@ -1,0 +1,57 @@
+{
+ "format_version": "1.20.80",
+ "minecraft:item": {
+  "description": {
+   "identifier": "knights:daimyo_kabuto_black_horned2",
+   "menu_category": {
+    "category": "equipment",
+    "group": "itemGroup.name.helmet"
+   }
+  },
+  "components": {
+   "minecraft:max_stack_size": 1,
+   "minecraft:enchantable": {
+    "value": 9,
+    "slot": "armor_head"
+   },
+   "minecraft:tags": {
+    "tags": [
+     "minecraft:is_armor",
+     "knights:toughness-1",
+     "knights:knockback-0.75"
+    ]
+   },
+   "minecraft:durability": {
+    "max_durability": 407,
+    "damage_chance": {
+     "min": 0,
+     "max": 100
+    }
+   },
+   "minecraft:icon": "daimyo_kabuto_black_horned2",
+   "minecraft:display_name": {
+    "value": "\u00a7eDaimyo Kabuto"
+   },
+   "minecraft:wearable": {
+    "slot": "slot.armor.head",
+    "protection": 6
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "knights:lacquered_iron_plate"
+      ],
+      "repair_amount": "query.max_durability * 0.25"
+     },
+     {
+      "items": [
+       "knights:daimyo_kabuto_black_horned2"
+      ],
+      "repair_amount": "context.other->query.remaining_durability + 0.12 * context.other->query.max_durability"
+     }
+    ]
+   }
+  }
+ }
+}

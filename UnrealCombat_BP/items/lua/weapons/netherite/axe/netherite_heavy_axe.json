@@ -1,0 +1,91 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "lua_ma:netherite_heavy_axe",
+      "menu_category": {
+        "category": "equipment",
+        "group": "minecraft:itemGroup.name.axe"
+      }
+    },
+    "components": {
+      "minecraft:fire_resistant": {
+        "value": true
+      },
+      "lua_ma:on_mine_block": {},
+      "lua_ma:transform_block": {
+        "specific_transformations": {
+          "minecraft:oak_log": "minecraft:stripped_oak_log",
+          "minecraft:spruce_log": "minecraft:stripped_spruce_log",
+          "minecraft:birch_log": "minecraft:stripped_birch_log",
+          "minecraft:acacia_log": "minecraft:stripped_acacia_log",
+          "minecraft:cherry_log": "minecraft:stripped_cherry_log",
+          "minecraft:dark_oak_log": "minecraft:stripped_dark_oak_log",
+          "minecraft:jungle_log": "minecraft:stripped_jungle_log",
+          "minecraft:mangrove_log": "minecraft:stripped_mangrove_log",
+          "minecraft:warped_stem": "minecraft:stripped_warped_stem",
+          "minecraft:crimson_stem": "minecraft:stripped_crimson_stem",
+          "minecraft:oak_wood": "minecraft:stripped_oak_wood",
+          "minecraft:spruce_wood": "minecraft:stripped_spruce_wood",
+          "minecraft:birch_wood": "minecraft:stripped_birch_wood",
+          "minecraft:acacia_wood": "minecraft:stripped_acacia_wood",
+          "minecraft:cherry_wood": "minecraft:stripped_cherry_wood",
+          "minecraft:mangrove_wood": "minecraft:stripped_mangrove_wood",
+          "minecraft:dark_oak_wood": "minecraft:stripped_dark_oak_wood",
+          "minecraft:jungle_wood": "minecraft:stripped_jungle_wood",
+          "minecraft:warped_hyphae": "minecraft:stripped_warped_hyphae",
+          "minecraft:crimson_hyphae": "minecraft:stripped_crimson_hyphae"
+        },
+        "sfx": {
+          "sound": "use.wood"
+        }
+      },
+
+      "minecraft:tags": {
+        "tags": [
+          "minecraft:is_axe",
+          "minecraft:transformable_items"
+        ]
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": [
+              "lua_ma:heavy_axe"
+            ],
+            "repair_amount": "context.other->query.remaining_durability + 0.05 * context.other->query.max_durability"
+          }
+        ]
+      },
+      "minecraft:can_destroy_in_creative": false,
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:damage": 11,
+      "minecraft:enchantable": {
+        "value": 15,
+        "slot": "axe"
+      },
+      "minecraft:digger": {
+        "use_efficiency": true,
+        "destroy_speeds": [
+          {
+            "block": "minecraft:web",
+            "speed": 15
+          },
+          {
+            "block": "minecraft:bamboo",
+            "speed": 100
+          }
+        ]
+      },
+      "minecraft:icon": {
+        "textures": {
+          "default": "lua_ma:netherite_heavy_axe"
+        }
+      },
+      "minecraft:durability": {
+        "max_durability": 2031
+      }
+    }
+  }
+}

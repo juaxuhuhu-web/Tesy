@@ -1,0 +1,47 @@
+{
+	"format_version": "1.21.80",
+	"minecraft:jigsaw": {
+		"description": {
+			"identifier": "fc:ancient_fort"
+		},
+		"step": "surface_structures",
+		"biome_filters": {
+			"any_of": [
+				{
+					"test": "has_biome_tag",
+					"operator": "==",
+					"value": "forest"
+				},
+				{
+					"test": "has_biome_tag",
+					"operator": "==",
+					"value": "taiga"
+				},
+				{
+					"test": "has_biome_tag",
+					"operator": "==",
+					"value": "taiga_hills"
+				},
+				{
+					"test": "has_biome_tag",
+					"operator": "==",
+					"value": "plains"
+				},
+				{
+					"test": "has_biome_tag",
+					"operator": "==",
+					"value": "hills"
+				}
+			]
+		},
+        "start_pool": "fc:ancient_fort",
+		"terrain_adaptation": "beard_thin",
+		"max_depth": 1,
+		"liquid_settings": "ignore_waterlogging",
+		"heightmap_projection": "world_surface", 
+		"start_height": {
+			"type": "constant",
+			"value": { "absolute": -1 }
+		}
+    }
+}

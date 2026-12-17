@@ -1,0 +1,44 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.lua_ma.shogun_chestplate",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 4.5,
+				"visible_bounds_offset": [0, 1.75, 0]
+			},
+			"bones": [
+				{
+					"name": "body",
+					"pivot": [0, 24, 0],
+					"cubes": [
+						{"origin": [-4, 11.5, -2], "size": [8, 12, 4], "inflate": 0.6, "uv": [0, 48]}
+					]
+				},
+				{
+					"name": "rightArm",
+					"parent": "body",
+					"pivot": [-5, 22, 0],
+					"cubes": [
+						{"origin": [-7.7, 11.6, -2], "size": [4, 12, 4], "inflate": 0.5, "uv": [72, 16]},
+						{"origin": [-7.7, 11.6, -2], "size": [4, 12, 4], "inflate": 1, "pivot": [-4.7, 21.6, 0], "rotation": [0, 0, 20], "uv": [72, 32]},
+						{"origin": [-12.7, 11.6, 0], "size": [9, 14, 0], "pivot": [-4.7, 21.6, 0], "rotation": [0, 0, 20], "uv": [110, 63], "mirror": true}
+					]
+				},
+				{
+					"name": "leftArm",
+					"parent": "body",
+					"pivot": [5, 22, 0],
+					"cubes": [
+						{"origin": [3.7, 11.6, -2], "size": [4, 12, 4], "inflate": 0.5, "uv": [16, 74]},
+						{"origin": [3.7, 11.6, -2], "size": [4, 12, 4], "inflate": 1, "pivot": [4.7, 21.6, 0], "rotation": [0, 0, -20], "uv": [32, 74]},
+						{"origin": [3.7, 11.6, 0], "size": [9, 14, 0], "pivot": [4.7, 21.6, 0], "rotation": [0, 0, -20], "uv": [110, 63]}
+					]
+				}
+			]
+		}
+	]
+}

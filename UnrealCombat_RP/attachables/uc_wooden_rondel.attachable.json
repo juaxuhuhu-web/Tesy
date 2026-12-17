@@ -1,0 +1,39 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:attachable": {
+  "description": {
+   "identifier": "uc:wooden_rondel",
+   "materials": {
+    "default": "entity_alphatest",
+    "enchanted": "entity_alphatest_glint"
+   },
+   "textures": {
+    "default": "textures/entity/uc_wood_rondel",
+    "enchanted": "textures/misc/enchanted_item_glint"
+   },
+   "geometry": {
+    "default": "geometry.uc_ek_rondel"
+   },
+   "animations": {
+    "vis": "animation.uc.ekvis.rondel.drawn",
+    "grip": "animation.uc.ekgrip.rondel",
+    "wood_hide": "animation.uc.wood.hide.rondel"
+   },
+   "scripts": {
+    "animate": [
+     "vis",
+     {
+      "grip": "!c.is_first_person"
+     },
+     "wood_hide"
+    ],
+    "pre_animation": [
+     "v.is_first_person = c.is_first_person;"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.uc_weapon"
+   ]
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "format_version": "1.12",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "sc:mithril_nugget"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "#"
+  ],
+  "key": {
+   "#": {
+    "item": "sc:mithril_ingot"
+   }
+  },
+  "result": {
+   "item": "sc:mithril_nugget",
+   "count": 9
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_assassin_leggings"
+  },
+  "tags": [
+   "uc_armour"
+  ],
+  "pattern": [
+   "BAB",
+   "A A",
+   "A A"
+  ],
+  "key": {
+   "A": {
+    "item": "minecraft:leather"
+   },
+   "B": {
+    "item": "minecraft:black_wool"
+   }
+  },
+  "unlock": {
+   "context": "AlwaysUnlocked"
+  },
+  "result": [
+   {
+    "item": "lua_ma:lua_ma_assassin_leggings"
+   }
+  ]
+ }
+}

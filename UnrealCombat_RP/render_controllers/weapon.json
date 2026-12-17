@@ -1,0 +1,11 @@
+{
+    "format_version": "1.8.0",
+    "render_controllers": {
+      "controller.render.lua_ma.weapon": {
+        "geometry": "v.is_first_person ? Geometry.fpp : Geometry.tpp ",
+        
+        "materials": [ { "*": "variable.is_enchanted ? Material.enchanted : Material.default" } ],
+        "textures": [ "Texture.default", "Texture.enchanted" ]
+      }
+    }
+  }

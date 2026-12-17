@@ -1,0 +1,18 @@
+{
+ "format_version": "1.21.20",
+ "minecraft:template_pool": {
+  "description": {
+   "identifier": "grim_kingdoms:shardspire_castle"
+  },
+  "elements": [
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "grim_kingdoms/snowy/shardspire_castle"
+    },
+    "weight": 1,
+    "projection": "minecraft:rigid"
+   }
+  ]
+ }
+}

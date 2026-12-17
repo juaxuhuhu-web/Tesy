@@ -1,0 +1,18 @@
+{
+ "format_version": "1.21.60",
+ "minecraft:item": {
+  "description": {
+   "identifier": "uc:part_red_swatch",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "uc_part_red_swatch",
+   "minecraft:display_name": {
+    "value": "Red Wool Swatch"
+   },
+   "minecraft:max_stack_size": 64
+  }
+ }
+}

@@ -1,0 +1,465 @@
+{
+ "format_version": "1.8.0",
+ "render_controllers": {
+  "controller.render.fa.shield_back": {
+   "geometry": "geometry.fa_shield_back",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_shield_back"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  },
+  "controller.render.fa.swordd_d": {
+   "geometry": "geometry.fa_swordd",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_swordd_d"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  },
+  "controller.render.fa.swordd_g": {
+   "geometry": "geometry.fa_swordd",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_swordd_g"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  },
+  "controller.render.fa.swordd_i": {
+   "geometry": "geometry.fa_swordd",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_swordd_i"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  },
+  "controller.render.fa.swordd_n": {
+   "geometry": "geometry.fa_swordd",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_swordd_n"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  },
+  "controller.render.fa.swordd_s": {
+   "geometry": "geometry.fa_swordd",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_swordd_s"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  },
+  "controller.render.fa.swordd_w": {
+   "geometry": "geometry.fa_swordd",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_swordd_w"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  },
+  "controller.render.fa.tools_d": {
+   "geometry": "geometry.fa_tools",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_tools_d"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  },
+  "controller.render.fa.tools_g": {
+   "geometry": "geometry.fa_tools",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_tools_g"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  },
+  "controller.render.fa.tools_i": {
+   "geometry": "geometry.fa_tools",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_tools_i"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  },
+  "controller.render.fa.tools_n": {
+   "geometry": "geometry.fa_tools",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_tools_n"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  },
+  "controller.render.fa.tools_s": {
+   "geometry": "geometry.fa_tools",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_tools_s"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  },
+  "controller.render.fa.tools_w": {
+   "geometry": "geometry.fa_tools",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_tools_w"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  },
+  "controller.render.fa.toolsx_d": {
+   "geometry": "geometry.fa_toolsx",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_toolsx_d"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  },
+  "controller.render.fa.toolsx_g": {
+   "geometry": "geometry.fa_toolsx",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_toolsx_g"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  },
+  "controller.render.fa.toolsx_i": {
+   "geometry": "geometry.fa_toolsx",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_toolsx_i"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  },
+  "controller.render.fa.toolsx_n": {
+   "geometry": "geometry.fa_toolsx",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_toolsx_n"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  },
+  "controller.render.fa.toolsx_s": {
+   "geometry": "geometry.fa_toolsx",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_toolsx_s"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  },
+  "controller.render.fa.toolsx_w": {
+   "geometry": "geometry.fa_toolsx",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_toolsx_w"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  },
+  "controller.render.fa.trident_back": {
+   "geometry": "geometry.fa_trident_back",
+   "materials": [
+    {
+     "*": "Material.fa_default"
+    }
+   ],
+   "textures": [
+    "texture.fa_trident_back"
+   ],
+   "is_hurt_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   },
+   "on_fire_color": {
+    "r": "0.0",
+    "g": "0.0",
+    "b": "0.0",
+    "a": "0.0"
+   }
+  }
+ }
+}

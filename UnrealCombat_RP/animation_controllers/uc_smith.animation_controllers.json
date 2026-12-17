@@ -1,0 +1,68 @@
+{
+ "format_version": "1.10.0",
+ "animation_controllers": {
+  "controller.animation.uc.smith.blacksmith": {
+   "initial_state": "work",
+   "states": {
+    "work": {
+     "blend_transition": 0.3,
+     "transitions": [
+      {
+       "walk": "q.ground_speed > 0.4"
+      }
+     ]
+    },
+    "walk": {
+     "blend_transition": 0.3,
+     "transitions": [
+      {
+       "work": "q.ground_speed < 0.2"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.uc.smith.swordsmith": {
+   "initial_state": "work",
+   "states": {
+    "work": {
+     "blend_transition": 0.3,
+     "transitions": [
+      {
+       "walk": "q.ground_speed > 0.4"
+      }
+     ]
+    },
+    "walk": {
+     "blend_transition": 0.3,
+     "transitions": [
+      {
+       "work": "q.ground_speed < 0.2"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.uc.smith.bladesmith": {
+   "initial_state": "work",
+   "states": {
+    "work": {
+     "blend_transition": 0.3,
+     "transitions": [
+      {
+       "walk": "q.ground_speed > 0.4"
+      }
+     ]
+    },
+    "walk": {
+     "blend_transition": 0.3,
+     "transitions": [
+      {
+       "work": "q.ground_speed < 0.2"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

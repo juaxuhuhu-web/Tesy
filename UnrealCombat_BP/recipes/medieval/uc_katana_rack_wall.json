@@ -1,0 +1,30 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:katana_rack_wall"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "SBS"
+  ],
+  "key": {
+   "S": {
+    "item": "minecraft:stick"
+   },
+   "B": {
+    "item": "minecraft:black_dye"
+   }
+  },
+  "unlock": [
+   {
+    "item": "minecraft:stick"
+   }
+  ],
+  "result": {
+   "item": "uc:katana_rack_wall"
+  }
+ }
+}

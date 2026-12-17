@@ -1,0 +1,136 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.orc_warrior.basic_controller": {
+			"states": {
+				"default": {
+					"transitions": [
+						{
+							"walking": "query.modified_move_speed > 0.1 && query.is_on_ground"
+						}
+					],
+					"blend_transition": 0.5
+				},
+				"walking": {
+					"animations": [
+						"walk"
+					],
+					"transitions": [
+						{
+							"default": "query.modified_move_speed <= 0.1"
+						}
+					],
+					"blend_transition": 0.5
+				}
+			}
+		},
+		"controller.animation.orc_warrior.idle_controller": {
+			"states": {
+				"default": {
+					"animations": [
+						"idle"
+					],
+					"transitions": [
+						{
+							"idle_roar_1": "query.any_animation_finished&&math.random_integer(1, 2000)==3"
+						},
+						{
+							"idle_roar_2": "query.any_animation_finished&&math.random_integer(1, 2000)==8"
+						}
+					],
+					"blend_transition": 0.2
+				},
+				"idle_roar_1": {
+					"animations": [
+						"idle_roar_1"
+					],
+					"transitions": [
+						{
+							"default": "query.any_animation_finished"
+						}
+					],
+					"blend_transition": 0.5
+				},
+				"idle_roar_2": {
+					"animations": [
+						"idle_roar_2"
+					],
+					"transitions": [
+						{
+							"default": "query.any_animation_finished"
+						}
+					],
+					"blend_transition": 0.5
+				}
+			}
+		},
+		"controller.animation.orc_warrior.attack_controller": {
+			"states": {
+				"default": {
+					"animations": [
+						"idle"
+					],
+					"transitions": [
+						{
+							"normal_attack": "query.is_delayed_attacking && variable.random == 0"
+						},
+						{
+							"normal_attack_2": "query.is_delayed_attacking && variable.random == 1"
+						},
+						{
+							"heavy_attack": "query.is_delayed_attacking&&query.is_sheared"
+						},
+						{
+							"attack": "query.is_delayed_attacking&&query.is_tamed"
+						}
+					],
+					"blend_transition": 0.5
+				},
+				"normal_attack": {
+					"animations": [
+						"normal_attack"
+					],
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking"
+						}
+					],
+					"blend_transition": 0.5
+				},
+				"attack": {
+					"animations": [
+						"normal_attack"
+					],
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking"
+						}
+					],
+					"blend_transition": 0.5
+				},
+				"normal_attack_2": {
+					"animations": [
+						"normal_attack_2"
+					],
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking"
+						}
+					],
+					"blend_transition": 0.5
+				},
+				"heavy_attack": {
+					"animations": [
+						"heavy_attack"
+					],
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking"
+						}
+					],
+					"blend_transition": 0.5
+				}
+			}
+		}
+	}
+}

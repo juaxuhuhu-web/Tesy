@@ -1,0 +1,32 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_gilded_samurai_leggings"
+  },
+  "tags": [
+   "uc_armour"
+  ],
+  "pattern": [
+   "BBB",
+   "BAB",
+   "BBB"
+  ],
+  "key": {
+   "A": {
+    "item": "lua_ma:lua_ma_samurai_leggings"
+   },
+   "B": {
+    "item": "minecraft:gold_ingot"
+   }
+  },
+  "unlock": {
+   "context": "AlwaysUnlocked"
+  },
+  "result": [
+   {
+    "item": "lua_ma:lua_ma_gilded_samurai_leggings"
+   }
+  ]
+ }
+}

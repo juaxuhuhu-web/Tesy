@@ -1,0 +1,32 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "lua_ma:diamond_lance"
+  },
+  "tags": [
+   "uc_forge"
+  ],
+  "pattern": [
+   " AA",
+   "AAA",
+   "BA "
+  ],
+  "key": {
+   "A": {
+    "item": "minecraft:diamond"
+   },
+   "B": {
+    "item": "minecraft:stick"
+   }
+  },
+  "unlock": {
+   "context": "AlwaysUnlocked"
+  },
+  "result": [
+   {
+    "item": "lua_ma:diamond_lance"
+   }
+  ]
+ }
+}

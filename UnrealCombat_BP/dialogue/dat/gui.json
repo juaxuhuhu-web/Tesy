@@ -1,0 +1,117 @@
+{
+	"format_version": "1.17.100",
+	"minecraft:npc_dialogue":
+	{
+		"scenes":
+		[
+			{
+				"scene_tag": "gui_build_fotress",
+				"npc_name": { "rawtext": [ {"text":"mcpe_build1_gui"} ] },
+				"text": { "rawtext": [ {"text":"§a Fortress\n§e +Area: 33x33\n +Height: 6 blocks\n +Material: stone"} ] },
+				"buttons": [
+					{
+						"name": { "rawtext": [ {"text":"X"} ] },
+						"commands": [
+						]
+					},
+					{
+						"name": { "rawtext": [ {"text":"Build"} ] },
+						"commands": [
+							"/execute as @initiator at @s run function fortress"
+						]
+					},
+					{
+						"name": { "rawtext": [ {"text":"X"} ] },
+						"commands": [
+						]
+					}
+				]
+			},
+			
+			{
+				"scene_tag": "mcpe_rus_team_gui",
+				"npc_name": { "rawtext": [ {"text":"mcpe_rus_team_gui"} ] },
+				"text": { "rawtext": [ {"text":"§4§l Red \n +Heavy but very strong infantry\n +Use crossbow with great damage"} ] },
+				"buttons": [
+					{
+						"name": { "rawtext": [ {"text":"<"} ] },
+						"commands": [
+							"/dialogue open @s @initiator mcpe_mon_team_gui"
+						]
+					},
+					{
+						"name": { "rawtext": [ {"text":"Select"} ] },
+						"commands": [
+							"/tag @initiator remove ger1",
+							"/tag @initiator remove mon",
+							"/tag @initiator add rus1",
+							"/tag @initiator add has_team"
+						]
+					},
+					{
+						"name": { "rawtext": [ {"text":">"} ] },
+						"commands": [
+							"/dialogue open @s @initiator mcpe_ger_team_gui"
+						]
+					}
+				]
+			},
+			{
+				"scene_tag": "mcpe_ger_team_gui",
+				"npc_name": { "rawtext": [ {"text":"mcpe_ger_team_gui"} ] },
+				"text": { "rawtext": [ {"text":"§f§l White \n +The strong fortresses\n +Master of defensive tactics"} ] },
+				"buttons": [
+					{
+						"name": { "rawtext": [ {"text":"<"} ] },
+						"commands": [
+							"/dialogue open @s @initiator mcpe_rus_team_gui"
+						]
+					},
+					{
+						"name": { "rawtext": [ {"text":"Select"} ] },
+						"commands": [
+							"/tag @initiator add ger1",
+							"/tag @initiator remove mon",
+							"/tag @initiator remove rus1",
+							"/tag @initiator add has_team"
+						]
+					},
+					{
+						"name": { "rawtext": [ {"text":">"} ] },
+						"commands": [
+							"/dialogue open @s @initiator mcpe_mon_team_gui"
+						]
+					}
+				]
+			},
+			{
+				"scene_tag": "mcpe_mon_team_gui",
+				"npc_name": { "rawtext": [ {"text":"mcpe_mon_team_gui"} ] },
+				"text": { "rawtext": [ {"text":"§3§l Aqua \n +The mighty empire on horseback\n +Ultimate archery skills"} ] },
+				"buttons": [
+					{
+						"name": { "rawtext": [ {"text":"<"} ] },
+						"commands": [
+							"/dialogue open @s @initiator mcpe_ger_team_gui"
+						]
+					},
+					{
+						"name": { "rawtext": [ {"text":"Select"} ] },
+						"commands": [
+							"/tag @initiator remove ger1",
+							"/tag @initiator add mon",
+							"/tag @initiator remove rus1",
+							"/tag @initiator add has_team"
+						]
+					},
+					{
+						"name": { "rawtext": [ {"text":">"} ] },
+						"commands": [
+							"/dialogue open @s @initiator mcpe_rus_team_gui"
+						]
+					}
+				]
+			}
+		]
+	}
+}

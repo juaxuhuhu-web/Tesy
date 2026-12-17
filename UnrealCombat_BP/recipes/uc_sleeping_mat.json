@@ -1,0 +1,31 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:sleeping_mat"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "W",
+   "H"
+  ],
+  "key": {
+   "W": {
+    "item": "minecraft:white_wool"
+   },
+   "H": {
+    "item": "minecraft:hay_block"
+   }
+  },
+  "unlock": [
+   {
+    "item": "minecraft:hay_block"
+   }
+  ],
+  "result": {
+   "item": "uc:sleeping_mat"
+  }
+ }
+}

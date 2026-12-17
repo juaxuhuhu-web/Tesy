@@ -1,0 +1,35 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_mongol_horseman_chestplate"
+  },
+  "tags": [
+   "uc_armour"
+  ],
+  "pattern": [
+   "C C",
+   "ABA",
+   "BCB"
+  ],
+  "key": {
+   "A": {
+    "item": "lua_ma:leather_plate"
+   },
+   "B": {
+    "item": "lua_ma:heavy_plate"
+   },
+   "C": {
+    "item": "minecraft:leather"
+   }
+  },
+  "unlock": {
+   "context": "AlwaysUnlocked"
+  },
+  "result": [
+   {
+    "item": "lua_ma:lua_ma_mongol_horseman_chestplate"
+   }
+  ]
+ }
+}

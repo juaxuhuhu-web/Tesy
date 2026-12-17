@@ -1,0 +1,46 @@
+{
+	"format_version": "1.21.80",
+	"animations": {
+		"animation.oni_odachi.attack": {
+			"animation_length": 1.85,
+			"loop": "hold_on_last_frame",
+			"timeline": {
+				"0.0": [
+					"@s hold_ground"
+				],
+				"0.83": [
+					"/summon knights:oni_hit ~ ~ ~",
+					"/camerashake add @a[r=8] 0.9 0.35 positional",
+					"@s invincible"
+				],
+				"1.54": [
+					"/summon knights:oni_hit ~ ~ ~",
+					"/camerashake add @a[r=8] 0.9 0.35 positional"
+				],
+				"1.71": [
+					"@s no_invincible"
+				]
+			}
+		},
+		"animation.oni_odachi.attack_2": {
+			"animation_length": 2.04,
+			"loop": "hold_on_last_frame",
+			"timeline": {
+				"0.85": [
+					"/summon knights:oni_sweep ~ ~ ~"
+				],
+				"1.36": [
+					"/summon knights:oni_jump ^ ^ ^-0.9",
+					"/camerashake add @a[r=8] 0.5 0.25 positional"
+				],
+				"1.75": [
+					"/summon knights:oni_sweep ~ ~ ~",
+					"@s invincible"
+				],
+				"1.80": [
+					"@s no_invincible"
+				]
+			}
+		}
+	}
+}
