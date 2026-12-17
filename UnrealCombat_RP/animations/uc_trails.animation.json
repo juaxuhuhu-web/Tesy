@@ -1,0 +1,2245 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.uc.trail.1": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.25": [
+     {
+      "effect": "uc_air_pierce",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_b",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.2": {
+   "animation_length": 0.5167,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.4167": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.3": {
+   "animation_length": 0.4333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.3333": [
+     {
+      "effect": "uc_jj_katana_slash2d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.4": {
+   "animation_length": 0.4333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.3333": [
+     {
+      "effect": "uc_jj_katana_slash1u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.5": {
+   "animation_length": 0.8083,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.7083": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.6": {
+   "animation_length": 0.425,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.325": [
+     {
+      "effect": "uc_air_pierce",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_b",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.7": {
+   "animation_length": 0.6417,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.5417": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.8": {
+   "animation_length": 0.5333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.4333": [
+     {
+      "effect": "uc_jj_katana_slash2d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.9": {
+   "animation_length": 0.5333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.4333": [
+     {
+      "effect": "uc_jj_katana_slash1u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.10": {
+   "animation_length": 1.0208,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.9208": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.11": {
+   "animation_length": 0.47,
+   "anim_time_update": "v.uc_tage * 1.0",
+   "particle_effects": {
+    "0.3700": [
+     {
+      "effect": "uc_jj_katana_slash2",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.12": {
+   "animation_length": 0.2667,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.1667": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.13": {
+   "animation_length": 0.2667,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.1667": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.14": {
+   "animation_length": 0.2667,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.1667": [
+     {
+      "effect": "uc_jj_katana_slash2u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.15": {
+   "animation_length": 0.2667,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.1667": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.16": {
+   "animation_length": 0.5167,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.4167": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.17": {
+   "animation_length": 0.3167,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.2167": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.18": {
+   "animation_length": 0.3167,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.2167": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.19": {
+   "animation_length": 0.3167,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.2167": [
+     {
+      "effect": "uc_jj_katana_slash2u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.20": {
+   "animation_length": 0.3167,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.2167": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.21": {
+   "animation_length": 0.6417,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.5417": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.22": {
+   "animation_length": 0.6417,
+   "anim_time_update": "v.uc_tage * 1.0",
+   "particle_effects": {
+    "0.25": [
+     {
+      "effect": "uc_jj_katana_slash2",
+      "locator": "uc_tr_o"
+     }
+    ],
+    "0.4167": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ],
+    "0.5417": [
+     {
+      "effect": "uc_jj_katana_slash2",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.23": {
+   "animation_length": 0.4333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.3333": [
+     {
+      "effect": "uc_jj_katana_slash2d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.24": {
+   "animation_length": 0.4333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.3333": [
+     {
+      "effect": "uc_jj_katana_slash1d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.25": {
+   "animation_length": 0.4333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.3333": [
+     {
+      "effect": "uc_jj_katana_slash2d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.26": {
+   "animation_length": 0.4333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.3333": [
+     {
+      "effect": "uc_jj_katana_slash1d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.27": {
+   "animation_length": 0.85,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.75": [
+     {
+      "effect": "uc_jj_katana_slash4",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.28": {
+   "animation_length": 1.2,
+   "anim_time_update": "v.uc_tage * 1.0",
+   "particle_effects": {
+    "0.5": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ],
+    "0.65": [
+     {
+      "effect": "uc_jj_katana_slash2",
+      "locator": "uc_tr_o"
+     }
+    ],
+    "0.95": [
+     {
+      "effect": "uc_jj_katana_slash4",
+      "locator": "uc_tr_o"
+     }
+    ],
+    "1.1": [
+     {
+      "effect": "uc_jj_katana_slash1d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.29": {
+   "animation_length": 0.17,
+   "anim_time_update": "v.uc_tage * 1.0",
+   "particle_effects": {
+    "0.07": [
+     {
+      "effect": "uc_jj_katana_slash1u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.30": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.25": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.31": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.25": [
+     {
+      "effect": "uc_jj_katana_slash2d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.32": {
+   "animation_length": 0.6,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.5": [
+     {
+      "effect": "uc_jj_katana_slash1u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.33": {
+   "animation_length": 0.6,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.5": [
+     {
+      "effect": "uc_jj_katana_slash2",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.34": {
+   "animation_length": 0.85,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.75": [
+     {
+      "effect": "uc_jj_katana_slash4",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.35": {
+   "animation_length": 0.425,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.325": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.36": {
+   "animation_length": 0.425,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.325": [
+     {
+      "effect": "uc_jj_katana_slash2d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.37": {
+   "animation_length": 0.75,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.65": [
+     {
+      "effect": "uc_jj_katana_slash1u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.38": {
+   "animation_length": 0.75,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.65": [
+     {
+      "effect": "uc_jj_katana_slash2",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.39": {
+   "animation_length": 1.075,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.975": [
+     {
+      "effect": "uc_jj_katana_slash4",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.40": {
+   "animation_length": 1.1,
+   "anim_time_update": "v.uc_tage * 1.0",
+   "particle_effects": {
+    "0.9167": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ],
+    "1.0": [
+     {
+      "effect": "uc_jj_katana_ab1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.41": {
+   "animation_length": 0.2667,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.1667": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.42": {
+   "animation_length": 0.2667,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.1667": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.43": {
+   "animation_length": 0.2667,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.1667": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.44": {
+   "animation_length": 0.2667,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.1667": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.45": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.25": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.46": {
+   "animation_length": 0.3167,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.2167": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.47": {
+   "animation_length": 0.3167,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.2167": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.48": {
+   "animation_length": 0.3167,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.2167": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.49": {
+   "animation_length": 0.3167,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.2167": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.50": {
+   "animation_length": 0.425,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.325": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.51": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.0",
+   "particle_effects": {
+    "0.25": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.52": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.25": [
+     {
+      "effect": "uc_air_pierce_l",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_lb",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.53": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.25": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.54": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.25": [
+     {
+      "effect": "uc_air_pierce_l",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_lb",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.55": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.25": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.56": {
+   "animation_length": 0.6,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.5": [
+     {
+      "effect": "uc_air_pierce_l",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_lb",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.57": {
+   "animation_length": 0.425,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.325": [
+     {
+      "effect": "uc_air_pierce_l",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_lb",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.58": {
+   "animation_length": 0.425,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.325": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.59": {
+   "animation_length": 0.425,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.325": [
+     {
+      "effect": "uc_air_pierce_l",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_lb",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.60": {
+   "animation_length": 0.425,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.325": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.61": {
+   "animation_length": 0.75,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.65": [
+     {
+      "effect": "uc_air_pierce_l",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_lb",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.62": {
+   "animation_length": 0.4333,
+   "anim_time_update": "v.uc_tage * 1.0",
+   "particle_effects": {
+    "0.3333": [
+     {
+      "effect": "uc_jj_katana_slash2u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.63": {
+   "animation_length": 0.3,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.2000": [
+     {
+      "effect": "uc_jj_katana_slash2d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.64": {
+   "animation_length": 0.3,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.2000": [
+     {
+      "effect": "uc_jj_katana_slash1d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.65": {
+   "animation_length": 0.3,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.2000": [
+     {
+      "effect": "uc_jj_katana_slash2d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.66": {
+   "animation_length": 0.3,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.2000": [
+     {
+      "effect": "uc_jj_katana_slash1d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.67": {
+   "animation_length": 0.75,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.6500": [
+     {
+      "effect": "uc_jj_katana_slash4",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.68": {
+   "animation_length": 0.3,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.2000": [
+     {
+      "effect": "uc_jj_katana_slash2d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.69": {
+   "animation_length": 0.3,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.2000": [
+     {
+      "effect": "uc_jj_katana_slash1u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.70": {
+   "animation_length": 0.3,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.2000": [
+     {
+      "effect": "uc_jj_katana_slash2u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.71": {
+   "animation_length": 0.3,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.2000": [
+     {
+      "effect": "uc_jj_katana_slash1d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.72": {
+   "animation_length": 0.5,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.4000": [
+     {
+      "effect": "uc_air_pierce",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_b",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.73": {
+   "animation_length": 0.55,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.4500": [
+     {
+      "effect": "uc_jj_katana_slash2",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.74": {
+   "animation_length": 0.5,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.4000": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.75": {
+   "animation_length": 0.55,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.4500": [
+     {
+      "effect": "uc_jj_katana_slash2d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.76": {
+   "animation_length": 0.5,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.4000": [
+     {
+      "effect": "uc_jj_katana_slash1u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.77": {
+   "animation_length": 0.75,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.6500": [
+     {
+      "effect": "uc_jj_katana_slash4",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.78": {
+   "animation_length": 0.3,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.2000": [
+     {
+      "effect": "uc_air_pierce",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_b",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.79": {
+   "animation_length": 0.5,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.4000": [
+     {
+      "effect": "uc_jj_katana_slash1d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.80": {
+   "animation_length": 0.5,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.4000": [
+     {
+      "effect": "uc_jj_katana_slash2",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.81": {
+   "animation_length": 0.3,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.2000": [
+     {
+      "effect": "uc_jj_katana_slash1u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.82": {
+   "animation_length": 0.65,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.5500": [
+     {
+      "effect": "uc_jj_katana_slash2",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.83": {
+   "animation_length": 0.5,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.4000": [
+     {
+      "effect": "uc_jj_katana_slash2d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.84": {
+   "animation_length": 0.5,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.4000": [
+     {
+      "effect": "uc_jj_katana_slash1d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.85": {
+   "animation_length": 0.5,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.4000": [
+     {
+      "effect": "uc_jj_katana_slash2",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.86": {
+   "animation_length": 0.3,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.2000": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.87": {
+   "animation_length": 0.5,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.4000": [
+     {
+      "effect": "uc_jj_katana_slash4",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.88": {
+   "animation_length": 0.25,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.1500": [
+     {
+      "effect": "uc_air_pierce",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_b",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.89": {
+   "animation_length": 0.25,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.1500": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.90": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.2500": [
+     {
+      "effect": "uc_jj_katana_slash2d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.91": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.2500": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.92": {
+   "animation_length": 0.5,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.4000": [
+     {
+      "effect": "uc_air_pierce",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_b",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.93": {
+   "animation_length": 0.25,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.1500": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.94": {
+   "animation_length": 0.25,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.1500": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.95": {
+   "animation_length": 0.25,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.1500": [
+     {
+      "effect": "uc_jj_katana_slash4u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.96": {
+   "animation_length": 0.4,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.3000": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.97": {
+   "animation_length": 0.75,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.6500": [
+     {
+      "effect": "uc_jj_katana_slash2",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.98": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.2500": [
+     {
+      "effect": "uc_jj_katana_slash2d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.99": {
+   "animation_length": 0.3,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.2000": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.100": {
+   "animation_length": 0.4,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.3000": [
+     {
+      "effect": "uc_jj_katana_slash1d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.101": {
+   "animation_length": 0.2,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.1000": [
+     {
+      "effect": "uc_jj_katana_slash2u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.102": {
+   "animation_length": 0.4,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.3000": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.103": {
+   "animation_length": 0.3,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.2000": [
+     {
+      "effect": "uc_jj_katana_slash4",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.104": {
+   "animation_length": 0.3,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.2000": [
+     {
+      "effect": "uc_jj_katana_slash1u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.105": {
+   "animation_length": 0.7,
+   "anim_time_update": "v.uc_tage * 1.2",
+   "particle_effects": {
+    "0.6000": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.106": {
+   "animation_length": 0.6,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.5": [
+     {
+      "effect": "uc_jj_katana_slash2",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.107": {
+   "animation_length": 0.6,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.5": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.108": {
+   "animation_length": 0.6,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.5": [
+     {
+      "effect": "uc_jj_katana_slash2",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.109": {
+   "animation_length": 0.6,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.5": [
+     {
+      "effect": "uc_jj_katana_slash1u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.110": {
+   "animation_length": 0.85,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.75": [
+     {
+      "effect": "uc_jj_katana_slash4",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.111": {
+   "animation_length": 0.75,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.65": [
+     {
+      "effect": "uc_jj_katana_slash2",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.112": {
+   "animation_length": 0.75,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.65": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.113": {
+   "animation_length": 0.75,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.65": [
+     {
+      "effect": "uc_jj_katana_slash2",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.114": {
+   "animation_length": 0.75,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.65": [
+     {
+      "effect": "uc_jj_katana_slash1u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.115": {
+   "animation_length": 1.075,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.975": [
+     {
+      "effect": "uc_jj_katana_slash4",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.116": {
+   "animation_length": 0.475,
+   "anim_time_update": "v.uc_tage * 1.0",
+   "particle_effects": {
+    "0.375": [
+     {
+      "effect": "uc_jj_katana_slash2",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.117": {
+   "animation_length": 0.4333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.3333": [
+     {
+      "effect": "uc_jj_katana_slash2",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.118": {
+   "animation_length": 0.4333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.3333": [
+     {
+      "effect": "uc_jj_katana_slash2d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.119": {
+   "animation_length": 0.4333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.3333": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.120": {
+   "animation_length": 0.4333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.3333": [
+     {
+      "effect": "uc_jj_katana_slash2d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.121": {
+   "animation_length": 0.85,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.75": [
+     {
+      "effect": "uc_jj_katana_slash1u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.122": {
+   "animation_length": 0.975,
+   "anim_time_update": "v.uc_tage * 1.0",
+   "particle_effects": {
+    "0.875": [
+     {
+      "effect": "uc_jj_katana_slash4",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.123": {
+   "animation_length": 0.4333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.3333": [
+     {
+      "effect": "uc_jj_katana_slash2d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.124": {
+   "animation_length": 0.4333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.3333": [
+     {
+      "effect": "uc_jj_katana_slash1u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.125": {
+   "animation_length": 0.4333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.3333": [
+     {
+      "effect": "uc_jj_katana_slash2u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.126": {
+   "animation_length": 0.4333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.3333": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.127": {
+   "animation_length": 0.6,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.5": [
+     {
+      "effect": "uc_air_pierce_l",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_lb",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.128": {
+   "animation_length": 0.5333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.4333": [
+     {
+      "effect": "uc_jj_katana_slash2d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.129": {
+   "animation_length": 0.5333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.4333": [
+     {
+      "effect": "uc_jj_katana_slash1u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.130": {
+   "animation_length": 0.5333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.4333": [
+     {
+      "effect": "uc_jj_katana_slash2u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.131": {
+   "animation_length": 0.5333,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.4333": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.132": {
+   "animation_length": 0.75,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.65": [
+     {
+      "effect": "uc_air_pierce_l",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_lb",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.133": {
+   "animation_length": 0.42,
+   "anim_time_update": "v.uc_tage * 1.0",
+   "particle_effects": {
+    "0.32": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.134": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.25": [
+     {
+      "effect": "uc_jj_katana_slash2u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.135": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.25": [
+     {
+      "effect": "uc_jj_katana_slash1u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.136": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.25": [
+     {
+      "effect": "uc_jj_katana_slash2",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.137": {
+   "animation_length": 0.85,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.75": [
+     {
+      "effect": "uc_jj_katana_slash2d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.138": {
+   "animation_length": 1.1,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "1.0": [
+     {
+      "effect": "uc_jj_katana_slash4",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.139": {
+   "animation_length": 0.425,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.325": [
+     {
+      "effect": "uc_jj_katana_slash2u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.140": {
+   "animation_length": 0.425,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.325": [
+     {
+      "effect": "uc_jj_katana_slash1u",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.141": {
+   "animation_length": 0.425,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.325": [
+     {
+      "effect": "uc_jj_katana_slash2",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.142": {
+   "animation_length": 1.075,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.975": [
+     {
+      "effect": "uc_jj_katana_slash2d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.143": {
+   "animation_length": 1.4,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "1.3": [
+     {
+      "effect": "uc_jj_katana_slash4",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.144": {
+   "animation_length": 0.6833,
+   "anim_time_update": "v.uc_tage * 1.0",
+   "particle_effects": {
+    "0.5833": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.145": {
+   "animation_length": 0.2667,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.1667": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.146": {
+   "animation_length": 0.2667,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.1667": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.147": {
+   "animation_length": 0.2667,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.1667": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.148": {
+   "animation_length": 0.2667,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.1667": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.149": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.25": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.150": {
+   "animation_length": 0.3167,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.2167": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.151": {
+   "animation_length": 0.3167,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.2167": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.152": {
+   "animation_length": 0.3167,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.2167": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.153": {
+   "animation_length": 0.3167,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.2167": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.154": {
+   "animation_length": 0.425,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.325": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.155": {
+   "animation_length": 0.4333,
+   "anim_time_update": "v.uc_tage * 1.0",
+   "particle_effects": {
+    "0.3333": [
+     {
+      "effect": "uc_jj_katana_slash4",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.156": {
+   "animation_length": 0.2667,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.1667": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.157": {
+   "animation_length": 0.2667,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.1667": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.158": {
+   "animation_length": 0.2667,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.1667": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.159": {
+   "animation_length": 0.2667,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.1667": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.160": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.25": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.161": {
+   "animation_length": 0.3167,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.2167": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.162": {
+   "animation_length": 0.3167,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.2167": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.163": {
+   "animation_length": 0.3167,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.2167": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.164": {
+   "animation_length": 0.3167,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.2167": [
+     {
+      "effect": "uc_air_pierce_s",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.165": {
+   "animation_length": 0.425,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.325": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.166": {
+   "animation_length": 0.4333,
+   "anim_time_update": "v.uc_tage * 1.0",
+   "particle_effects": {
+    "0.3333": [
+     {
+      "effect": "uc_jj_katana_slash4",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.167": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.25": [
+     {
+      "effect": "uc_air_pierce_l",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_lb",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.168": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.25": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.169": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.25": [
+     {
+      "effect": "uc_air_pierce_l",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_lb",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.170": {
+   "animation_length": 0.35,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.25": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.171": {
+   "animation_length": 0.6,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.5": [
+     {
+      "effect": "uc_air_pierce_l",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_lb",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.172": {
+   "animation_length": 0.425,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.325": [
+     {
+      "effect": "uc_air_pierce_l",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_lb",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.173": {
+   "animation_length": 0.425,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.325": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.174": {
+   "animation_length": 0.425,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.325": [
+     {
+      "effect": "uc_air_pierce_l",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_lb",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.175": {
+   "animation_length": 0.425,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.325": [
+     {
+      "effect": "uc_jj_katana_slash1",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.176": {
+   "animation_length": 0.75,
+   "anim_time_update": "v.uc_tage * 1.25",
+   "particle_effects": {
+    "0.65": [
+     {
+      "effect": "uc_air_pierce_l",
+      "locator": "forward_locator2"
+     },
+     {
+      "effect": "uc_air_pierce_lb",
+      "locator": "forward_locator2"
+     }
+    ]
+   }
+  },
+  "animation.uc.trail.177": {
+   "animation_length": 0.4333,
+   "anim_time_update": "v.uc_tage * 1.0",
+   "particle_effects": {
+    "0.3333": [
+     {
+      "effect": "uc_jj_katana_slash1d",
+      "locator": "uc_tr_o"
+     }
+    ]
+   }
+  }
+ }
+}

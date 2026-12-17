@@ -1,0 +1,72 @@
+{
+ "format_version": "1.20.80",
+ "minecraft:item": {
+  "description": {
+   "identifier": "fc:silver_axe",
+   "menu_category": {
+    "category": "none"
+   }
+  },
+  "components": {
+   "minecraft:max_stack_size": 1,
+   "minecraft:hand_equipped": true,
+   "minecraft:durability": {
+    "max_durability": 251,
+    "damage_chance": {
+     "min": 60,
+     "max": 100
+    }
+   },
+   "minecraft:digger": {
+    "use_efficiency": true,
+    "destroy_speeds": [
+     {
+      "speed": 6,
+      "block": {
+       "tags": "q.any_tag('minecraft:is_axe_item_destructible')"
+      }
+     }
+    ]
+   },
+   "minecraft:tags": {
+    "tags": [
+     "fc:is_silver",
+     "minecraft:is_axe"
+    ]
+   },
+   "minecraft:custom_components": [
+    "fc:silver_extra_damage",
+    "fc:tool_durability"
+   ],
+   "minecraft:damage": 5,
+   "minecraft:enchantable": {
+    "value": 14,
+    "slot": "axe"
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "fc:silver_axe"
+      ],
+      "repair_amount": "context.other->query.remaining_durability+0.12*context.other->query.max_durability"
+     },
+     {
+      "items": [
+       "fc:silver_ingot"
+      ],
+      "repair_amount": "query.max_durability*0.25"
+     }
+    ]
+   },
+   "minecraft:icon": {
+    "textures": {
+     "default": "silveraxe"
+    }
+   },
+   "minecraft:display_name": {
+    "value": "Silver Axe\n\n\u00a7o\u00a77+4 Piercing damage against Undead Creatures"
+   }
+  }
+ }
+}

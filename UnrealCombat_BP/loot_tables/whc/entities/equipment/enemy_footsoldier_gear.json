@@ -1,0 +1,62 @@
+{
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "item",
+     "name": "pa:deathguarduni",
+     "weight": 30
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "max": 3,
+    "min": 2
+   },
+   "entries": [
+    {
+     "type": "item",
+     "name": "pa:powersword",
+     "weight": 20,
+     "functions": [
+      {
+       "function": "enchant_random_gear",
+       "chance": 0.5
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:shield",
+     "weight": 3
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "max": 5,
+    "min": 4
+   },
+   "entries": [
+    {
+     "type": "loot_table",
+     "name": "loot_tables/entities/armor_set_norman.json"
+    },
+    {
+     "type": "loot_table",
+     "name": "loot_tables/entities/armor_set_platemail.json"
+    },
+    {
+     "type": "loot_table",
+     "name": "loot_tables/entities/armor_set_chainmail.json"
+    },
+    {
+     "type": "loot_table",
+     "name": "loot_tables/entities/armor_set_xiii.json"
+    }
+   ]
+  }
+ ]
+}

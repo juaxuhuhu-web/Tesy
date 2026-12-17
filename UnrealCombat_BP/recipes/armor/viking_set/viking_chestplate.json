@@ -1,0 +1,38 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_viking_chestplate"
+  },
+  "tags": [
+   "uc_armour"
+  ],
+  "pattern": [
+   "B B",
+   "CDC",
+   "AAA"
+  ],
+  "key": {
+   "A": {
+    "item": "lua_ma:leather_plate"
+   },
+   "B": {
+    "item": "minecraft:iron_ingot"
+   },
+   "C": {
+    "item": "minecraft:wool"
+   },
+   "D": {
+    "item": "minecraft:leather"
+   }
+  },
+  "unlock": {
+   "context": "AlwaysUnlocked"
+  },
+  "result": [
+   {
+    "item": "lua_ma:lua_ma_viking_chestplate"
+   }
+  ]
+ }
+}

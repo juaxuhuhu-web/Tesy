@@ -1,0 +1,80 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "uc:fallen",
+   "materials": {
+    "default": "skeleton",
+    "armor": "armor"
+   },
+   "textures": {
+    "skeleton": "textures/entity/skeleton/skeleton",
+    "zombie": "textures/entity/zombie/zombie",
+    "sword": "textures/entity/uc_npc_sword",
+    "a_knight": "textures/models/armor/uc_knight",
+    "a_templar": "textures/models/armor/uc_templar",
+    "a_shogun": "textures/models/armor/uc_shogun"
+   },
+   "geometry": {
+    "skeleton": "geometry.skeleton.v1.8",
+    "zombie": "geometry.zombie.v1.8",
+    "sword": "geometry.uc_npc_sword",
+    "a_helmet": "geometry.uc_fallen_helmet",
+    "a_chestplate": "geometry.uc_fallen_chestplate",
+    "a_leggings": "geometry.uc_fallen_leggings",
+    "a_boots": "geometry.uc_fallen_boots"
+   },
+   "animations": {
+    "back": "animation.uc.fallen.back",
+    "face": "animation.uc.fallen.face",
+    "slumped": "animation.uc.fallen.slumped",
+    "kneel": "animation.uc.fallen.kneel",
+    "side": "animation.uc.fallen.side"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "back": "query.mark_variant == 0"
+     },
+     {
+      "face": "query.mark_variant == 2"
+     },
+     {
+      "slumped": "query.mark_variant == 1 || query.mark_variant == 5"
+     },
+     {
+      "kneel": "query.mark_variant == 3"
+     },
+     {
+      "side": "query.mark_variant == 4"
+     }
+    ],
+    "initialize": [
+     "variable.is_first_person = 0.0;"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.uc_fallen_body",
+    {
+     "controller.render.uc_fallen_sword": "query.mark_variant == 0 || query.mark_variant == 2 || query.mark_variant == 3"
+    },
+    {
+     "controller.render.uc_fallen_helmet": "query.mark_variant == 0 || query.mark_variant == 1 || query.mark_variant == 3 || query.mark_variant == 4 || query.mark_variant == 5"
+    },
+    {
+     "controller.render.uc_fallen_chestplate": "query.mark_variant == 0 || query.mark_variant == 1 || query.mark_variant == 3 || query.mark_variant == 4"
+    },
+    {
+     "controller.render.uc_fallen_leggings": "query.mark_variant == 0 || query.mark_variant == 4"
+    },
+    {
+     "controller.render.uc_fallen_boots": "query.mark_variant == 0 || query.mark_variant == 3"
+    }
+   ],
+   "spawn_egg": {
+    "base_color": "#d8d4c4",
+    "overlay_color": "#6a6e74"
+   }
+  }
+ }
+}

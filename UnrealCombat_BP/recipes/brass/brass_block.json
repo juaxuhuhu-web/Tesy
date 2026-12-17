@@ -1,0 +1,27 @@
+{
+	"format_version": "1.16.100",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "fc:brass_block_from_ingot"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"pattern": [
+			"XXX",
+			"XXX",
+			"XXX"
+		],
+		"key": {
+			"X": {
+				"item": "fc:brass_ingot"
+			}
+		},
+		"result": [
+			{
+				"item": "fc:brass_block",
+				"count": 1
+			}
+		]
+	}
+}

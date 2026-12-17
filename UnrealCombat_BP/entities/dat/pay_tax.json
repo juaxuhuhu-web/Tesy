@@ -1,0 +1,62 @@
+{
+	"format_version": "1.18.0",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "dat:pay_tax",
+			"is_spawnable": false,
+			"is_summonable": true,
+			"is_experimental": false
+		},
+		"component_groups": {
+			"timer": {
+				"minecraft:timer": {
+					"time": 1.5,
+					"time_down_event": {
+						"event": "loot",
+						"target": "self"
+					}
+				}
+			}
+		},
+		"components": {
+			"minecraft:type_family": {
+				"family": [
+					"pay_tax"
+				]
+			},
+			"minecraft:collision_box": {
+				"width": 0.1,
+				"height": 0.1
+			},
+			"minecraft:health": {
+				"value": 6,
+				"max": 6
+			},
+			"minecraft:persistent": { 
+			},
+			"minecraft:loot": {
+				"table": "loot_tables/dat/pay_tax.json"
+			},
+			"minecraft:conditional_bandwidth_optimization": {
+			}
+		},
+		"events": {
+			"minecraft:entity_spawned": {
+				"add": {
+					"component_groups": [
+						"timer"
+					]
+				}
+			},
+			"loot": {
+				"queue_command": {
+					"command": [
+						"tp @e[type=item,r=4] ~~-1~",
+						"kill @s",
+						"tp @e[type=item,r=5] ~~-1~"
+					]
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,2447 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.uc.vis.katana.drawing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 0 : 1",
+      "q.anim_time >= 0.54 ? 0 : 1",
+      "q.anim_time >= 0.54 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 0 : 1",
+      "q.anim_time >= 0.54 ? 0 : 1",
+      "q.anim_time >= 0.54 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.katana.sheathing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time < 0.84 ? 0 : 1",
+      "q.anim_time < 0.84 ? 0 : 1",
+      "q.anim_time < 0.84 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time < 0.84 ? 0 : 1",
+      "q.anim_time < 0.84 ? 0 : 1",
+      "q.anim_time < 0.84 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.katana.drawing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 0 : 1",
+      "q.anim_time >= 0.45 ? 0 : 1",
+      "q.anim_time >= 0.45 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 0 : 1",
+      "q.anim_time >= 0.45 ? 0 : 1",
+      "q.anim_time >= 0.45 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.katana.sheathing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time < 0.7 ? 0 : 1",
+      "q.anim_time < 0.7 ? 0 : 1",
+      "q.anim_time < 0.7 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time < 0.7 ? 0 : 1",
+      "q.anim_time < 0.7 ? 0 : 1",
+      "q.anim_time < 0.7 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.katana.drawing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 0 : 1",
+      "q.anim_time >= 0.36 ? 0 : 1",
+      "q.anim_time >= 0.36 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 0 : 1",
+      "q.anim_time >= 0.36 ? 0 : 1",
+      "q.anim_time >= 0.36 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.katana.sheathing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time < 0.56 ? 0 : 1",
+      "q.anim_time < 0.56 ? 0 : 1",
+      "q.anim_time < 0.56 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time < 0.56 ? 0 : 1",
+      "q.anim_time < 0.56 ? 0 : 1",
+      "q.anim_time < 0.56 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.fang.drawing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 0 : 1",
+      "q.anim_time >= 0.54 ? 0 : 1",
+      "q.anim_time >= 0.54 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 0 : 1",
+      "q.anim_time >= 0.54 ? 0 : 1",
+      "q.anim_time >= 0.54 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.fang.sheathing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time < 0.84 ? 0 : 1",
+      "q.anim_time < 0.84 ? 0 : 1",
+      "q.anim_time < 0.84 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time < 0.84 ? 0 : 1",
+      "q.anim_time < 0.84 ? 0 : 1",
+      "q.anim_time < 0.84 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.fang.drawing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 0 : 1",
+      "q.anim_time >= 0.45 ? 0 : 1",
+      "q.anim_time >= 0.45 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 0 : 1",
+      "q.anim_time >= 0.45 ? 0 : 1",
+      "q.anim_time >= 0.45 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.fang.sheathing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time < 0.7 ? 0 : 1",
+      "q.anim_time < 0.7 ? 0 : 1",
+      "q.anim_time < 0.7 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time < 0.7 ? 0 : 1",
+      "q.anim_time < 0.7 ? 0 : 1",
+      "q.anim_time < 0.7 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.fang.drawing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 0 : 1",
+      "q.anim_time >= 0.36 ? 0 : 1",
+      "q.anim_time >= 0.36 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 0 : 1",
+      "q.anim_time >= 0.36 ? 0 : 1",
+      "q.anim_time >= 0.36 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.fang.sheathing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time < 0.56 ? 0 : 1",
+      "q.anim_time < 0.56 ? 0 : 1",
+      "q.anim_time < 0.56 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time < 0.56 ? 0 : 1",
+      "q.anim_time < 0.56 ? 0 : 1",
+      "q.anim_time < 0.56 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.longsword.drawing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.longsword.sheathing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.longsword.drawing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.longsword.sheathing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.longsword.drawing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.longsword.sheathing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.machete.drawing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.machete.sheathing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.machete.drawing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.machete.sheathing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.machete.drawing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.machete.sheathing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.hatchet.drawing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.hatchet.sheathing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.hatchet.drawing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.hatchet.sheathing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.hatchet.drawing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.hatchet.sheathing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.machete.drawing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.machete.sheathing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.machete.drawing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.machete.sheathing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.machete.drawing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.machete.sheathing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.lance.drawing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.lance.sheathing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.lance.drawing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.lance.sheathing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.lance.drawing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.lance.sheathing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.nodachi.drawing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 0 : 1",
+      "q.anim_time >= 0.54 ? 0 : 1",
+      "q.anim_time >= 0.54 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 0 : 1",
+      "q.anim_time >= 0.54 ? 0 : 1",
+      "q.anim_time >= 0.54 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.nodachi.sheathing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time < 0.84 ? 0 : 1",
+      "q.anim_time < 0.84 ? 0 : 1",
+      "q.anim_time < 0.84 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time < 0.84 ? 0 : 1",
+      "q.anim_time < 0.84 ? 0 : 1",
+      "q.anim_time < 0.84 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.nodachi.drawing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 0 : 1",
+      "q.anim_time >= 0.45 ? 0 : 1",
+      "q.anim_time >= 0.45 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 0 : 1",
+      "q.anim_time >= 0.45 ? 0 : 1",
+      "q.anim_time >= 0.45 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.nodachi.sheathing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time < 0.7 ? 0 : 1",
+      "q.anim_time < 0.7 ? 0 : 1",
+      "q.anim_time < 0.7 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time < 0.7 ? 0 : 1",
+      "q.anim_time < 0.7 ? 0 : 1",
+      "q.anim_time < 0.7 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.nodachi.drawing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 0 : 1",
+      "q.anim_time >= 0.36 ? 0 : 1",
+      "q.anim_time >= 0.36 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 0 : 1",
+      "q.anim_time >= 0.36 ? 0 : 1",
+      "q.anim_time >= 0.36 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.nodachi.sheathing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time < 0.56 ? 0 : 1",
+      "q.anim_time < 0.56 ? 0 : 1",
+      "q.anim_time < 0.56 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time < 0.56 ? 0 : 1",
+      "q.anim_time < 0.56 ? 0 : 1",
+      "q.anim_time < 0.56 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.naginata.drawing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.naginata.sheathing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.naginata.drawing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.naginata.sheathing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.naginata.drawing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.naginata.sheathing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.yari.drawing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 0 : 1",
+      "q.anim_time >= 0.54 ? 0 : 1",
+      "q.anim_time >= 0.54 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 0 : 1",
+      "q.anim_time >= 0.54 ? 0 : 1",
+      "q.anim_time >= 0.54 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.yari.sheathing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time < 0.84 ? 0 : 1",
+      "q.anim_time < 0.84 ? 0 : 1",
+      "q.anim_time < 0.84 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time < 0.84 ? 0 : 1",
+      "q.anim_time < 0.84 ? 0 : 1",
+      "q.anim_time < 0.84 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.yari.drawing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 0 : 1",
+      "q.anim_time >= 0.45 ? 0 : 1",
+      "q.anim_time >= 0.45 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 0 : 1",
+      "q.anim_time >= 0.45 ? 0 : 1",
+      "q.anim_time >= 0.45 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.yari.sheathing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time < 0.7 ? 0 : 1",
+      "q.anim_time < 0.7 ? 0 : 1",
+      "q.anim_time < 0.7 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time < 0.7 ? 0 : 1",
+      "q.anim_time < 0.7 ? 0 : 1",
+      "q.anim_time < 0.7 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.yari.drawing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 0 : 1",
+      "q.anim_time >= 0.36 ? 0 : 1",
+      "q.anim_time >= 0.36 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 0 : 1",
+      "q.anim_time >= 0.36 ? 0 : 1",
+      "q.anim_time >= 0.36 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.vis.yari.sheathing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "uc_weapon_r": {
+     "scale": [
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0"
+     ]
+    },
+    "uc_weapon_l": {
+     "scale": [
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "q.anim_time < 0.56 ? 0 : 1",
+      "q.anim_time < 0.56 ? 0 : 1",
+      "q.anim_time < 0.56 ? 0 : 1"
+     ]
+    },
+    "uc_sheathed_l": {
+     "scale": [
+      "q.anim_time < 0.56 ? 0 : 1",
+      "q.anim_time < 0.56 ? 0 : 1",
+      "q.anim_time < 0.56 ? 0 : 1"
+     ]
+    },
+    "uc_sheath": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    },
+    "uc_sheath_l": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.kunai.drawing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.kunai.sheathing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.kunai.drawing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.kunai.sheathing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.kunai.drawing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.kunai.sheathing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.rondel.drawing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.rondel.sheathing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.rondel.drawing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.rondel.sheathing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.rondel.drawing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.rondel.sheathing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.tanto.drawing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0",
+      "q.anim_time >= 0.54 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.54 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.tanto.sheathing.n1": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0",
+      "q.anim_time < 0.84 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.84 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.tanto.drawing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0",
+      "q.anim_time >= 0.45 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.45 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.tanto.sheathing.n2": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0",
+      "q.anim_time < 0.7 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.7 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.tanto.drawing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0",
+      "q.anim_time >= 0.36 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time >= 0.36 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  },
+  "animation.uc.ekvis.tanto.sheathing.n3": {
+   "loop": "hold_on_last_frame",
+   "animation_length": 30,
+   "bones": {
+    "weapon": {
+     "scale": [
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0",
+      "q.anim_time < 0.56 ? 1 : 0"
+     ]
+    },
+    "uc_sheathed": {
+     "scale": [
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)",
+      "c.is_first_person ? 0 : (q.anim_time < 0.56 ? 0 : 1)"
+     ]
+    },
+    "uc_saya_root": {
+     "scale": [
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1",
+      "(c.is_first_person || q.is_owner_identifier_any('minecraft:item')) ? 0 : 1"
+     ]
+    }
+   }
+  }
+ }
+}

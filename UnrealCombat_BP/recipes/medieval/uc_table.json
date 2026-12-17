@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:table"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "PPP",
+   "S S",
+   "S S"
+  ],
+  "key": {
+   "P": {
+    "tag": "minecraft:planks"
+   },
+   "S": {
+    "item": "minecraft:stick"
+   }
+  },
+  "unlock": [
+   {
+    "tag": "minecraft:planks"
+   }
+  ],
+  "result": {
+   "item": "uc:table",
+   "count": 2
+  }
+ }
+}

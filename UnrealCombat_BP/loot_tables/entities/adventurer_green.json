@@ -1,0 +1,42 @@
+{
+ "pools": [
+  {
+   "rolls": 2,
+   "entries": [
+    {
+     "type": "item",
+     "name": "fc:silver_axe",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "enchant_random_gear",
+       "chance": 0.25
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "fc:silver_sword",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "enchant_random_gear",
+       "chance": 0.25
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:iron_sword",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "enchant_random_gear",
+       "chance": 0.25
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+  "format_version": "1.21.132",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "cc_mse25:all_rules_not_plains",
+      "places_feature": "cc_mse25:cc/mse25/a_structures_all/random_picker_all"
+    },
+    "conditions": {
+      "placement_pass": "after_surface_pass",
+      "minecraft:biome_filter": {
+        "all_of": [
+          {
+            "test": "has_biome_tag",
+            "operator": "!=",
+            "value": "desert"
+          },
+          {
+            "test": "has_biome_tag",
+            "operator": "!=",
+            "value": "mesa"
+          },
+          {
+            "test": "has_biome_tag",
+            "operator": "!=",
+            "value": "ice_plains"
+          },
+          {
+            "test": "has_biome_tag",
+            "operator": "!=",
+            "value": "plains"
+          },
+          {
+            "test": "has_biome_tag",
+            "operator": "!=",
+            "value": "beach"
+          },
+          {
+            "test": "has_biome_tag",
+            "operator": "!=",
+            "value": "nether"
+          }
+        ]
+      }
+    },
+    "distribution": {
+      "iterations": 5,
+      "x": {
+        "distribution": "fixed_grid",
+        "extent": [0, 15]
+      },
+      "z": {
+        "distribution": "fixed_grid",
+        "extent": [0, 15]
+      },
+      "y": "q.heightmap(v.worldx, v.worldz)",
+      "scatter_chance": {
+        "numerator": 1,
+        "denominator": 15
+      }
+    }
+  }
+}

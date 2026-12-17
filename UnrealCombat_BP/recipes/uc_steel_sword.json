@@ -1,0 +1,32 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:steel_sword"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "S",
+   "S",
+   "K"
+  ],
+  "key": {
+   "S": {
+    "item": "uc:steel_ingot"
+   },
+   "K": {
+    "item": "minecraft:stick"
+   }
+  },
+  "unlock": [
+   {
+    "item": "uc:steel_ingot"
+   }
+  ],
+  "result": {
+   "item": "uc:steel_sword"
+  }
+ }
+}

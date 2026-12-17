@@ -1,0 +1,25 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shapeless": {
+  "description": {
+   "identifier": "uc:carp_dark_beam"
+  },
+  "tags": [
+   "uc_carpenter"
+  ],
+  "ingredients": [
+   {
+    "tag": "minecraft:logs"
+   }
+  ],
+  "unlock": [
+   {
+    "item": "minecraft:stick"
+   }
+  ],
+  "result": {
+   "item": "uc:dark_beam",
+   "count": 2
+  }
+ }
+}

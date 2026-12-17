@@ -1,0 +1,66 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "fc:fc_mercenary",
+   "materials": {
+    "default": "pillager"
+   },
+   "textures": {
+    "skin_1": "textures/entities/mercenary_1",
+    "skin_2": "textures/entities/mercenary_2"
+   },
+   "geometry": {
+    "default": "geometry.fchuman"
+   },
+   "spawn_egg": {
+    "texture": "mercenary_spawn_egg"
+   },
+   "scripts": {
+    "scale": "0.9375",
+    "pre_animation": [
+     "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+     "variable.random=math.round(math.random(0,1));"
+    ],
+    "animate": [
+     "universal_controller",
+     "attack_controller",
+     "look_at_target_default",
+     "ride_controller",
+     {
+      "controller_crossbow_attack": "query.variant==2"
+     }
+    ]
+   },
+   "animations": {
+    "crossbow_hold": "animation.orc.crossbow_hold",
+    "ride_controller": "controller.animation.ochi_nekros.riding_controller",
+    "riding": "animation.ochi_nekros.riding",
+    "crossbow_charge": "animation.orc.crossbow_load",
+    "controller_crossbow_attack": "controller.animation.pillager.attack",
+    "pillager_root_controller": "controller.animation.pillager.root",
+    "riding.arms": "animation.humanoid.riding.arms",
+    "riding.legs": "animation.humanoid.riding.legs",
+    "humanoid_big_head": "animation.humanoid.big_head",
+    "humanoid_base_pose": "animation.humanoid.base_pose",
+    "look_at_target_default": "animation.geometry.default.loot_at_target",
+    "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+    "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+    "idle": "animation.Humanoid_base.idle",
+    "walk": "animation.Humanoid_base.walk",
+    "normal_attack": "animation.Humanoid_base.attack",
+    "normal_attack_2": "animation.Humanoid_base.attack",
+    "heavy_attack": "animation.Humanoid_base.attack",
+    "universal_controller": "controller.animation.orc_warrior.basic_controller",
+    "idle_controller": "controller.animation.orc_warrior.idle_controller",
+    "attack_controller": "controller.animation.orc_warrior.attack_controller",
+    "idle_roar_2": "animation.uc.noop",
+    "idle_roar_1": "animation.uc.noop"
+   },
+   "render_controllers": [
+    "controller.render.bandit"
+   ],
+   "enable_attachables": true
+  }
+ }
+}

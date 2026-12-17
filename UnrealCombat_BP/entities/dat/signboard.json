@@ -1,0 +1,444 @@
+{
+	"format_version": "1.18.0",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "dat:signboard",
+			"is_spawnable": true,
+			"is_summonable": true,
+			"is_experimental": false,
+			"animations": {
+				"collect": "animation.collect_item"
+			},
+			"scripts": {
+				"animate": [
+					{
+						"collect": "query.mark_variant==3"
+					}
+				]
+			}
+		},
+		"component_groups": {
+			"demolition": {
+				"minecraft:instant_despawn": {
+					"remove_child_entities": true
+				}
+			},
+			"none": {
+				"minecraft:mark_variant": {
+					"value": 0
+				},
+				"minecraft:type_family": {
+					"family": [
+						"signboard"
+					]
+				},
+				"minecraft:interact": {
+					"interactions": [
+						{
+							"use_item": true,
+							"interact_text": "HOUSE",
+							"on_interact": {
+								"filters": {
+									"all_of": [
+										{
+											"test": "has_equipment",
+											"subject": "other",
+											"operator": "equals",
+											"value": "minecraft:bed"
+										},
+										{
+											"test": "is_sneaking",
+											"subject": "player",
+											"operator": "equals",
+											"value": true
+										},
+										{
+											"test": "is_family",
+											"subject": "other",
+											"value": "player"
+										}
+									]
+								},
+								"event": "house_lvl1",
+								"target": "self"
+							}
+						},
+						{
+							"use_item": true,
+							"interact_text": "TREASURY",
+							"on_interact": {
+								"filters": {
+									"all_of": [
+										{
+											"test": "has_equipment",
+											"subject": "other",
+											"operator": "equals",
+											"value": "minecraft:emerald_block"
+										},
+										{
+											"test": "is_sneaking",
+											"subject": "player",
+											"operator": "equals",
+											"value": true
+										},
+										{
+											"test": "is_family",
+											"subject": "other",
+											"value": "player"
+										}
+									]
+								},
+								"event": "treasury",
+								"target": "self"
+							}
+						},
+						{
+							"use_item": true,
+							"interact_text": "DEMOLITION",
+							"on_interact": {
+								"filters": {
+									"all_of": [
+										{
+											"test": "has_equipment",
+											"subject": "other",
+											"operator": "equals",
+											"value": "minecraft:iron_axe"
+										},
+										{
+											"test": "is_sneaking",
+											"subject": "player",
+											"operator": "equals",
+											"value": true
+										},
+										{
+											"test": "is_family",
+											"subject": "other",
+											"value": "player"
+										}
+									]
+								},
+								"event": "demolition",
+								"target": "self"
+							}
+						}
+					]
+				}
+			},
+			"house_lvl1": {
+				"minecraft:mark_variant": {
+					"value": 1
+				},
+				"minecraft:timer": {
+					"time": [
+						120,
+						300
+					],
+					"looping": true,
+					"randomInterval": true,
+					"time_down_event": {
+						"event": "house",
+						"target": "self"
+					}
+				},
+				"minecraft:type_family": {
+					"family": [
+						"signboard",
+						"house"
+					]
+				},
+				"minecraft:interact": {
+					"interactions": [
+						{
+							"use_item": true,
+							"interact_text": "UPGRADE",
+							"on_interact": {
+								"filters": {
+									"all_of": [
+										{
+											"test": "has_equipment",
+											"subject": "other",
+											"operator": "equals",
+											"value": "minecraft:diamond_block"
+										},
+										{
+											"test": "is_sneaking",
+											"subject": "player",
+											"operator": "equals",
+											"value": true
+										},
+										{
+											"test": "is_family",
+											"subject": "other",
+											"value": "player"
+										}
+									]
+								},
+								"event": "house_lvl2",
+								"target": "self"
+							}
+						},
+						{
+							"use_item": true,
+							"interact_text": "DEMOLITION",
+							"on_interact": {
+								"filters": {
+									"all_of": [
+										{
+											"test": "has_equipment",
+											"subject": "other",
+											"operator": "equals",
+											"value": "minecraft:iron_axe"
+										},
+										{
+											"test": "is_sneaking",
+											"subject": "player",
+											"operator": "equals",
+											"value": true
+										},
+										{
+											"test": "is_family",
+											"subject": "other",
+											"value": "player"
+										}
+									]
+								},
+								"event": "demolition",
+								"target": "self"
+							}
+						}
+					]
+				}
+			},
+			"house_lvl2": {
+				"minecraft:mark_variant": {
+					"value": 2
+				},
+				"minecraft:timer": {
+					"time": [
+						60,
+						180
+					],
+					"looping": true,
+					"randomInterval": true,
+					"time_down_event": {
+						"event": "house",
+						"target": "self"
+					}
+				},
+				"minecraft:type_family": {
+					"family": [
+						"signboard",
+						"house"
+					]
+				},
+				"minecraft:interact": {
+					"interactions": [
+						{
+							"use_item": true,
+							"interact_text": "DEMOLITION",
+							"on_interact": {
+								"filters": {
+									"all_of": [
+										{
+											"test": "has_equipment",
+											"subject": "other",
+											"operator": "equals",
+											"value": "minecraft:iron_axe"
+										},
+										{
+											"test": "is_sneaking",
+											"subject": "player",
+											"operator": "equals",
+											"value": true
+										},
+										{
+											"test": "is_family",
+											"subject": "other",
+											"value": "player"
+										}
+									]
+								},
+								"event": "demolition",
+								"target": "self"
+							}
+						}
+					]
+				}
+			},
+			"treasury": {
+				"minecraft:timer": {
+					"time": [
+						600,
+						800
+					],
+					"looping": true,
+					"randomInterval": true,
+					"time_down_event": {
+						"event": "treasury_loot",
+						"target": "self"
+					}
+				},
+				"minecraft:mark_variant": {
+					"value": 3
+				},
+				"minecraft:item_hopper": {},
+				"minecraft:inventory": {
+					"inventory_size": 5,
+					"container_type": "minecart_hopper"
+				},
+				"minecraft:type_family": {
+					"family": [
+						"signboard",
+						"treasury"
+					]
+				},
+				"minecraft:interact": {
+					"interactions": [
+						{
+							"use_item": true,
+							"interact_text": "DEMOLITION",
+							"on_interact": {
+								"filters": {
+									"all_of": [
+										{
+											"test": "has_equipment",
+											"subject": "other",
+											"operator": "equals",
+											"value": "minecraft:iron_axe"
+										},
+										{
+											"test": "is_sneaking",
+											"subject": "player",
+											"operator": "equals",
+											"value": true
+										},
+										{
+											"test": "is_family",
+											"subject": "other",
+											"value": "player"
+										}
+									]
+								},
+								"event": "demolition",
+								"target": "self"
+							}
+						}
+					]
+				}
+			}
+		},
+		"components": {
+			"minecraft:collision_box": {
+				"width": 0.6,
+				"height": 1.9
+			},
+			"minecraft:type_family": {
+				"family": [
+					"signboard"
+				]
+			},
+			"minecraft:knockback_resistance": {
+				"value": 2
+			},
+			"minecraft:conditional_bandwidth_optimization": {},
+			"minecraft:health": {
+				"value": 100,
+				"max": 100
+			},
+			"minecraft:hurt_on_condition": {
+				"damage_conditions": [
+					{
+						"filters": {
+							"test": "in_lava",
+							"subject": "self",
+							"operator": "==",
+							"value": true
+						},
+						"cause": "lava",
+						"damage_per_tick": 100
+					}
+				]
+			},
+			"minecraft:physics": {},
+			"minecraft:pushable": {
+				"is_pushable": false,
+				"is_pushable_by_piston": false
+			},
+			"minecraft:follow_range": {
+				"value": 64
+			}
+		},
+		"events": {
+			"demolition": {
+				"add": {
+					"component_groups": [
+						"demolition"
+					]
+				}
+			},
+			"house_lvl1": {
+				"remove": {
+					"component_groups": [
+						"house_lvl2",
+						"treasury",
+						"none"
+					]
+				},
+				"add": {
+					"component_groups": [
+						"house_lvl1"
+					]
+				}
+			},
+			"house_lvl2": {
+				"remove": {
+					"component_groups": [
+						"house_lvl1",
+						"treasury",
+						"none"
+					]
+				},
+				"add": {
+					"component_groups": [
+						"house_lvl2"
+					]
+				}
+			},
+			"treasury": {
+				"remove": {
+					"component_groups": [
+						"house_lvl2",
+						"house_lvl1",
+						"none"
+					]
+				},
+				"add": {
+					"component_groups": [
+						"treasury"
+					]
+				}
+			},
+			"house": {
+				"queue_command": {
+					"command": [
+						"execute as @s at @s run summon dat:human ~~1~"
+					]
+				}
+			},
+			"treasury_loot": {
+				"queue_command": {
+					"command": [
+						"execute as @s at @s run event entity @e[family=can_pay_tax,r=50] pay_tax"
+					]
+				}
+			},
+			"minecraft:entity_spawned": {
+				"add": {
+					"component_groups": [
+						"none"
+					]
+				}
+			}
+		}
+	}
+}

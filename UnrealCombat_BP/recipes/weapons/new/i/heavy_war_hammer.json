@@ -1,0 +1,32 @@
+{
+	"format_version": "1.20.10",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "lua_ma:heavy_war_hammer"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"pattern": [
+            "AAA",
+			"ABA",
+            "B  "
+		],
+		"key": {
+            "A": {
+				"item": "minecraft:iron_block"
+			},
+			"B": {
+				"item": "minecraft:stick"
+			}
+		},
+        "unlock": {
+            "context": "AlwaysUnlocked"
+          },
+		"result": [
+			{
+				"item": "lua_ma:heavy_war_hammer"
+			}
+		]
+	}
+}

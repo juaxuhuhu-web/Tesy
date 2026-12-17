@@ -1,0 +1,72 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "knights:armet_helm_black",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "enchant_random_gear",
+              "chance": 0.25
+            }
+          ],
+          "pools": [
+            {
+              "conditions": [
+                {
+                  "condition": "random_difficulty_chance",
+                  "default_chance": 1,
+                  "peaceful": 0,
+                  "hard": 1
+                }
+              ],
+              "rolls": 1,
+              "entries": [
+                {
+                  "type": "item",
+                  "name": "knights:knight_armour",
+                  "weight": 1,
+                  "functions": [
+                    {
+                      "function": "enchant_random_gear",
+                      "chance": 0.25
+                    }
+                  ],
+                  "pools": [
+                    {
+                      "conditions": [
+                        {
+                          "condition": "random_difficulty_chance",
+                          "default_chance": 1,
+                          "peaceful": 0,
+                          "hard": 1
+                        }
+                      ],
+                      "rolls": 1,
+                      "entries": [
+                        {
+                          "type": "item",
+                          "name": "knights:knight_leggings",
+                          "weight": 1,
+                          "functions": [
+                            {
+                              "function": "enchant_random_gear",
+                              "chance": 0.25
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "format_version":"1.10.0",
+  "animation_controllers":{
+    "controller.animation.siege_sound":{
+      "initial_state":"default",
+      "states":{
+        "default":{
+          "transitions":[
+            { "playsound": "query.is_charged" }
+          ]
+        },
+        "playsound":{
+          "on_entry":[
+            "/playsound siege.catapult_shooting @a[r=8]"
+          ],
+          "transitions":[
+            { "default":"!query.is_charged" }
+          ]
+        }
+      }
+    }
+  }
+}

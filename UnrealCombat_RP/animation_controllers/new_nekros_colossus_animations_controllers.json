@@ -1,0 +1,70 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.nekros_colossus.attacks": {
+			"states": {
+				"default": {
+					"transitions": [
+						{
+							"normal_attack": "query.variant == 5 && query.is_delayed_attacking == 1"
+						},
+						{
+							"heavy_attack": "query.variant == 6 && query.is_delayed_attacking == 1"
+						},
+						{
+							"heavy_claw_attack": "query.variant == 7 && query.is_delayed_attacking == 1"
+						},
+						{
+							"claw_attack": "query.variant == 9 && query.is_delayed_attacking == 1"
+						}
+					],
+					"blend_transition": 0.4
+				},
+				"normal_attack": {
+					"animations": [
+						"normal_attack"
+					],
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking"
+						}
+					],
+					"blend_transition": 0.4
+				},
+				"heavy_attack": {
+					"animations": [
+						"heavy_attack"
+					],
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking"
+						}
+					],
+					"blend_transition": 0.4
+				},
+				"heavy_claw_attack": {
+					"animations": [
+						"heavy_claw_attack"
+					],
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking"
+						}
+					],
+					"blend_transition": 0.4
+				},
+				"claw_attack": {
+					"animations": [
+						"claw_attack"
+					],
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking"
+						}
+					],
+					"blend_transition": 0.4
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,29 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_dark_royal_chestplate"
+  },
+  "tags": [
+   "uc_armour"
+  ],
+  "pattern": [
+   "A A",
+   "AAA",
+   "AAA"
+  ],
+  "key": {
+   "A": {
+    "item": "lua_ma:infernal_metal_plate"
+   }
+  },
+  "unlock": {
+   "context": "AlwaysUnlocked"
+  },
+  "result": [
+   {
+    "item": "lua_ma:lua_ma_dark_royal_chestplate"
+   }
+  ]
+ }
+}

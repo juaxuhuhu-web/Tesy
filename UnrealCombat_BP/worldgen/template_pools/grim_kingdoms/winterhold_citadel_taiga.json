@@ -1,0 +1,18 @@
+{
+ "format_version": "1.21.20",
+ "minecraft:template_pool": {
+  "description": {
+   "identifier": "grim_kingdoms:winterhold_citadel_taiga"
+  },
+  "elements": [
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "grim_kingdoms/taiga/winterhold_citadel_taiga"
+    },
+    "weight": 1,
+    "projection": "minecraft:rigid"
+   }
+  ]
+ }
+}

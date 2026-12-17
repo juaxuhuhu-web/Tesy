@@ -1,0 +1,14 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_furnace": {
+  "description": {
+   "identifier": "uc:smelt_raw_tamahagane"
+  },
+  "tags": [
+   "furnace",
+   "blast_furnace"
+  ],
+  "input": "uc:raw_tamahagane",
+  "output": "uc:tamahagane_ingot"
+ }
+}

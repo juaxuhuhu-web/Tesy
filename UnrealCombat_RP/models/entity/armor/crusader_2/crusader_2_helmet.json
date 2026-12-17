@@ -1,0 +1,33 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.lua_ma.crusader_2_helmet",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "head",
+					"pivot": [0, 24, 0],
+					"cubes": [
+						{"origin": [-4, 24, -4], "size": [8, 10, 8], "inflate": 0.6, "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "bone",
+					"parent": "head",
+					"pivot": [3.35952, 27.2, 4.5],
+					"rotation": [1.5, 2.5, 0],
+					"cubes": [
+						{"origin": [-4.62939, 25.1, -1.9], "size": [3.9, 8, 3], "inflate": 1.2, "pivot": [0.27061, 24.1, 3.1], "rotation": [0, -45, 0], "uv": [48, 64]}
+					]
+				}
+			]
+		}
+	]
+}

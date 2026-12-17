@@ -1,0 +1,100 @@
+{
+ "pools": [
+  {
+   "rolls": 1,
+   "conditions": [
+    {
+     "condition": "match_tool",
+     "item": "fc:silver_pickaxe",
+     "count": 1
+    }
+   ],
+   "entries": [
+    {
+     "type": "item",
+     "name": "fc:raw_silver"
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "conditions": [
+    {
+     "condition": "match_tool",
+     "item": "minecraft:netherite_pickaxe",
+     "count": 1
+    }
+   ],
+   "entries": [
+    {
+     "type": "item",
+     "name": "fc:raw_silver"
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "conditions": [
+    {
+     "condition": "match_tool",
+     "item": "minecraft:diamond_pickaxe",
+     "count": 1
+    }
+   ],
+   "entries": [
+    {
+     "type": "item",
+     "name": "fc:raw_silver"
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "conditions": [
+    {
+     "condition": "match_tool",
+     "item": "minecraft:iron_pickaxe",
+     "count": 1
+    }
+   ],
+   "entries": [
+    {
+     "type": "item",
+     "name": "fc:raw_silver"
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "conditions": [
+    {
+     "condition": "match_tool",
+     "item": "minecraft:stone_pickaxe",
+     "count": 1
+    }
+   ],
+   "entries": [
+    {
+     "type": "item",
+     "name": "fc:raw_silver"
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "conditions": [
+    {
+     "condition": "match_tool",
+     "item": "minecraft:copper_pickaxe",
+     "count": 1
+    }
+   ],
+   "entries": [
+    {
+     "type": "item",
+     "name": "fc:raw_silver"
+    }
+   ]
+  }
+ ]
+}

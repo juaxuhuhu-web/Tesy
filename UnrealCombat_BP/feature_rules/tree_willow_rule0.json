@@ -1,0 +1,63 @@
+{
+ "format_version": "1.13.0",
+ "minecraft:feature_rules": {
+  "description": {
+   "identifier": "uc:tree_willow_rule0",
+   "places_feature": "uc:tree_willow_pick0"
+  },
+  "conditions": {
+   "placement_pass": "after_surface_pass",
+   "minecraft:biome_filter": [
+    {
+     "all_of": [
+      {
+       "any_of": [
+        {
+         "test": "has_biome_tag",
+         "value": "swamp"
+        }
+       ]
+      },
+      {
+       "test": "has_biome_tag",
+       "operator": "!=",
+       "value": "desert"
+      },
+      {
+       "test": "has_biome_tag",
+       "operator": "!=",
+       "value": "mesa"
+      },
+      {
+       "test": "has_biome_tag",
+       "operator": "!=",
+       "value": "beach"
+      }
+     ]
+    }
+   ]
+  },
+  "distribution": {
+   "iterations": 1,
+   "scatter_chance": {
+    "numerator": 1,
+    "denominator": 2
+   },
+   "x": {
+    "distribution": "uniform",
+    "extent": [
+     0,
+     15
+    ]
+   },
+   "y": "q.heightmap(v.worldx, v.worldz) - 2",
+   "z": {
+    "distribution": "uniform",
+    "extent": [
+     0,
+     15
+    ]
+   }
+  }
+ }
+}

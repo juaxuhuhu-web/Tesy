@@ -1,0 +1,47 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.training_dummy_model",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "all",
+					"pivot": [0, -1, 0]
+				},
+				{
+					"name": "stick",
+					"parent": "all",
+					"pivot": [0, -1, 0],
+					"cubes": [
+						{"origin": [-1, 0, -1], "size": [2, 12, 2], "uv": [16, 38]}
+					]
+				},
+				{
+					"name": "body",
+					"parent": "stick",
+					"pivot": [0, 10.26667, -1],
+					"cubes": [
+						{"origin": [-3, 15, -3], "size": [6, 5, 6], "uv": [31, 11]},
+						{"origin": [-3, 10, -3], "size": [6, 5, 6], "uv": [-1, 27]},
+						{"origin": [-3, 7, -3], "size": [6, 3, 6], "uv": [35, -2]}
+					]
+				},
+				{
+					"name": "head",
+					"parent": "body",
+					"pivot": [0, 20, -1],
+					"cubes": [
+						{"origin": [-3, 20, -3], "size": [6, 8, 6], "uv": [3, 15]}
+					]
+				}
+			]
+		}
+	]
+}

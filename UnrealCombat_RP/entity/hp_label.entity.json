@@ -1,0 +1,25 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "uc:hp_label",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/ui/uc_hp_bg"
+   },
+   "geometry": {
+    "default": "geometry.uc.empty"
+   },
+   "render_controllers": [
+    "controller.render.default"
+   ],
+   "scripts": {
+    "initialize": [
+     "variable.is_first_person = 0.0;"
+    ]
+   }
+  }
+ }
+}

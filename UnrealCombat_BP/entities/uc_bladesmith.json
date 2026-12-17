@@ -1,0 +1,155 @@
+{
+ "format_version": "1.21.40",
+ "minecraft:entity": {
+  "description": {
+   "identifier": "uc:bladesmith",
+   "is_spawnable": true,
+   "is_summonable": true
+  },
+  "components": {
+   "minecraft:type_family": {
+    "family": [
+     "smith",
+     "uc_npc",
+     "mob"
+    ]
+   },
+   "minecraft:health": {
+    "value": 40,
+    "max": 40
+   },
+   "minecraft:collision_box": {
+    "width": 0.6,
+    "height": 1.9
+   },
+   "minecraft:physics": {},
+   "minecraft:pushable": {
+    "is_pushable": true,
+    "is_pushable_by_piston": true
+   },
+   "minecraft:movement": {
+    "value": 0.22
+   },
+   "minecraft:navigation.walk": {
+    "avoid_water": true,
+    "can_open_doors": true,
+    "can_pass_doors": true
+   },
+   "minecraft:movement.basic": {},
+   "minecraft:jump.static": {},
+   "minecraft:can_climb": {},
+   "minecraft:nameable": {},
+   "minecraft:persistent": {},
+   "minecraft:variant": {
+    "value": 0
+   },
+   "minecraft:home": {
+    "restriction_radius": 6,
+    "restriction_type": "random_movement"
+   },
+   "minecraft:economy_trade_table": {
+    "display_name": "entity.uc:bladesmith.name",
+    "table": "trading/uc/bladesmith.json",
+    "new_screen": true,
+    "persist_trades": true
+   },
+   "minecraft:trade_resupply": {},
+   "minecraft:behavior.trade_with_player": {
+    "priority": 1
+   },
+   "minecraft:behavior.look_at_trading_player": {
+    "priority": 2
+   },
+   "minecraft:behavior.panic": {
+    "priority": 3,
+    "speed_multiplier": 1.2
+   },
+   "minecraft:behavior.move_towards_home_restriction": {
+    "priority": 4,
+    "speed_multiplier": 0.6
+   },
+   "minecraft:behavior.random_stroll": {
+    "priority": 6,
+    "speed_multiplier": 0.5,
+    "interval": 400,
+    "xz_dist": 3
+   },
+   "minecraft:behavior.look_at_player": {
+    "priority": 7,
+    "look_distance": 6,
+    "probability": 0.04
+   },
+   "minecraft:behavior.random_look_around": {
+    "priority": 8
+   },
+   "minecraft:behavior.open_door": {
+    "priority": 5,
+    "close_door_after": true
+   },
+   "minecraft:annotation.open_door": {}
+  },
+  "component_groups": {
+   "uc_life_day": {
+    "minecraft:behavior.move_to_block": {
+     "priority": 5,
+     "tick_interval": 20,
+     "search_range": 16,
+     "search_height": 4,
+     "goal_radius": 1.6,
+     "stay_duration": 400,
+     "start_chance": 0.6,
+     "target_selection_method": "nearest",
+     "target_blocks": [
+      "anvil",
+      "chipped_anvil",
+      "damaged_anvil",
+      "smithing_table",
+      "grindstone",
+      "uc:weapon_forge"
+     ]
+    }
+   },
+   "uc_life_night": {
+    "minecraft:behavior.move_to_block": {
+     "priority": 4,
+     "tick_interval": 20,
+     "search_range": 24,
+     "search_height": 4,
+     "goal_radius": 1.2,
+     "stay_duration": 2000,
+     "start_chance": 1.0,
+     "target_selection_method": "nearest",
+     "target_blocks": [
+      "bed"
+     ]
+    }
+   }
+  },
+  "events": {
+   "uc:life_day": {
+    "add": {
+     "component_groups": [
+      "uc_life_day"
+     ]
+    },
+    "remove": {
+     "component_groups": [
+      "uc_life_night"
+     ]
+    }
+   },
+   "uc:life_night": {
+    "add": {
+     "component_groups": [
+      "uc_life_night"
+     ]
+    },
+    "remove": {
+     "component_groups": [
+      "uc_life_day"
+     ]
+    }
+   }
+  }
+ }
+}

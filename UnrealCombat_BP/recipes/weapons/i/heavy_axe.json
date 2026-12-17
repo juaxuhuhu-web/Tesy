@@ -1,0 +1,32 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "lua_ma:heavy_axe"
+  },
+  "tags": [
+   "uc_forge"
+  ],
+  "pattern": [
+   "AAA",
+   "ABA",
+   "BAA"
+  ],
+  "key": {
+   "A": {
+    "item": "minecraft:iron_ingot"
+   },
+   "B": {
+    "item": "minecraft:stick"
+   }
+  },
+  "unlock": {
+   "context": "AlwaysUnlocked"
+  },
+  "result": [
+   {
+    "item": "lua_ma:heavy_axe"
+   }
+  ]
+ }
+}

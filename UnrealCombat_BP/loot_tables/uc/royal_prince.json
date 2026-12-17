@@ -1,0 +1,183 @@
+{
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "item",
+     "name": "minecraft:written_book",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_book_contents",
+       "author": "The Prince",
+       "title": "The Prince's Diary",
+       "pages": [
+        "Tutor says I hold the sword like a farmer holds a hoe. Then he put me on my back in the dirt three times. Tomorrow I will watch his feet, not his blade.",
+        "Snuck up to the wall walk after supper. You can see the whole valley from the loops. The guard on the corner tower let me look through his spyglass.",
+        "Father watched me spar today. He said nothing, but he stayed till the end. Mother says that means he was pleased.",
+        "The captain let me draw a war bow. I could not pull it past my chin. One day I will. One day I will lead the archers on that wall myself.",
+        "Took my wooden sword to the drill ground and the soldiers made room for me. I lost every bout, but I did not drop my guard once."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "min": 3,
+    "max": 6
+   },
+   "entries": [
+    {
+     "type": "item",
+     "name": "uc:wooden_arming_sword",
+     "weight": 4
+    },
+    {
+     "type": "item",
+     "name": "uc:wooden_longsword",
+     "weight": 2
+    },
+    {
+     "type": "item",
+     "name": "minecraft:bow",
+     "weight": 3
+    },
+    {
+     "type": "item",
+     "name": "minecraft:arrow",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 6,
+        "max": 16
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:leather_chestplate",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.35,
+        "max": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:leather_helmet",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.35,
+        "max": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:apple",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:bread",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:map",
+     "weight": 2
+    },
+    {
+     "type": "item",
+     "name": "minecraft:book",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:feather",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "uc:silver_coin",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 2,
+        "max": 6
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:spyglass",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "minecraft:saddle",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "minecraft:lead",
+     "weight": 2
+    }
+   ]
+  }
+ ]
+}

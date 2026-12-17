@@ -1,0 +1,1 @@
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "lua_ma:lua_ma_srvijaya_helmet"}, "tags": ["uc_armour"], "pattern": ["ABA", "A A"], "key": {"A": {"item": "uc:dark_steel_ingot"}, "B": {"item": "lua_ma:copper_plate"}}, "unlock": {"context": "AlwaysUnlocked"}, "result": [{"item": "lua_ma:lua_ma_srvijaya_helmet"}]}}

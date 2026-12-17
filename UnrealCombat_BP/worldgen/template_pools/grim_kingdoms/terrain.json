@@ -1,0 +1,107 @@
+{
+ "format_version": "1.21.20",
+ "minecraft:template_pool": {
+  "description": {
+   "identifier": "grim_kingdoms:terrain"
+  },
+  "elements": [
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "grim_kingdoms/snowy/terrain/terrain1"
+    },
+    "weight": 1,
+    "projection": "minecraft:rigid"
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "grim_kingdoms/snowy/terrain/path1"
+    },
+    "weight": 1,
+    "projection": "minecraft:terrain_matching"
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "grim_kingdoms/snowy/terrain/path2"
+    },
+    "weight": 1,
+    "projection": "minecraft:terrain_matching"
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "grim_kingdoms/snowy/terrain/path3"
+    },
+    "weight": 1,
+    "projection": "minecraft:terrain_matching"
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "grim_kingdoms/snowy/terrain/path4"
+    },
+    "weight": 1,
+    "projection": "minecraft:terrain_matching"
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "grim_kingdoms/snowy/terrain/path5"
+    },
+    "weight": 1,
+    "projection": "minecraft:terrain_matching"
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "grim_kingdoms/snowy/terrain/path6"
+    },
+    "weight": 1,
+    "projection": "minecraft:terrain_matching"
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "grim_kingdoms/snowy/terrain/path7"
+    },
+    "weight": 1,
+    "projection": "minecraft:terrain_matching"
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "grim_kingdoms/snowy/terrain/path8"
+    },
+    "weight": 1,
+    "projection": "minecraft:terrain_matching"
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "grim_kingdoms/snowy/terrain/path9"
+    },
+    "weight": 1,
+    "projection": "minecraft:terrain_matching"
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "grim_kingdoms/snowy/terrain/path10"
+    },
+    "weight": 1,
+    "projection": "minecraft:terrain_matching"
+   },
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "grim_kingdoms/snowy/terrain/path11"
+    },
+    "weight": 1,
+    "projection": "minecraft:terrain_matching"
+   }
+  ],
+  "fallback": "grim_kingdoms:terrain"
+ }
+}

@@ -1,0 +1,27 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.lua_ma.scratch_helmet",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 5,
+				"visible_bounds_height": 4.5,
+				"visible_bounds_offset": [0, 1.75, 0]
+			},
+			"bones": [
+				{
+					"name": "head",
+					"pivot": [0, 24, 0],
+					"cubes": [
+						{"origin": [-4, 24, -4], "size": [8, 10, 8], "inflate": 0.6, "uv": [0, 0]},
+						{"origin": [-4, 24, -4], "size": [8, 10, 8], "inflate": 1, "uv": [0, 18]},
+						{"origin": [-4, 24, -5], "size": [6, 10, 6], "inflate": 0.2, "pivot": [0, 28, -1], "rotation": [0, -45, 0], "uv": [0, 85]},
+						{"origin": [-4, 24, -5], "size": [6, 10, 6], "inflate": 0.6, "pivot": [0, 28, -1], "rotation": [0, -45, 0], "uv": [0, 104]}
+					]
+				}
+			]
+		}
+	]
+}

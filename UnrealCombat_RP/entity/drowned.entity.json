@@ -1,0 +1,249 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "minecraft:drowned",
+   "min_engine_version": "1.16.0",
+   "materials": {
+    "default": "drowned"
+   },
+   "textures": {
+    "default": "textures/entity/zombie/drowned",
+    "baby": "textures/entity/zombie/drowned_baby"
+   },
+   "geometry": {
+    "default": "geometry.zombie.drowned.v1.16",
+    "baby": "geometry.zombie.baby"
+   },
+   "scripts": {
+    "pre_animation": [
+     "v.use_dedicated_baby_armor = true;",
+     "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+     "variable.riding_y_offset_baby_scaling = query.is_baby ? -0.5 : 0.0;",
+     "variable.riding_y_offset_with_respect_to_player = 1.0;",
+     "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+     "variable.unscaled_riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+     "variable.riding_y_offset = variable.riding_y_offset_baby_scaling * math.abs(variable.unscaled_riding_y_offset) + variable.unscaled_riding_y_offset + variable.riding_y_offset_baby_scaling * 0.2f;",
+     "v.uc_wk = (q.equipped_item_any_tag('slot.weapon.mainhand', 'uc:w_arming_sword') ? 1 : (q.equipped_item_any_tag('slot.weapon.mainhand', 'uc:w_fang') ? 2 : (q.equipped_item_any_tag('slot.weapon.mainhand', 'uc:w_hatchet') ? 3 : (q.equipped_item_any_tag('slot.weapon.mainhand', 'uc:w_katana') ? 4 : (q.equipped_item_any_tag('slot.weapon.mainhand', 'uc:w_kunai') ? 5 : (q.equipped_item_any_tag('slot.weapon.mainhand', 'uc:w_lance') ? 6 : (q.equipped_item_any_tag('slot.weapon.mainhand', 'uc:w_longsword') ? 7 : (q.equipped_item_any_tag('slot.weapon.mainhand', 'uc:w_machete') ? 8 : (q.equipped_item_any_tag('slot.weapon.mainhand', 'uc:w_naginata') ? 9 : (q.equipped_item_any_tag('slot.weapon.mainhand', 'uc:w_nodachi') ? 10 : (q.equipped_item_any_tag('slot.weapon.mainhand', 'uc:w_rondel') ? 11 : (q.equipped_item_any_tag('slot.weapon.mainhand', 'uc:w_tanto') ? 12 : (q.equipped_item_any_tag('slot.weapon.mainhand', 'uc:w_yari') ? 13 : 0)))))))))))));",
+     "v.uc_clk = (v.attack_time >= 0 && (v.uc_pat ?? -1) < 0) ? q.life_time : (v.uc_clk ?? -9);",
+     "v.uc_pat = v.attack_time ?? -1;",
+     "v.uc_bn = (q.life_time - v.uc_clk > 3 && q.life_time - v.uc_bt > 3) ? 1 : v.uc_bn;"
+    ],
+    "animate": [
+     "look_at_target",
+     {
+      "move": "!v.uc_ow && !v.uc_pl"
+     },
+     {
+      "riding.body": "query.is_riding"
+     },
+     {
+      "riding.arms": "query.is_riding"
+     },
+     {
+      "riding.legs": "query.is_riding"
+     },
+     {
+      "holding": "!v.uc_ow"
+     },
+     {
+      "charging": "(query.is_charging) && !v.uc_ow"
+     },
+     {
+      "attack_controller": "!v.uc_ow"
+     },
+     {
+      "brandish_spear": "(variable.is_brandishing_spear) && !v.uc_ow"
+     },
+     {
+      "bob": "!v.uc_ow && !v.uc_pl"
+     },
+     {
+      "damage_nearby_mobs": "variable.damage_nearby_mobs"
+     },
+     {
+      "use_item_progress": "( variable.use_item_interval_progress > 0.0 ) || ( variable.use_item_startup_progress > 0.0 )"
+     },
+     {
+      "swimming": "variable.swim_amount > 0.0"
+     },
+     "uc_vm"
+    ],
+    "should_update_effects_offscreen": "1.0",
+    "scale": "query.is_baby ? 2.0 : 1.0",
+    "variables": {
+     "variable.use_dedicated_baby_armor": "public"
+    },
+    "initialize": [
+     "v.uc_pl = 0;",
+     "v.uc_ow = 0;",
+     "v.uc_fr = 0;",
+     "v.uc_bn = 1;",
+     "v.uc_clk = -9;",
+     "v.uc_pat = -1;",
+     "v.uc_bt = -9;",
+     "v.uc_wk = 0;"
+    ]
+   },
+   "animations": {
+    "humanoid_big_head": "animation.humanoid.big_head",
+    "look_at_target": "controller.animation.humanoid.look_at_target",
+    "look_at_target_default": "animation.humanoid.look_at_target.default",
+    "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+    "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+    "move": "animation.humanoid.move",
+    "riding.arms": "animation.humanoid.riding.arms",
+    "riding.legs": "animation.humanoid.riding.legs",
+    "holding": "animation.humanoid.holding",
+    "brandish_spear": "animation.humanoid.brandish_spear",
+    "charging": "animation.humanoid.charging",
+    "bob": "animation.humanoid.bob",
+    "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+    "use_item_progress": "animation.humanoid.use_item_progress",
+    "attack_controller": "controller.animation.drowned.attack.rotations",
+    "zombie_attack_bare_hand": "animation.zombie.attack_bare_hand",
+    "attack_rotations": "animation.drowned.attack.rotations",
+    "swimming": "animation.zombie.swimming",
+    "riding.body": "animation.humanoid.riding.body",
+    "baby_zombie_attack_bare_hand": "animation.zombie.baby_attack_bare_hand",
+    "baby_attack_rotations": "animation.drowned.attack.baby_rotations",
+    "fa_walk_arms": "animation.uc.life.walk.arms",
+    "fa_walk_legs": "animation.uc.life.walk.legs",
+    "fa_run_arms": "animation.uc.life.run.arms",
+    "fa_run_legs": "animation.uc.life.run.legs",
+    "uc_vm": "controller.animation.uc.vmob.drowned",
+    "arming_sword_stance": "animation.uc.arming_sword.stance",
+    "arming_sword_walk": "animation.uc.arming_sword.walk",
+    "arming_sword_run": "animation.uc.arming_sword.run",
+    "arming_sword_a1": "animation.npcfx.uc.arming_sword.m1_1",
+    "arming_sword_a2": "animation.npcfx.uc.arming_sword.m1_2",
+    "arming_sword_a3": "animation.npcfx.uc.arming_sword.m1_3",
+    "arming_sword_a4": "animation.npcfx.uc.arming_sword.m1_4",
+    "arming_sword_a5": "animation.npcfx.uc.arming_sword.m1_5",
+    "fang_stance": "animation.uc.fang.stance",
+    "fang_walk": "animation.uc.fang.walk",
+    "fang_run": "animation.uc.fang.run",
+    "fang_a1": "animation.npcfx.uc.fang.m1_1",
+    "fang_a2": "animation.npcfx.uc.fang.m1_2",
+    "fang_a3": "animation.npcfx.uc.fang.m1_3",
+    "fang_a4": "animation.npcfx.uc.fang.m1_4",
+    "fang_a5": "animation.npcfx.uc.fang.m1_5",
+    "hatchet_a1": "animation.npcfx.uc.hatchet.m1_1",
+    "hatchet_a2": "animation.npcfx.uc.hatchet.m1_2",
+    "hatchet_a3": "animation.npcfx.uc.hatchet.m1_3",
+    "hatchet_a4": "animation.npcfx.uc.hatchet.m1_4",
+    "hatchet_a5": "animation.npcfx.uc.hatchet.m1_5",
+    "katana_stance": "animation.uc.katana.stance",
+    "katana_walk": "animation.uc.katana.walk",
+    "katana_run": "animation.uc.katana.run",
+    "katana_a1": "animation.npcfx.uc.katana.m1_1",
+    "katana_a2": "animation.npcfx.uc.katana.m1_2",
+    "katana_a3": "animation.npcfx.uc.katana.m1_3",
+    "katana_a4": "animation.npcfx.uc.katana.m1_4",
+    "katana_a5": "animation.npcfx.uc.katana.m1_5",
+    "kunai_a1": "animation.npcfx.uc.kunai.m1_1",
+    "kunai_a2": "animation.npcfx.uc.kunai.m1_2",
+    "kunai_a3": "animation.npcfx.uc.kunai.m1_3",
+    "kunai_a4": "animation.npcfx.uc.kunai.m1_4",
+    "kunai_a5": "animation.npcfx.uc.kunai.m1_5",
+    "lance_stance": "animation.uc.lance.stance",
+    "lance_walk": "animation.uc.lance.walk",
+    "lance_run": "animation.uc.lance.run",
+    "lance_a1": "animation.npcfx.uc.lance.m1_1",
+    "lance_a2": "animation.npcfx.uc.lance.m1_2",
+    "lance_a3": "animation.npcfx.uc.lance.m1_3",
+    "lance_a4": "animation.npcfx.uc.lance.m1_4",
+    "lance_a5": "animation.npcfx.uc.lance.m1_5",
+    "longsword_stance": "animation.uc.longsword.stance",
+    "longsword_walk": "animation.uc.longsword.walk",
+    "longsword_run": "animation.uc.longsword.run",
+    "longsword_a1": "animation.npcfx.uc.longsword.m1_1",
+    "longsword_a2": "animation.npcfx.uc.longsword.m1_2",
+    "longsword_a3": "animation.npcfx.uc.longsword.m1_3",
+    "longsword_a4": "animation.npcfx.uc.longsword.m1_4",
+    "longsword_a5": "animation.npcfx.uc.longsword.m1_5",
+    "machete_a1": "animation.npcfx.uc.machete.m1_1",
+    "machete_a2": "animation.npcfx.uc.machete.m1_2",
+    "machete_a3": "animation.npcfx.uc.machete.m1_3",
+    "machete_a4": "animation.npcfx.uc.machete.m1_4",
+    "machete_a5": "animation.npcfx.uc.machete.m1_5",
+    "naginata_stance": "animation.uc.naginata.stance",
+    "naginata_walk": "animation.uc.naginata.walk",
+    "naginata_run": "animation.uc.naginata.run",
+    "naginata_a1": "animation.npcfx.uc.naginata.m1_1",
+    "naginata_a2": "animation.npcfx.uc.naginata.m1_2",
+    "naginata_a3": "animation.npcfx.uc.naginata.m1_3",
+    "naginata_a4": "animation.npcfx.uc.naginata.m1_4",
+    "naginata_a5": "animation.npcfx.uc.naginata.m1_5",
+    "nodachi_stance": "animation.uc.nodachi.stance",
+    "nodachi_walk": "animation.uc.nodachi.walk",
+    "nodachi_run": "animation.uc.nodachi.run",
+    "nodachi_a1": "animation.npcfx.uc.nodachi.m1_1",
+    "nodachi_a2": "animation.npcfx.uc.nodachi.m1_2",
+    "nodachi_a3": "animation.npcfx.uc.nodachi.m1_3",
+    "nodachi_a4": "animation.npcfx.uc.nodachi.m1_4",
+    "nodachi_a5": "animation.npcfx.uc.nodachi.m1_5",
+    "rondel_a1": "animation.npcfx.uc.rondel.m1_1",
+    "rondel_a2": "animation.npcfx.uc.rondel.m1_2",
+    "rondel_a3": "animation.npcfx.uc.rondel.m1_3",
+    "rondel_a4": "animation.npcfx.uc.rondel.m1_4",
+    "rondel_a5": "animation.npcfx.uc.rondel.m1_5",
+    "tanto_a1": "animation.npcfx.uc.tanto.m1_1",
+    "tanto_a2": "animation.npcfx.uc.tanto.m1_2",
+    "tanto_a3": "animation.npcfx.uc.tanto.m1_3",
+    "tanto_a4": "animation.npcfx.uc.tanto.m1_4",
+    "tanto_a5": "animation.npcfx.uc.tanto.m1_5",
+    "yari_stance": "animation.uc.yari.stance",
+    "yari_walk": "animation.uc.yari.walk",
+    "yari_run": "animation.uc.yari.run",
+    "yari_a1": "animation.npcfx.uc.yari.m1_1",
+    "yari_a2": "animation.npcfx.uc.yari.m1_2",
+    "yari_a3": "animation.npcfx.uc.yari.m1_3",
+    "yari_a4": "animation.npcfx.uc.yari.m1_4",
+    "yari_a5": "animation.npcfx.uc.yari.m1_5"
+   },
+   "render_controllers": [
+    "controller.render.zombie.v2"
+   ],
+   "enable_attachables": true,
+   "spawn_egg": {
+    "base_color": "#4a4038",
+    "overlay_color": "#a08a60"
+   },
+   "particle_effects": {
+    "uc_jj_katana_slash1": "uc:jj_katana_slash1",
+    "uc_jj_katana_slash2": "uc:jj_katana_slash2",
+    "uc_jj_katana_slash4": "uc:jj_katana_slash4",
+    "uc_jj_katana_ab1": "uc:jj_katana_ab1",
+    "uc_jj_katana_slash1d": "uc:jj_katana_slash1d",
+    "uc_jj_katana_slash1u": "uc:jj_katana_slash1u",
+    "uc_jj_katana_slash2d": "uc:jj_katana_slash2d",
+    "uc_jj_katana_slash2u": "uc:jj_katana_slash2u",
+    "uc_jj_katana_slash4u": "uc:jj_katana_slash4u",
+    "uc_jj_katana_slash2t": "uc:jj_katana_slash2t",
+    "uc_air_pierce": "uc:uc_air_pierce",
+    "uc_air_pierce_b": "uc:uc_air_pierce_b",
+    "uc_air_pierce_l": "uc:uc_air_pierce_l",
+    "uc_air_pierce_lb": "uc:uc_air_pierce_lb",
+    "uc_air_pierce_s": "uc:uc_air_pierce_s",
+    "uc_jj_heavy_impact2": "uc:jj_heavy_impact2",
+    "uc_jj_intersection1": "uc:jj_intersection1",
+    "uc_jj_intersection2": "uc:jj_intersection2",
+    "uc_jj_intersection3": "uc:jj_intersection3",
+    "uc_jj_intersection4": "uc:jj_intersection4",
+    "uc_jj_intersection": "uc:jj_intersection",
+    "fa_ender": "fa:dragon_egg",
+    "fa_sparkle": "fa:sparkle",
+    "fa_glide": "fa:glide",
+    "fa_speed": "fa:speed",
+    "fa_heart": "fa:heart_particle",
+    "fa_wither.heart": "fa:wheart_particle",
+    "fa_ground": "fa:ground",
+    "fa_bubble": "fa:bubble",
+    "fa_dew": "fa:dew",
+    "fa_fire_smoke": "fa:fire_smoke",
+    "fa_fear": "fa:fear_particle"
+   }
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "dat:mon_banner",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"elite": "textures/entity/banner/mon_banner"
+			},
+			"geometry": {
+				"default": "geometry.mon_banner"
+			},
+			"spawn_egg": {
+				"texture": "dat_mon_banner_item",
+				"texture_index": 0
+			},
+			"render_controllers": [
+				"controller.render.elite"
+			]
+		}
+	}
+}

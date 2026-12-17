@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "render_controllers": {
+    "controller.render.arrow_soldier": {
+      "geometry": "Geometry.arrow",
+      "materials": [ { "*": "Material.default" } ],
+      "textures": [ "Texture.arrow" ]
+    },
+    "controller.render.helmet_soldier": {
+      "geometry": "Geometry.helmet",
+      "materials": [ { "*": "Material.default" } ],
+      "textures": [ "Texture.helmet" ]
+    },
+    "controller.render.render1": {
+      "geometry": "Geometry.render1",
+      "materials": [ { "*": "Material.default" } ],
+      "textures": [ "Texture.render1" ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+ "format_version": "1.21.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "knights:headband",
+   "menu_category": {
+    "category": "equipment"
+   }
+  },
+  "components": {
+   "minecraft:enchantable": {
+    "value": 1,
+    "slot": "armor_head"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:icon": {
+    "textures": {
+     "default": "knights_headband",
+     "dyed": "knights_headband"
+    }
+   },
+   "minecraft:tags": {
+    "tags": [
+     "minecraft:is_armor"
+    ]
+   },
+   "minecraft:display_name": {
+    "value": "Headband"
+   },
+   "minecraft:wearable": {
+    "protection": 1,
+    "slot": "slot.armor.head"
+   },
+   "minecraft:dyeable": {
+    "default_color": "#fff8d9"
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "knights:headband"
+      ],
+      "repair_amount": "context.other->query.remaining_durability + 0.12 * context.other->query.max_durability"
+     }
+    ]
+   },
+   "minecraft:durability": {
+    "max_durability": 55
+   }
+  }
+ }
+}

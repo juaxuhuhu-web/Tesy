@@ -1,0 +1,18 @@
+{
+ "format_version": "1.21.20",
+ "minecraft:template_pool": {
+  "description": {
+   "identifier": "fc:cairn_hill_1"
+  },
+  "elements": [
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "cairn_hill_1",
+     "processors": "fc:cairn_structures"
+    },
+    "weight": 1
+   }
+  ]
+ }
+}

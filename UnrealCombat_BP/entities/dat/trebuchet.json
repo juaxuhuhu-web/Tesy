@@ -1,0 +1,272 @@
+{
+ "format_version": "1.18",
+ "minecraft:entity": {
+  "description": {
+   "identifier": "dat:trebuchet",
+   "is_spawnable": true,
+   "is_summonable": true,
+   "is_experimental": false,
+   "animations": {},
+   "scripts": {
+    "animate": []
+   }
+  },
+  "component_groups": {
+   "player": {
+    "minecraft:rideable": {
+     "seat_count": 1,
+     "pull_in_entities": true,
+     "crouching_skip_interact": true,
+     "rider_can_interact": true,
+     "interact_text": "action.interact.mount",
+     "family_types": [
+      "player"
+     ],
+     "seats": {
+      "position": [
+       0.7,
+       0.4,
+       -2.5
+      ]
+     }
+    }
+   },
+   "shooting": {
+    "minecraft:timer": {
+     "looping": false,
+     "randomInterval": false,
+     "time": 24,
+     "time_down_event": {
+      "event": "reload",
+      "target": "self"
+     }
+    },
+    "minecraft:spawn_entity": {
+     "entities": {
+      "min_wait_time": 22.2,
+      "max_wait_time": 22.3,
+      "single_use": true,
+      "spawn_entity": "dat:cobblestone",
+      "num_to_spawn": 1
+     }
+    }
+   },
+   "shooting2": {
+    "minecraft:timer": {
+     "looping": false,
+     "randomInterval": false,
+     "time": 24,
+     "time_down_event": {
+      "event": "reload2",
+      "target": "self"
+     }
+    },
+    "minecraft:spawn_entity": {
+     "entities": {
+      "min_wait_time": 22.5,
+      "max_wait_time": 22.6,
+      "single_use": true,
+      "spawn_entity": "dat:magma",
+      "num_to_spawn": 1
+     }
+    }
+   },
+   "despawn": {
+    "minecraft:instant_despawn": {}
+   }
+  },
+  "components": {
+   "minecraft:navigation.generic": {
+    "can_sink": false
+   },
+   "minecraft:tick_world": {
+    "never_despawn": true,
+    "radius": 2
+   },
+   "minecraft:interact": {
+    "interactions": [
+     {
+      "interact_text": "\u00a73Fire",
+      "on_interact": {
+       "filters": {
+        "all_of": [
+         {
+          "test": "has_equipment",
+          "subject": "player",
+          "operator": "equals",
+          "value": "minecraft:cobblestone"
+         },
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "player"
+         }
+        ]
+       },
+       "event": "shoot",
+       "target": "self"
+      },
+      "cooldown": 26.5,
+      "use_item": true
+     },
+     {
+      "interact_text": "\u00a73Fire",
+      "on_interact": {
+       "filters": {
+        "all_of": [
+         {
+          "test": "has_equipment",
+          "subject": "player",
+          "operator": "equals",
+          "value": "minecraft:magma"
+         },
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "player"
+         }
+        ]
+       },
+       "event": "shoot2",
+       "target": "self"
+      },
+      "cooldown": 26.5,
+      "use_item": true
+     },
+     {
+      "add_items": {
+       "table": "loot_tables/dat/siege_weapon/trebuchet.json"
+      },
+      "interact_text": "Take",
+      "on_interact": {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "player"
+         },
+         {
+          "test": "is_sneaking",
+          "subject": "other",
+          "value": true
+         }
+        ]
+       },
+       "event": "despawn",
+       "target": "self"
+      }
+     }
+    ]
+   },
+   "minecraft:input_ground_controlled": {},
+   "minecraft:knockback_resistance": {
+    "value": 2
+   },
+   "minecraft:is_baby": {},
+   "minecraft:follow_range": {
+    "value": 160
+   },
+   "minecraft:navigation.walk": {
+    "can_path_over_water": true,
+    "avoid_water": true
+   },
+   "minecraft:movement.basic": {
+    "max_turn": 20.0
+   },
+   "minecraft:movement": {
+    "value": 0
+   },
+   "minecraft:collision_box": {
+    "width": 2.8,
+    "height": 2.5
+   },
+   "minecraft:health": {
+    "value": 600,
+    "max": 600
+   },
+   "minecraft:persistent": {},
+   "minecraft:physics": {
+    "has_gravity": true,
+    "has_collision": true
+   },
+   "minecraft:pushable": {
+    "is_pushable": false,
+    "is_pushable_by_piston": false
+   },
+   "minecraft:type_family": {
+    "family": [
+     "trebuchet"
+    ]
+   },
+   "minecraft:fire_immune": false,
+   "minecraft:breathable": {
+    "breathes_solids": true,
+    "breathes_water": true,
+    "breathes_lava": false
+   }
+  },
+  "events": {
+   "despawn": {
+    "add": {
+     "component_groups": [
+      "despawn"
+     ]
+    }
+   },
+   "minecraft:entity_spawned": {
+    "add": {
+     "component_groups": [
+      "player"
+     ]
+    }
+   },
+   "shooting": {
+    "add": {
+     "component_groups": [
+      "shooting"
+     ]
+    }
+   },
+   "reload": {
+    "remove": {
+     "component_groups": [
+      "shooting"
+     ]
+    }
+   },
+   "shoot": {
+    "queue_command": {
+     "command": [
+      "event entity @s shooting",
+      "playanimation @s animation.trebuchet.shoot1",
+      "playsound siege.trebuchet_shooting @a[r=15]"
+     ]
+    }
+   },
+   "shooting2": {
+    "add": {
+     "component_groups": [
+      "shooting2"
+     ]
+    }
+   },
+   "reload2": {
+    "remove": {
+     "component_groups": [
+      "shooting2"
+     ]
+    }
+   },
+   "shoot2": {
+    "queue_command": {
+     "command": [
+      "event entity @s shooting2",
+      "playanimation @s animation.trebuchet.shoot1",
+      "playsound siege.trebuchet_shooting @a[r=15]"
+     ]
+    }
+   }
+  }
+ }
+}

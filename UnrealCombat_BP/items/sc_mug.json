@@ -1,0 +1,21 @@
+{
+ "format_version": "1.21.40",
+ "minecraft:item": {
+  "description": {
+   "identifier": "sc:mug",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "sc_mug_empty",
+   "minecraft:display_name": {
+    "value": "Empty Mug"
+   },
+   "minecraft:max_stack_size": 16,
+   "minecraft:block_placer": {
+    "block": "sc:mug_empty"
+   }
+  }
+ }
+}

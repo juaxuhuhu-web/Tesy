@@ -1,0 +1,654 @@
+{
+ "format_version": "1.10.0",
+ "animation_controllers": {
+  "controller.animation.fa.player.bob": {
+   "initial_state": "default",
+   "states": {
+    "1": {
+     "animations": [
+      {
+       "fa_bob": "!v.is_first_person && !q.is_sleeping && !q.is_riding"
+      }
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!q.is_alive || variable.is_holding_spyglass || variable.is_tooting_goat_horn || variable.is_using_brush || v.map_holding || v.holding_broadsword || v.holding_spear || v.holding_halbert || v.holding_halbert2 || v.holding_greatsword || query.modified_move_speed > 0.08 || q.is_sneaking || v.attack || q.is_using_item || q.item_is_charged || !q.is_on_ground"
+      }
+     ]
+    },
+    "default": {
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "1": "q.is_alive && !variable.is_holding_spyglass && !variable.is_tooting_goat_horn && !variable.is_using_brush && !v.map_holding && !v.holding_broadsword && !v.holding_spear && !v.holding_halbert && !v.holding_halbert2 && !v.holding_greatsword && query.modified_move_speed < 0.08 && !q.is_sneaking && !v.attack && !q.is_using_item && !q.item_is_charged && q.is_on_ground"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.player.fly.bob": {
+   "initial_state": "default",
+   "states": {
+    "1": {
+     "animations": [
+      "fa_fly_bob"
+     ],
+     "blend_transition": 0.4,
+     "transitions": [
+      {
+       "default": "!q.is_alive || !query.is_on_screen || query.is_sleeping || variable.is_first_person || query.is_sprinting || query.is_in_water || query.is_riding || query.is_gliding || query.is_on_ground || query.modified_move_speed > 0.99"
+      }
+     ]
+    },
+    "default": {
+     "blend_transition": 0.4,
+     "transitions": [
+      {
+       "1": "q.is_alive && query.is_on_screen && !query.is_sleeping && !variable.is_first_person && !query.is_sprinting && !query.is_in_water && !query.is_riding && !query.is_gliding && !query.is_on_ground && query.modified_move_speed < 0.99"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.player.fly.move": {
+   "initial_state": "default",
+   "states": {
+    "1": {
+     "animations": [
+      "fa_fly_move"
+     ],
+     "blend_transition": 0.4,
+     "transitions": [
+      {
+       "default": "!q.is_alive || !query.is_on_screen || query.is_sleeping || variable.is_first_person || query.is_in_water || query.is_riding || query.is_gliding || query.is_on_ground || query.modified_move_speed<0.99 || q.is_sprinting"
+      }
+     ]
+    },
+    "default": {
+     "blend_transition": 0.4,
+     "transitions": [
+      {
+       "1": "q.is_alive && query.is_on_screen && !query.is_sleeping && !variable.is_first_person && !query.is_in_water && !query.is_riding && !query.is_gliding && !query.is_on_ground && query.modified_move_speed>0.99 && !q.is_sprinting"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.player.fly.sprint": {
+   "initial_state": "default",
+   "states": {
+    "1": {
+     "animations": [
+      "fa_fly_sprint"
+     ],
+     "blend_transition": 0.4,
+     "transitions": [
+      {
+       "default": "!q.is_alive || !query.is_on_screen || query.is_sleeping || variable.is_first_person || query.is_in_water || query.is_riding || query.is_gliding || query.is_on_ground || query.modified_move_speed<0.99 || !q.is_sprinting"
+      }
+     ]
+    },
+    "default": {
+     "blend_transition": 0.4,
+     "transitions": [
+      {
+       "1": "q.is_alive && query.is_on_screen && !query.is_sleeping && !variable.is_first_person && !query.is_in_water && !query.is_riding && !query.is_gliding && !query.is_on_ground && query.modified_move_speed>0.99 && q.is_sprinting"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.player.walk": {
+   "initial_state": "default",
+   "states": {
+    "1": {
+     "animations": [
+      {
+       "fa_walk.arms": "!v.map_holding && !v.is_first_person && !v.broadsword_slow"
+      },
+      {
+       "fa_walk.legs": "!v.broadsword_slow"
+      }
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "v.is_first_person || query.is_using_item || query.modified_move_speed < 0.08 || q.is_sprinting ||  !query.is_on_ground || query.is_sneaking || query.is_riding || !query.is_alive || query.is_sleeping || query.is_gliding"
+      }
+     ]
+    },
+    "default": {
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "1": "!v.is_first_person && !query.is_using_item && query.modified_move_speed > 0.08 && !q.is_sprinting && query.is_on_ground && !query.is_sneaking && !query.is_riding && !query.is_in_water && query.is_alive && !query.is_sleeping && !query.is_gliding"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.player.run": {
+   "initial_state": "default",
+   "states": {
+    "1": {
+     "animations": [
+      {
+       "fa_run.arms": "!v.map_holding && !v.is_first_person"
+      },
+      {
+       "fa_run.legs": "!v.is_first_person"
+      }
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "query.modified_move_speed < 0.3 || !query.is_sprinting || !query.is_on_ground || query.is_sneaking || query.is_riding || !query.is_alive || query.is_sleeping || query.is_gliding"
+      }
+     ]
+    },
+    "default": {
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "1": "query.modified_move_speed > 0.3 && query.is_sprinting && query.is_on_ground && !query.is_sneaking && !query.is_riding && !query.is_in_water && query.is_alive && !query.is_sleeping && !query.is_gliding"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.player.sneak": {
+   "initial_state": "default",
+   "states": {
+    "1": {
+     "animations": [
+      {
+       "fa_sneak.arms": "!v.map_holding && !v.is_first_person && !v.swim_idle && !v.holding_halbert2 && !v.holding_katana"
+      },
+      {
+       "fa_sneak.legs": "!v.is_first_person && !v.swim_idle"
+      }
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "(!query.is_sneaking || query.modified_move_speed < 0.01 || query.is_sleeping || query.is_gliding || !query.is_sneaking || !query.is_on_ground) && (!query.is_in_water || query.is_swimming)"
+      }
+     ]
+    },
+    "default": {
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "1": "(query.is_sneaking && query.modified_move_speed > 0.01 && !query.is_sleeping && !query.is_gliding && query.is_sneaking && query.is_on_ground) || (query.is_in_water && !query.is_swimming)"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.player.move_using_items": {
+   "initial_state": "default",
+   "states": {
+    "1": {
+     "animations": [
+      "fa_sneak.legs"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!v.move_using_items|| query.modified_move_speed < 0.08 "
+      }
+     ]
+    },
+    "default": {
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "1": "v.move_using_items && query.modified_move_speed > 0.08 "
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.player.fishing": {
+   "states": {
+    "default": {
+     "transitions": [
+      {
+       "1": "query.get_equipped_item_name == 'fishing_rod' && !q.is_moving"
+      }
+     ],
+     "blend_transition": 0.4
+    },
+    "1": {
+     "animations": [
+      "fa_fish"
+     ],
+     "transitions": [
+      {
+       "default": "query.get_equipped_item_name != 'fishing_rod' || q.is_moving"
+      }
+     ],
+     "blend_transition": 0.2
+    }
+   }
+  },
+  "controller.animation.fa.player.fishing1": {
+   "states": {
+    "default": {
+     "transitions": [
+      {
+       "2": "query.get_equipped_item_name == 'fishing_rod' && query.item_in_use_duration > 0"
+      }
+     ]
+    },
+    "2": {
+     "animations": [
+      "fa_fish1"
+     ],
+     "transitions": [
+      {
+       "default": "query.all_animations_finished || query.get_equipped_item_name != 'fishing_rod'"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.player.sneaking": {
+   "initial_state": "default",
+   "states": {
+    "7": {
+     "animations": [
+      {
+       "fa_sneaking": "!v.is_first_person"
+      }
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!q.is_sneaking || v.holding_katana || v.holding_broadsword || v.kneeling1 || v.sitting1 || v.flowerr || q.is_crawling || v.sitting_new1 || v.sleep1"
+      }
+     ]
+    },
+    "default": {
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "7": "query.is_sneaking && !v.holding_katana && !v.holding_broadsword && !v.kneeling1 && !v.sitting1 && !v.flowerr && !q.is_crawling && !v.sitting_new1 && !v.sleep1"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.ender": {
+   "initial_state": "default",
+   "states": {
+    "default": {
+     "transitions": [
+      {
+       "ender": "query.get_equipped_item_name == 'dragon_egg' || query.get_equipped_item_name == 'ender_claymore'"
+      }
+     ]
+    },
+    "ender": {
+     "particle_effects": [
+      {
+       "effect": "fa_ender"
+      }
+     ],
+     "transitions": [
+      {
+       "default": "query.get_equipped_item_name != 'dragon_egg' && query.get_equipped_item_name != 'ender_claymore'"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.fear": {
+   "initial_state": "default",
+   "states": {
+    "default": {
+     "transitions": [
+      {
+       "fear": "query.get_equipped_item_name == 'sword_of_fear'"
+      }
+     ]
+    },
+    "fear": {
+     "particle_effects": [
+      {
+       "effect": "fa_fear"
+      }
+     ],
+     "transitions": [
+      {
+       "default": "query.get_equipped_item_name != 'sword_of_fear'"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.sparkle": {
+   "initial_state": "default",
+   "states": {
+    "default": {
+     "transitions": [
+      {
+       "1": "query.get_equipped_item_name == 'nether_star'"
+      }
+     ]
+    },
+    "1": {
+     "particle_effects": [
+      {
+       "effect": "fa_sparkle"
+      }
+     ],
+     "transitions": [
+      {
+       "default": "query.get_equipped_item_name != 'nether_star'"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.heart": {
+   "initial_state": "default",
+   "states": {
+    "default": {
+     "transitions": [
+      {
+       "heart": "q.is_sneaking && v.flower1"
+      }
+     ]
+    },
+    "heart": {
+     "particle_effects": [
+      {
+       "effect": "fa_heart"
+      }
+     ],
+     "transitions": [
+      {
+       "default": "!v.flower1"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.wither.heart": {
+   "initial_state": "default",
+   "states": {
+    "default": {
+     "transitions": [
+      {
+       "heart": "q.is_sneaking && v.flower1"
+      }
+     ]
+    },
+    "heart": {
+     "particle_effects": [
+      {
+       "effect": "fa_wither.heart"
+      }
+     ],
+     "transitions": [
+      {
+       "default": "!v.flower1"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.glide": {
+   "initial_state": "default",
+   "states": {
+    "default": {
+     "transitions": [
+      {
+       "glide": "q.is_gliding && query.ground_speed>13"
+      }
+     ]
+    },
+    "glide": {
+     "particle_effects": [
+      {
+       "effect": "fa_glide"
+      }
+     ],
+     "transitions": [
+      {
+       "default": "!q.is_gliding || query.ground_speed<13"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.sprnt": {
+   "initial_state": "default",
+   "states": {
+    "default": {
+     "transitions": [
+      {
+       "1": "!q.is_gliding && !q.is_in_water && q.is_on_ground &&  q.is_sprinting && q.is_moving"
+      }
+     ]
+    },
+    "1": {
+     "particle_effects": [
+      {
+       "effect": "fa_speed"
+      }
+     ],
+     "transitions": [
+      {
+       "default": "!q.is_on_ground || q.is_in_water || !q.is_sprinting || !q.is_moving"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.fire_smoke": {
+   "initial_state": "default",
+   "states": {
+    "default": {
+     "transitions": [
+      {
+       "1": "q.is_on_fire"
+      }
+     ]
+    },
+    "1": {
+     "particle_effects": [
+      {
+       "effect": "fa_fire_smoke"
+      }
+     ],
+     "transitions": [
+      {
+       "default": "!q.is_on_fire"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.jump": {
+   "states": {
+    "default": {
+     "transitions": [
+      {
+       "jump1": "q.is_jumping"
+      },
+      {
+       "jump2": "q.is_jumping"
+      }
+     ],
+     "blend_transition": 0.24
+    },
+    "jump1": {
+     "animations": [
+      {
+       "fa_jump1": "!q.is_in_water && !v.is_first_person"
+      }
+     ],
+     "blend_transition": 0.24,
+     "transitions": [
+      {
+       "jump2": "q.is_jumping && q.is_on_ground"
+      },
+      {
+       "default": "!q.is_jumping"
+      }
+     ]
+    },
+    "jump2": {
+     "animations": [
+      {
+       "fa_jump2": "!q.is_in_water && !v.is_first_person"
+      }
+     ],
+     "blend_transition": 0.24,
+     "transitions": [
+      {
+       "jump1": "q.is_jumping && q.is_on_ground"
+      },
+      {
+       "default": "!q.is_jumping"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.player.fall": {
+   "states": {
+    "default": {
+     "blend_transition": 0.4,
+     "transitions": [
+      {
+       "1": "!q.is_first_person && !query.is_on_ground && query.ground_speed>13 && !query.is_sprinting && !query.is_in_water && !query.is_gliding"
+      },
+      {
+       "2": "!q.is_first_person && !query.is_on_ground && query.ground_speed>13 && !query.is_sprinting && !query.is_in_water && query.is_gliding"
+      }
+     ]
+    },
+    "1": {
+     "animations": [
+      {
+       "fa_fall": "!v.is_first_person && !v.holding_broadsword"
+      }
+     ],
+     "blend_transition": 0.4,
+     "transitions": [
+      {
+       "2": "!q.is_first_person && query.is_on_ground && query.ground_speed<13 && !query.is_in_water"
+      },
+      {
+       "default": "!q.is_first_person && (!query.is_on_ground && query.ground_speed<13) || query.is_in_water"
+      }
+     ]
+    },
+    "2": {
+     "animations": [
+      {
+       "fa_ground": "!v.is_first_person && !q.is_gliding && !v.holding_broadsword"
+      }
+     ],
+     "blend_transition": 1.4,
+     "transitions": [
+      {
+       "default": "!q.is_first_person && query.is_on_ground || query.ground_speed || query.is_sprinting && !query.is_in_water"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.swim.idle": {
+   "states": {
+    "default": {
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "1": "q.is_in_water && !q.is_swimming && !q.is_on_ground && !q.is_using_item"
+      }
+     ]
+    },
+    "1": {
+     "animations": [
+      {
+       "fa_swim.idle": "!v.is_first_person"
+      }
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!q.is_in_water || q.is_swimming || q.is_on_ground || q.is_using_item"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.swim.ground": {
+   "states": {
+    "default": {
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "1": "q.is_in_water && !q.is_swimming && q.is_on_ground && q.is_moving"
+      }
+     ]
+    },
+    "1": {
+     "animations": [
+      {
+       "fa_sneak.arms": "!v.is_first_person"
+      },
+      {
+       "fa_sneak.legs": "!v.is_first_person"
+      }
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!q.is_in_water || q.is_swimming || !q.is_on_ground || !q.is_moving"
+      }
+     ]
+    }
+   }
+  },
+  "controller.animation.fa.dead": {
+   "states": {
+    "default": {
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "1": "q.all_animations_finished && !query.is_alive && !query.is_sleeping && !query.is_gliding && query.is_on_screen"
+      }
+     ]
+    },
+    "1": {
+     "animations": [
+      "fa_dead"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "2": "query.all_animations_finished && q.is_alive"
+      }
+     ]
+    },
+    "2": {
+     "animations": [
+      "fa_emerge"
+     ],
+     "blend_transition": 0.3,
+     "transitions": [
+      {
+       "default": "query.all_animations_finished && (query.is_alive || query.is_sleeping || query.is_gliding || !query.is_on_screen)"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

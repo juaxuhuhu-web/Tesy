@@ -1,0 +1,31 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_king_boots"
+  },
+  "tags": [
+   "uc_armour"
+  ],
+  "pattern": [
+   "A A",
+   "B B"
+  ],
+  "key": {
+   "A": {
+    "item": "minecraft:gold_ingot"
+   },
+   "B": {
+    "item": "lua_ma:heavy_plate"
+   }
+  },
+  "unlock": {
+   "context": "AlwaysUnlocked"
+  },
+  "result": [
+   {
+    "item": "lua_ma:lua_ma_king_boots"
+   }
+  ]
+ }
+}

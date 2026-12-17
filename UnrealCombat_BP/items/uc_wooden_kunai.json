@@ -1,0 +1,24 @@
+{
+ "format_version": "1.21.60",
+ "minecraft:item": {
+  "description": {
+   "identifier": "uc:wooden_kunai",
+   "menu_category": {
+    "category": "equipment"
+   }
+  },
+  "components": {
+   "minecraft:icon": "uc_wood_kunai",
+   "minecraft:max_stack_size": 1,
+   "minecraft:hand_equipped": true,
+   "minecraft:damage": 2,
+   "minecraft:can_destroy_in_creative": false,
+   "minecraft:durability": {
+    "max_durability": 160
+   },
+   "minecraft:display_name": {
+    "value": "\u00a7r\u00a7fWooden Kunai\n\u00a77A practice weapon\n\n\u00a78Train with it to learn how to hold a real Kunai."
+   }
+  }
+ }
+}

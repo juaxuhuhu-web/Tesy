@@ -1,0 +1,104 @@
+{
+ "format_version": "1.8.0",
+ "render_controllers": {
+  "controller.render.uc_rack": {
+   "arrays": {
+    "geometries": {
+     "Array.g": [
+      "Geometry.default",
+      "Geometry.w1",
+      "Geometry.w2",
+      "Geometry.w3",
+      "Geometry.w4",
+      "Geometry.w5",
+      "Geometry.w6",
+      "Geometry.w7",
+      "Geometry.w8",
+      "Geometry.w9",
+      "Geometry.w10",
+      "Geometry.w11",
+      "Geometry.w12",
+      "Geometry.w13",
+      "Geometry.w14",
+      "Geometry.w15",
+      "Geometry.w16",
+      "Geometry.w17",
+      "Geometry.w18",
+      "Geometry.w19",
+      "Geometry.w20",
+      "Geometry.w21",
+      "Geometry.w22",
+      "Geometry.w23",
+      "Geometry.w24",
+      "Geometry.w25",
+      "Geometry.w26",
+      "Geometry.w27",
+      "Geometry.w28",
+      "Geometry.w29",
+      "Geometry.w30",
+      "Geometry.w31"
+     ]
+    },
+    "textures": {
+     "Array.t": [
+      "Texture.default",
+      "Texture.w1",
+      "Texture.w2",
+      "Texture.w3",
+      "Texture.w4",
+      "Texture.w5",
+      "Texture.w6",
+      "Texture.w7",
+      "Texture.w8",
+      "Texture.w9",
+      "Texture.w10",
+      "Texture.w11",
+      "Texture.w12",
+      "Texture.w13",
+      "Texture.w14",
+      "Texture.w15",
+      "Texture.w16",
+      "Texture.w17",
+      "Texture.w18",
+      "Texture.w19",
+      "Texture.w20",
+      "Texture.w21",
+      "Texture.w22",
+      "Texture.w23",
+      "Texture.w24",
+      "Texture.w25",
+      "Texture.w26",
+      "Texture.w27",
+      "Texture.w28",
+      "Texture.w29",
+      "Texture.w30",
+      "Texture.w31"
+     ]
+    }
+   },
+   "geometry": "Array.g[math.clamp(q.property('uc:w'), 0, 31)]",
+   "materials": [
+    {
+     "*": "Material.default"
+    }
+   ],
+   "textures": [
+    "Array.t[math.clamp(q.property('uc:w'), 0, 31)]"
+   ],
+   "part_visibility": [
+    {
+     "uc_sheath*": false
+    },
+    {
+     "uc_saya*": false
+    },
+    {
+     "bk_*": false
+    },
+    {
+     "uc_trail*": false
+    }
+   ]
+  }
+ }
+}

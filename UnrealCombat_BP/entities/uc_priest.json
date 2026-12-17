@@ -1,0 +1,290 @@
+{
+ "format_version": "1.21.40",
+ "minecraft:entity": {
+  "description": {
+   "identifier": "uc:priest",
+   "is_spawnable": true,
+   "is_summonable": true
+  },
+  "component_groups": {
+   "uc_life_night": {
+    "minecraft:behavior.move_to_block": {
+     "priority": 4,
+     "tick_interval": 20,
+     "search_range": 24,
+     "search_height": 4,
+     "goal_radius": 1.2,
+     "stay_duration": 2000,
+     "start_chance": 1.0,
+     "target_selection_method": "nearest",
+     "target_blocks": [
+      "bed"
+     ]
+    }
+   },
+   "uc:medic1": {
+    "minecraft:behavior.nearest_attackable_target": {
+     "priority": 0,
+     "must_see": false,
+     "reselect_targets": true,
+     "within_radius": 32,
+     "entity_types": [
+      {
+       "filters": {
+        "test": "has_tag",
+        "subject": "other",
+        "value": "uc_patient1"
+       },
+       "max_dist": 32
+      }
+     ]
+    },
+    "minecraft:behavior.move_towards_target": {
+     "priority": 1,
+     "speed_multiplier": 1.1,
+     "within_radius": 32
+    },
+    "minecraft:follow_range": {
+     "value": 32,
+     "max": 32
+    }
+   },
+   "uc:medic2": {
+    "minecraft:behavior.nearest_attackable_target": {
+     "priority": 0,
+     "must_see": false,
+     "reselect_targets": true,
+     "within_radius": 32,
+     "entity_types": [
+      {
+       "filters": {
+        "test": "has_tag",
+        "subject": "other",
+        "value": "uc_patient2"
+       },
+       "max_dist": 32
+      }
+     ]
+    },
+    "minecraft:behavior.move_towards_target": {
+     "priority": 1,
+     "speed_multiplier": 1.1,
+     "within_radius": 32
+    },
+    "minecraft:follow_range": {
+     "value": 32,
+     "max": 32
+    }
+   },
+   "uc:medic3": {
+    "minecraft:behavior.nearest_attackable_target": {
+     "priority": 0,
+     "must_see": false,
+     "reselect_targets": true,
+     "within_radius": 32,
+     "entity_types": [
+      {
+       "filters": {
+        "test": "has_tag",
+        "subject": "other",
+        "value": "uc_patient3"
+       },
+       "max_dist": 32
+      }
+     ]
+    },
+    "minecraft:behavior.move_towards_target": {
+     "priority": 1,
+     "speed_multiplier": 1.1,
+     "within_radius": 32
+    },
+    "minecraft:follow_range": {
+     "value": 32,
+     "max": 32
+    }
+   }
+  },
+  "events": {
+   "uc:life_day": {
+    "remove": {
+     "component_groups": [
+      "uc_life_night"
+     ]
+    }
+   },
+   "uc:life_night": {
+    "add": {
+     "component_groups": [
+      "uc_life_night"
+     ]
+    },
+    "remove": {
+     "component_groups": []
+    }
+   },
+   "uc:medic1": {
+    "add": {
+     "component_groups": [
+      "uc:medic1"
+     ]
+    }
+   },
+   "uc:medic2": {
+    "add": {
+     "component_groups": [
+      "uc:medic2"
+     ]
+    }
+   },
+   "uc:medic3": {
+    "add": {
+     "component_groups": [
+      "uc:medic3"
+     ]
+    }
+   },
+   "uc:medic_off": {
+    "remove": {
+     "component_groups": [
+      "uc:medic1",
+      "uc:medic2",
+      "uc:medic3"
+     ]
+    },
+    "reset_target": {}
+   }
+  },
+  "components": {
+   "minecraft:type_family": {
+    "family": [
+     "priest",
+     "kingdom",
+     "uc_npc",
+     "mob"
+    ]
+   },
+   "minecraft:health": {
+    "value": 30,
+    "max": 30
+   },
+   "minecraft:collision_box": {
+    "width": 0.6,
+    "height": 1.9
+   },
+   "minecraft:physics": {},
+   "minecraft:pushable": {
+    "is_pushable": true,
+    "is_pushable_by_piston": true
+   },
+   "minecraft:movement": {
+    "value": 0.23
+   },
+   "minecraft:movement.basic": {},
+   "minecraft:jump.static": {},
+   "minecraft:can_climb": {},
+   "minecraft:navigation.walk": {
+    "avoid_water": true,
+    "can_open_doors": true,
+    "can_pass_doors": true
+   },
+   "minecraft:nameable": {},
+   "minecraft:persistent": {},
+   "minecraft:home": {
+    "restriction_radius": 6,
+    "restriction_type": "random_movement"
+   },
+   "minecraft:breathable": {
+    "total_supply": 15,
+    "suffocate_time": 0
+   },
+   "minecraft:behavior.float": {
+    "priority": 0
+   },
+   "minecraft:behavior.panic": {
+    "priority": 2,
+    "speed_multiplier": 1.25
+   },
+   "minecraft:behavior.avoid_mob_type": {
+    "priority": 3,
+    "entity_types": [
+     {
+      "filters": {
+       "all_of": [
+        {
+         "test": "is_family",
+         "subject": "other",
+         "value": "monster"
+        }
+       ]
+      },
+      "max_dist": 8,
+      "walk_speed_multiplier": 1.0,
+      "sprint_speed_multiplier": 1.2
+     }
+    ]
+   },
+   "minecraft:behavior.move_towards_home_restriction": {
+    "priority": 4,
+    "speed_multiplier": 0.7
+   },
+   "minecraft:behavior.random_stroll": {
+    "priority": 6,
+    "speed_multiplier": 0.55,
+    "interval": 120,
+    "xz_dist": 4
+   },
+   "minecraft:behavior.look_at_player": {
+    "priority": 7,
+    "look_distance": 6,
+    "probability": 0.05
+   },
+   "minecraft:behavior.random_look_around": {
+    "priority": 8
+   },
+   "minecraft:economy_trade_table": {
+    "display_name": "entity.uc:priest.name",
+    "table": "trading/uc/priest.json",
+    "new_screen": true,
+    "persist_trades": true
+   },
+   "minecraft:trade_resupply": {},
+   "minecraft:behavior.trade_with_player": {
+    "priority": 1
+   },
+   "minecraft:behavior.look_at_trading_player": {
+    "priority": 2
+   },
+   "minecraft:behavior.open_door": {
+    "priority": 5,
+    "close_door_after": true
+   },
+   "minecraft:annotation.open_door": {},
+   "minecraft:damage_sensor": {
+    "triggers": [
+     {
+      "on_damage": {
+       "filters": {
+        "all_of": [
+         {
+          "any_of": [
+           {
+            "test": "is_family",
+            "subject": "other",
+            "value": "kingdom"
+           }
+          ]
+         },
+         {
+          "test": "has_damage",
+          "value": "projectile"
+         }
+        ]
+       }
+      },
+      "deals_damage": "no"
+     }
+    ]
+   }
+  }
+ }
+}

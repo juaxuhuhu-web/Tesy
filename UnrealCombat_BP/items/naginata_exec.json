@@ -1,0 +1,38 @@
+{
+ "format_version": "1.20.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "uc:naginata_exec",
+   "menu_category": {
+    "category": "none"
+   }
+  },
+  "components": {
+   "minecraft:display_name": {
+    "value": "Naginata"
+   },
+   "minecraft:icon": {
+    "texture": "uc_mw_naginata"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:hand_equipped": true,
+   "minecraft:damage": 1,
+   "minecraft:can_destroy_in_creative": false,
+   "minecraft:enchantable": {
+    "slot": "sword",
+    "value": 15
+   },
+   "minecraft:tags": {
+    "tags": [
+     "minecraft:is_sword",
+     "uc:naginata_exec",
+     "uc:w_naginata"
+    ]
+   },
+   "minecraft:food": {
+    "can_always_eat": true
+   },
+   "minecraft:use_duration": 99999999
+  }
+ }
+}

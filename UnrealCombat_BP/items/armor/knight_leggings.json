@@ -1,0 +1,49 @@
+{
+ "format_version": "1.21.40",
+ "minecraft:item": {
+  "description": {
+   "identifier": "uc:knight_leggings",
+   "menu_category": {
+    "category": "equipment",
+    "group": "minecraft:itemGroup.name.leggings"
+   }
+  },
+  "components": {
+   "minecraft:icon": {
+    "textures": {
+     "default": "knights_knight_leggings"
+    }
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:display_name": {
+    "value": "Knight's Plate - Cuisses\n\u00a77Plate of the Kingdom's knights, red tabard over steel.\n\u00a79+6 Armour"
+   },
+   "minecraft:wearable": {
+    "slot": "slot.armor.legs",
+    "protection": 6
+   },
+   "minecraft:durability": {
+    "max_durability": 495
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "minecraft:iron_ingot"
+      ],
+      "repair_amount": "context.other->query.remaining_durability + 0.12 * context.other->query.max_durability"
+     }
+    ]
+   },
+   "minecraft:enchantable": {
+    "slot": "armor_legs",
+    "value": 12
+   },
+   "minecraft:tags": {
+    "tags": [
+     "uc:armor"
+    ]
+   }
+  }
+ }
+}

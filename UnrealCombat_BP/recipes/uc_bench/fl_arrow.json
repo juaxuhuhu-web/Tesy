@@ -1,0 +1,36 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:fl_arrow"
+  },
+  "tags": [
+   "uc_fletch"
+  ],
+  "pattern": [
+   "F",
+   "S",
+   "E"
+  ],
+  "key": {
+   "F": {
+    "item": "minecraft:flint"
+   },
+   "S": {
+    "item": "minecraft:stick"
+   },
+   "E": {
+    "item": "minecraft:feather"
+   }
+  },
+  "unlock": [
+   {
+    "item": "minecraft:stick"
+   }
+  ],
+  "result": {
+   "item": "minecraft:arrow",
+   "count": 4
+  }
+ }
+}

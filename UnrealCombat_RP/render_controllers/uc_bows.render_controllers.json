@@ -1,0 +1,65 @@
+{
+ "format_version": "1.10.0",
+ "render_controllers": {
+  "controller.render.uc_longbow_draw": {
+   "arrays": {
+    "textures": {
+     "array.frames": [
+      "texture.default",
+      "texture.bow_pulling_0",
+      "texture.bow_pulling_1",
+      "texture.bow_pulling_2"
+     ]
+    },
+    "geometries": {
+     "array.geos": [
+      "geometry.default",
+      "geometry.bow_pulling_0",
+      "geometry.bow_pulling_1",
+      "geometry.bow_pulling_2"
+     ]
+    }
+   },
+   "geometry": "array.geos[v.uc_frame]",
+   "materials": [
+    {
+     "*": "variable.is_enchanted ? material.enchanted : material.default"
+    }
+   ],
+   "textures": [
+    "array.frames[v.uc_frame]",
+    "texture.enchanted"
+   ]
+  },
+  "controller.render.uc_yumi_draw": {
+   "arrays": {
+    "textures": {
+     "array.frames": [
+      "texture.default",
+      "texture.bow_pulling_0",
+      "texture.bow_pulling_1",
+      "texture.bow_pulling_2"
+     ]
+    },
+    "geometries": {
+     "array.geos": [
+      "geometry.default",
+      "geometry.bow_pulling_0",
+      "geometry.bow_pulling_1",
+      "geometry.bow_pulling_2"
+     ]
+    }
+   },
+   "geometry": "array.geos[v.uc_frame]",
+   "materials": [
+    {
+     "*": "variable.is_enchanted ? material.enchanted : material.default"
+    }
+   ],
+   "textures": [
+    "array.frames[v.uc_frame]",
+    "texture.enchanted"
+   ]
+  }
+ }
+}

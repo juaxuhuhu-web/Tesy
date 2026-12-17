@@ -1,0 +1,24 @@
+{
+	"format_version": "1.20.80",
+
+	"minecraft:ore_feature": {
+		"description": {
+			"identifier": "fc:silver_ore_feature"
+		},
+
+		"count": 12,
+		"replace_rules": [
+			{
+				"places_block": "fc:silver_ore",
+				"may_replace": [
+					{
+						"name": "minecraft:stone",
+						"states" : {
+							"stone_type": "stone"
+						}
+					}
+				]
+			}
+		]
+	}
+}

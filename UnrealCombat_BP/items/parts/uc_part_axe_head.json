@@ -1,0 +1,18 @@
+{
+ "format_version": "1.21.60",
+ "minecraft:item": {
+  "description": {
+   "identifier": "uc:part_axe_head",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "uc_part_axe_head",
+   "minecraft:display_name": {
+    "value": "Axe Head"
+   },
+   "minecraft:max_stack_size": 64
+  }
+ }
+}

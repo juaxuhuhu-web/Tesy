@@ -1,0 +1,21 @@
+{
+	"format_version": "1.21.20",
+	"minecraft:structure_set": {
+		"description": {
+			"identifier": "fc:ancient_fort"
+		},
+		"placement": {
+			"type": "minecraft:random_spread",
+			"salt": 38058364,
+			"separation": 17,
+			"spacing": 36,
+			"spread_type": "linear"
+		},
+		"structures": [
+			{
+				"structure": "fc:ancient_fort",
+				"weight": 1
+			}
+		]
+	}
+}

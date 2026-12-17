@@ -1,0 +1,35 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_royalty_chestplate"
+  },
+  "tags": [
+   "uc_armour"
+  ],
+  "pattern": [
+   "AAA",
+   "ABA",
+   "CCC"
+  ],
+  "key": {
+   "B": {
+    "item": "minecraft:golden_chestplate"
+   },
+   "A": {
+    "item": "minecraft:gold_ingot"
+   },
+   "C": {
+    "item": "minecraft:leather"
+   }
+  },
+  "unlock": {
+   "context": "AlwaysUnlocked"
+  },
+  "result": [
+   {
+    "item": "lua_ma:lua_ma_royalty_chestplate"
+   }
+  ]
+ }
+}

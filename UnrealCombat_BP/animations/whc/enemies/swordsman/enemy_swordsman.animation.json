@@ -1,0 +1,77 @@
+{
+	"format_version": "1.21.80",
+	"animations": {
+		"animation.samurai_katana.attack_1": {
+			"animation_length": 2.15,
+			"loop": "hold_on_last_frame",
+			"timeline": {
+				"0.37": [
+					"/summon knights:enemy_swordsman_hit ~ ~ ~"
+				],
+				"1.00": [
+					"/summon knights:enemy_swordsman_hit ~ ~ ~"
+				],
+				"1.80": [
+					"/summon knights:enemy_swordsman_hit ~ ~ ~"
+				],
+				"2.11": [
+					"@s no_invincible"
+				]
+			}
+		},
+		"animation.samurai_katana.attack_0": {
+			"animation_length": 0.75,
+			"loop": "hold_on_last_frame",
+			"timeline": {
+				"0.0": [
+					"@s hold_ground"
+				],
+				"0.56": [
+					"/summon knights:enemy_swordsman_thrust ~ ~ ~",
+					"@s invincible"
+				],
+				"0.68": [
+					"@s no_invincible"
+				]
+			}
+		},
+		"animation.samurai_katana.attack": {
+			"animation_length": 1.41,
+			"loop": "hold_on_last_frame",
+			"timeline": {
+				"0.0": [
+					"@s hold_ground"
+				],
+				"0.56": [
+					"/summon knights:enemy_swordsman_thrust ~ ~ ~",
+					"@s invincible"
+				],
+				"1.2": [
+					"/summon knights:enemy_swordsman_thrust ~ ~ ~"
+				],
+				"1.35": [
+					"@s no_invincible"
+				]
+			}
+		},
+		"animation.samurai_katana.attack_2": {
+			"animation_length": 2.06,
+			"loop": "hold_on_last_frame",
+			"timeline": {
+				"0.43": [
+					"/summon knights:enemy_swordsman_hit ~ ~ ~",
+					"@s invincible"
+				],
+				"1.22": [
+					"/summon knights:enemy_swordsman_hit ~ ~ ~"
+				],
+				"1.78": [
+					"/summon knights:enemy_swordsman_thrust ~ ~ ~"
+				],
+				"2.06": [
+					"@s no_invincible"
+				]
+			}
+		}
+	}
+}

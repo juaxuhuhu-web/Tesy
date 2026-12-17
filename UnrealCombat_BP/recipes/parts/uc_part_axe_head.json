@@ -1,0 +1,29 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:part_axe_head"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "SS",
+   "S "
+  ],
+  "key": {
+   "S": {
+    "item": "uc:steel_ingot"
+   }
+  },
+  "unlock": [
+   {
+    "item": "uc:steel_ingot"
+   }
+  ],
+  "result": {
+   "item": "uc:part_axe_head",
+   "count": 1
+  }
+ }
+}

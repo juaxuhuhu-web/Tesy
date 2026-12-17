@@ -1,0 +1,330 @@
+{
+ "tiers": [
+  {
+   "total_exp_required": 0,
+   "groups": [
+    {
+     "num_to_select": 2,
+     "trades": [
+      {
+       "wants": [
+        {
+         "item": "minecraft:iron_ingot",
+         "quantity": 4,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:silver_coin",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 2,
+       "max_uses": 16,
+       "reward_exp": true
+      },
+      {
+       "wants": [
+        {
+         "item": "minecraft:bamboo",
+         "quantity": 32,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:silver_coin",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 2,
+       "max_uses": 16,
+       "reward_exp": true
+      }
+     ]
+    },
+    {
+     "num_to_select": 2,
+     "trades": [
+      {
+       "wants": [
+        {
+         "item": "uc:silver_coin",
+         "quantity": 6,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:tanto",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 5,
+       "max_uses": 4,
+       "reward_exp": true
+      },
+      {
+       "wants": [
+        {
+         "item": "uc:silver_coin",
+         "quantity": 9,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:yari",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 5,
+       "max_uses": 4,
+       "reward_exp": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "total_exp_required": 10,
+   "groups": [
+    {
+     "num_to_select": 2,
+     "trades": [
+      {
+       "wants": [
+        {
+         "item": "uc:silver_coin",
+         "quantity": 9,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:yumi",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 5,
+       "max_uses": 4,
+       "reward_exp": true
+      },
+      {
+       "wants": [
+        {
+         "item": "uc:silver_coin",
+         "quantity": 14,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:naginata",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 5,
+       "max_uses": 4,
+       "reward_exp": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "total_exp_required": 60,
+   "groups": [
+    {
+     "num_to_select": 2,
+     "trades": [
+      {
+       "wants": [
+        {
+         "item": "uc:silver_coin",
+         "quantity": 18,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:nodachi",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 15,
+       "max_uses": 3,
+       "reward_exp": true
+      },
+      {
+       "wants": [
+        {
+         "item": "uc:silver_coin",
+         "quantity": 20,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:katana",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 15,
+       "max_uses": 3,
+       "reward_exp": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "total_exp_required": 60,
+   "groups": [
+    {
+     "num_to_select": 3,
+     "trades": [
+      {
+       "wants": [
+        {
+         "item": "uc:katana",
+         "quantity": 1
+        },
+        {
+         "item": "uc:silver_coin",
+         "quantity": 24,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:katana_golden",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 5,
+       "max_uses": 8,
+       "reward_exp": true
+      },
+      {
+       "wants": [
+        {
+         "item": "uc:katana",
+         "quantity": 1
+        },
+        {
+         "item": "uc:silver_coin",
+         "quantity": 16,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:katana_crimson",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 5,
+       "max_uses": 8,
+       "reward_exp": true
+      },
+      {
+       "wants": [
+        {
+         "item": "uc:katana",
+         "quantity": 1
+        },
+        {
+         "item": "uc:silver_coin",
+         "quantity": 16,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:katana_obsidian",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 5,
+       "max_uses": 8,
+       "reward_exp": true
+      }
+     ]
+    },
+    {
+     "num_to_select": 3,
+     "trades": [
+      {
+       "wants": [
+        {
+         "item": "uc:nodachi",
+         "quantity": 1
+        },
+        {
+         "item": "uc:silver_coin",
+         "quantity": 26,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:nodachi_golden",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 5,
+       "max_uses": 8,
+       "reward_exp": true
+      },
+      {
+       "wants": [
+        {
+         "item": "uc:nodachi",
+         "quantity": 1
+        },
+        {
+         "item": "uc:silver_coin",
+         "quantity": 18,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:nodachi_crimson",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 5,
+       "max_uses": 8,
+       "reward_exp": true
+      },
+      {
+       "wants": [
+        {
+         "item": "uc:nodachi",
+         "quantity": 1
+        },
+        {
+         "item": "uc:silver_coin",
+         "quantity": 18,
+         "price_multiplier": 0.05
+        }
+       ],
+       "gives": [
+        {
+         "item": "uc:nodachi_obsidian",
+         "quantity": 1
+        }
+       ],
+       "trader_exp": 5,
+       "max_uses": 8,
+       "reward_exp": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

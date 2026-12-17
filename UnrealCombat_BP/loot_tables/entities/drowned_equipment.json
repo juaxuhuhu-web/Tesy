@@ -1,0 +1,237 @@
+{
+ "pools": [
+  {
+   "rolls": 1,
+   "conditions": [
+    {
+     "condition": "random_chance",
+     "chance": 0.0375
+    }
+   ],
+   "entries": [
+    {
+     "type": "item",
+     "name": "minecraft:fishing_rod",
+     "weight": 5
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "conditions": [
+    {
+     "condition": "random_chance",
+     "chance": 0.08
+    }
+   ],
+   "entries": [
+    {
+     "type": "item",
+     "name": "minecraft:nautilus_shell",
+     "weight": 5
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "conditions": [
+    {
+     "condition": "random_difficulty_chance",
+     "default_chance": 0.35,
+     "peaceful": 0,
+     "easy": 0.25,
+     "hard": 0.45
+    }
+   ],
+   "entries": [
+    {
+     "type": "item",
+     "name": "uc:steel_sword",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.1,
+        "max": 0.35
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "uc:hatchet",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.1,
+        "max": 0.35
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "uc:katana",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.1,
+        "max": 0.35
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "uc:kunai",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.1,
+        "max": 0.35
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "uc:lance",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.1,
+        "max": 0.35
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "uc:longsword",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.1,
+        "max": 0.35
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "uc:naginata",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.1,
+        "max": 0.35
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "uc:nodachi",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.1,
+        "max": 0.35
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "uc:rondel",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.1,
+        "max": 0.35
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "uc:tanto",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.1,
+        "max": 0.35
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "uc:yari",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.1,
+        "max": 0.35
+       }
+      }
+     ]
+    },
+    {
+     "type": "empty",
+     "weight": 319
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "conditions": [
+    {
+     "condition": "random_difficulty_chance",
+     "default_chance": 0.04,
+     "peaceful": 0,
+     "easy": 0.02,
+     "hard": 0.06
+    }
+   ],
+   "entries": [
+    {
+     "type": "loot_table",
+     "name": "loot_tables/uc/mob_set_knight.json",
+     "weight": 1
+    },
+    {
+     "type": "loot_table",
+     "name": "loot_tables/uc/mob_set_templar.json",
+     "weight": 1
+    },
+    {
+     "type": "loot_table",
+     "name": "loot_tables/uc/mob_set_shogun.json",
+     "weight": 1
+    }
+   ]
+  }
+ ]
+}

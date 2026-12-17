@@ -1,0 +1,43 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.arrow_soldier",
+				"texture_width": 32,
+				"texture_height": 32,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3,
+				"visible_bounds_offset": [0, 1.5, 0]
+			},
+			"bones": [
+				{
+					"name": "root",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "waist",
+					"parent": "root",
+					"pivot": [0, 12, 0]
+				},
+				{
+					"name": "body",
+					"parent": "waist",
+					"pivot": [0, 24, 0]
+				},
+				{
+					"name": "arrow",
+					"parent": "body",
+					"pivot": [0, 12, 4],
+					"rotation": [0, 0, -62.5],
+					"cubes": [
+						{"origin": [-2.1077, 16.00962, 5.2], "size": [5, 8, 0], "uv": [10, 0]},
+						{"origin": [-0.1077, 16.00962, 4.2], "size": [5, 8, 0], "pivot": [2.8923, -6.99038, -3], "rotation": [0, 0, -7.5], "uv": [10, 0]},
+						{"origin": [-5.1077, 15.00962, 4.1], "size": [5, 8, 0], "pivot": [2.8923, -6.99038, -3], "rotation": [0, 0, 10], "uv": [10, 0]},
+						{"origin": [-1.1077, 6.00962, 4], "size": [3, 10, 2], "inflate": 0.5, "uv": [0, 0]}
+					]
+				}
+			]
+		}
+	]
+}

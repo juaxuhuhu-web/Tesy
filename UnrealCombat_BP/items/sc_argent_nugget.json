@@ -1,0 +1,18 @@
+{
+ "format_version": "1.21.40",
+ "minecraft:item": {
+  "description": {
+   "identifier": "sc:argent_nugget",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "sc_argent_nugget",
+   "minecraft:display_name": {
+    "value": "Argent Nugget"
+   },
+   "minecraft:max_stack_size": 64
+  }
+ }
+}

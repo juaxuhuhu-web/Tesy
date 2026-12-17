@@ -1,0 +1,334 @@
+{
+ "pools": [
+  {
+   "rolls": {
+    "min": 3,
+    "max": 6
+   },
+   "entries": [
+    {
+     "type": "item",
+     "name": "minecraft:bread",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:apple",
+     "weight": 8,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:wheat",
+     "weight": 8,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 2,
+        "max": 8
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:potato",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:carrot",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:stick",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 2,
+        "max": 6
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:coal",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:torch",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 2,
+        "max": 6
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:string",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:leather",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:iron_nugget",
+     "weight": 4,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 6
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:emerald",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:book",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:candle",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:white_wool",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:flint",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:arrow",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 2,
+        "max": 8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "item",
+     "name": "uc:katana",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:dual_blades",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:longsword",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:machete",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:hatchet",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:steel_sword",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:lance",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:nodachi",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:naginata",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:yari",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:kunai",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:rondel",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:tanto",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:longbow",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:yumi",
+     "weight": 1
+    },
+    {
+     "type": "empty",
+     "weight": 435
+    }
+   ]
+  }
+ ]
+}

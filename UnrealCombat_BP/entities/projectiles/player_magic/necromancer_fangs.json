@@ -1,0 +1,89 @@
+{
+  "format_version": "1.21.20",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "fc:necromancer_player_fangs",
+      "is_summonable": true,
+      "is_spawnable": false,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "despawn": {
+        "minecraft:instant_despawn": {
+          "remove_child_entities": true
+        }
+      }
+    },
+    "components": {
+      "minecraft:collision_box": {
+        "width": 0,
+        "height": 0
+      },
+      "minecraft:health": {
+        "value": 1
+      },
+      "minecraft:physics": {
+        "has_collision": false,
+        "has_gravity": false
+      },
+      "minecraft:scale": {
+        "value": 1
+      },
+      "minecraft:damage_sensor": {
+        "triggers": {
+          "on_damage": {
+            "cause": "all",
+            "deals_damage": false
+          }
+        }
+      },
+      "minecraft:type_family": {
+        "family": [
+          "invisible"
+        ]
+      },
+      "minecraft:behavior.knockback_roar": {
+        "priority": 0,
+        "attack_time": 0.42,
+        "cooldown_time": 22,
+        "knockback_horizontal_strength": -1,
+        "knockback_vertical_strength": -20,
+        "knockback_range": 2,
+        "knockback_damage": 12,
+        "duration": 0.8333,
+        "knockback_filters": {
+          "all_of": [
+            {
+              "test": "is_family",
+              "subject": "other",
+              "operator": "!=",
+              "value": "player"
+            }
+          ]
+        },
+        "on_roar_end": {
+          "event": "despawn"
+        }
+      },
+      "minecraft:knockback_resistance": {
+        "value": 100
+      }
+    },
+    "events": {
+      "minecraft:entity_spawned": {
+        "queue_command": {
+          "command": [
+            "playsound mob.evocation_fangs.attack @a[r=5]"
+          ]
+        }
+      },
+      "despawn": {
+        "add": {
+          "component_groups": [
+            "despawn"
+          ]
+        }
+      }
+    }
+  }
+}

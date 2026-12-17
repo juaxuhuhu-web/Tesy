@@ -1,0 +1,1776 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.uc.pushup.starter": {
+   "loop": true,
+   "animation_length": 6.75,
+   "bones": {
+    "root": {
+     "rotation": {
+      "0.00": [
+       65,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0
+      ],
+      "0.05": [
+       64.6,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "0.10": [
+       63.8,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "0.15": [
+       63.2,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "0.20": [
+       63.4,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "0.25": [
+       65.0,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "0.30": [
+       66.044,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "0.35": [
+       67.467,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "0.40": [
+       69.2,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "0.45": [
+       71.178,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "0.50": [
+       73.333,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "0.55": [
+       75.6,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "0.60": [
+       77.911,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "0.65": [
+       80.2,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "0.70": [
+       82.4,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "0.75": [
+       84.444,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "0.80": [
+       86.267,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "0.85": [
+       87.8,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "0.90": [
+       88.978,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "0.95": [
+       89.733,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.00": [
+       90.0,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.05": [
+       89.681,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.10": [
+       88.785,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.15": [
+       87.4,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.20": [
+       85.615,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.25": [
+       83.519,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.30": [
+       81.2,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.35": [
+       78.748,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.40": [
+       76.252,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.45": [
+       73.8,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.50": [
+       71.481,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.55": [
+       69.385,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.60": [
+       67.6,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.65": [
+       66.215,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.70": [
+       65.319,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.75": [
+       65.0,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.80": [
+       65.081,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.85": [
+       65.319,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.90": [
+       65.7,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "1.95": [
+       66.215,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.00": [
+       66.852,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.05": [
+       67.6,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.10": [
+       68.448,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.15": [
+       69.385,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.20": [
+       70.4,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.25": [
+       71.481,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.30": [
+       72.619,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.35": [
+       73.8,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.40": [
+       75.015,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.45": [
+       76.252,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.50": [
+       77.5,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.55": [
+       78.748,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.60": [
+       79.985,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.65": [
+       81.2,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.70": [
+       82.381,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.75": [
+       83.519,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.80": [
+       84.6,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.85": [
+       85.615,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.90": [
+       86.552,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "2.95": [
+       87.4,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.00": [
+       88.148,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.05": [
+       88.785,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.10": [
+       89.3,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.15": [
+       89.681,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.20": [
+       89.919,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.25": [
+       90.0,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.30": [
+       89.681,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.35": [
+       88.785,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.40": [
+       87.4,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.45": [
+       85.615,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.50": [
+       83.519,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.55": [
+       81.2,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.60": [
+       78.748,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.65": [
+       76.252,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.70": [
+       73.8,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.75": [
+       71.481,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.80": [
+       69.385,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.85": [
+       67.6,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.90": [
+       66.215,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "3.95": [
+       65.319,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.00": [
+       65.0,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.05": [
+       65.081,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.10": [
+       65.319,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.15": [
+       65.7,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.20": [
+       66.215,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.25": [
+       66.852,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.30": [
+       67.6,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.35": [
+       68.448,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.40": [
+       69.385,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.45": [
+       70.4,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.50": [
+       71.481,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.55": [
+       72.619,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.60": [
+       73.8,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.65": [
+       75.015,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.70": [
+       76.252,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.75": [
+       77.5,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.80": [
+       78.748,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.85": [
+       79.985,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.90": [
+       81.2,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "4.95": [
+       82.381,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.00": [
+       83.519,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.05": [
+       84.6,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.10": [
+       85.615,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.15": [
+       86.552,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.20": [
+       87.4,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.25": [
+       88.148,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.30": [
+       88.785,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.35": [
+       89.3,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.40": [
+       89.681,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.45": [
+       89.919,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.50": [
+       90.0,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.55": [
+       89.733,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.60": [
+       88.978,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.65": [
+       87.8,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.70": [
+       86.267,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.75": [
+       84.444,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.80": [
+       82.4,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.85": [
+       80.2,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.90": [
+       77.911,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "5.95": [
+       75.6,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "6.00": [
+       73.333,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "6.05": [
+       71.178,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "6.10": [
+       69.2,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "6.15": [
+       67.467,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "6.20": [
+       66.044,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "6.25": [
+       65.0,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "6.30": [
+       63.987,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "6.35": [
+       63.4,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "6.40": [
+       63.162,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "6.45": [
+       63.2,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "6.50": [
+       63.438,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "6.55": [
+       63.8,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "6.60": [
+       64.213,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "6.65": [
+       64.6,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "6.70": [
+       64.888,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0.0
+      ],
+      "6.75": [
+       65,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0
+      ]
+     },
+     "position": {
+      "0.0": {
+       "post": [
+        "12 * math.sin((q.is_in_ui ? 0 : q.target_y_rotation))",
+        1,
+        "12 * math.cos((q.is_in_ui ? 0 : q.target_y_rotation))"
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "0.25": {
+       "post": [
+        "12 * math.sin((q.is_in_ui ? 0 : q.target_y_rotation))",
+        1,
+        "12 * math.cos((q.is_in_ui ? 0 : q.target_y_rotation))"
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "1.0": {
+       "post": [
+        "12 * math.sin((q.is_in_ui ? 0 : q.target_y_rotation))",
+        2,
+        "12 * math.cos((q.is_in_ui ? 0 : q.target_y_rotation))"
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "1.75": {
+       "post": [
+        "12 * math.sin((q.is_in_ui ? 0 : q.target_y_rotation))",
+        1,
+        "12 * math.cos((q.is_in_ui ? 0 : q.target_y_rotation))"
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "3.25": {
+       "post": [
+        "12 * math.sin((q.is_in_ui ? 0 : q.target_y_rotation))",
+        2,
+        "12 * math.cos((q.is_in_ui ? 0 : q.target_y_rotation))"
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "4.0": {
+       "post": [
+        "12 * math.sin((q.is_in_ui ? 0 : q.target_y_rotation))",
+        1,
+        "12 * math.cos((q.is_in_ui ? 0 : q.target_y_rotation))"
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "5.5": {
+       "post": [
+        "12 * math.sin((q.is_in_ui ? 0 : q.target_y_rotation))",
+        2,
+        "12 * math.cos((q.is_in_ui ? 0 : q.target_y_rotation))"
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "6.25": {
+       "post": [
+        "12 * math.sin((q.is_in_ui ? 0 : q.target_y_rotation))",
+        1,
+        "12 * math.cos((q.is_in_ui ? 0 : q.target_y_rotation))"
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "6.75": {
+       "post": [
+        "12 * math.sin((q.is_in_ui ? 0 : q.target_y_rotation))",
+        1,
+        "12 * math.cos((q.is_in_ui ? 0 : q.target_y_rotation))"
+       ],
+       "lerp_mode": "catmullrom"
+      }
+     }
+    },
+    "head": {
+     "rotation": {
+      "0.0": {
+       "post": [
+        -47.5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "0.25": {
+       "post": [
+        -5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "0.75": {
+       "post": [
+        -5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "1.0": {
+       "post": [
+        -29.3894,
+        -3.7036,
+        4.9895
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "1.75": {
+       "post": [
+        -5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "2.25": {
+       "post": [
+        -5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "3.0": {
+       "post": [
+        -5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "3.25": {
+       "post": [
+        -29.3894,
+        -3.7036,
+        4.9895
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "4.0": {
+       "post": [
+        -5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "4.5": {
+       "post": [
+        -5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "5.25": {
+       "post": [
+        -12.5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "5.5": {
+       "post": [
+        -29.3894,
+        -3.7036,
+        4.9895
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "6.25": {
+       "post": [
+        -5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "6.75": {
+       "post": [
+        -47.5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      }
+     },
+     "position": {
+      "0.75": {
+       "pre": [
+        0,
+        0,
+        0
+       ],
+       "post": [
+        0,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "2.25": {
+       "post": [
+        0,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "3.0": {
+       "post": [
+        0,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "4.5": {
+       "post": [
+        0,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "5.25": {
+       "post": [
+        0,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      }
+     }
+    },
+    "rightArm": {
+     "rotation": {
+      "0.0": {
+       "post": [
+        -45,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "0.25": {
+       "post": [
+        -70,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "0.5": {
+       "post": [
+        -65.2855,
+        9.8251,
+        -20.3426
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "0.75": {
+       "post": [
+        -54.3504,
+        -10.9142,
+        10.7032
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "1.0": {
+       "post": [
+        -45,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "1.75": {
+       "post": [
+        -70,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "2.0": {
+       "post": [
+        -65.2855,
+        9.8251,
+        -20.3426
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "2.25": {
+       "post": [
+        -54.3504,
+        -10.9142,
+        10.7032
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "3.0": {
+       "post": [
+        -54.3504,
+        -10.9142,
+        10.7032
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "3.25": {
+       "post": [
+        -45,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "4.0": {
+       "post": [
+        -70,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "4.25": {
+       "post": [
+        -65.2855,
+        9.8251,
+        -20.3426
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "4.5": {
+       "post": [
+        -54.3504,
+        -10.9142,
+        10.7032
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "5.25": {
+       "post": [
+        -54.3504,
+        -10.9142,
+        10.7032
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "5.5": {
+       "post": [
+        -45,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "6.25": {
+       "post": [
+        -70,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "6.5": {
+       "post": [
+        -55,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "6.75": {
+       "post": [
+        -45,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      }
+     },
+     "position": {
+      "0.0": {
+       "post": [
+        0,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "0.25": {
+       "post": [
+        0,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "1.0": {
+       "post": [
+        0,
+        0,
+        6
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "1.75": {
+       "post": [
+        0,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "3.25": {
+       "post": [
+        0,
+        0,
+        6
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "4.0": {
+       "post": [
+        0,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "5.5": {
+       "post": [
+        0,
+        0,
+        6
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "6.25": {
+       "post": [
+        0,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "6.75": {
+       "post": [
+        0,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      }
+     }
+    },
+    "leftArm": {
+     "rotation": {
+      "0.0": {
+       "post": [
+        -52.5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "0.25": {
+       "post": [
+        -72.5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "0.5": {
+       "post": [
+        -68.5552,
+        -7.5796,
+        18.5626
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "0.75": {
+       "post": [
+        -61.0637,
+        12.2992,
+        -17.6922
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "1.0": {
+       "post": [
+        -52.5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "1.75": {
+       "post": [
+        -72.5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "2.0": {
+       "post": [
+        -68.5552,
+        -7.5796,
+        18.5626
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "2.25": {
+       "post": [
+        -61.0637,
+        12.2992,
+        -17.6922
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "3.0": {
+       "post": [
+        -61.0637,
+        12.2992,
+        -17.6922
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "3.25": {
+       "post": [
+        -52.5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "4.0": {
+       "post": [
+        -72.5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "4.25": {
+       "post": [
+        -68.5552,
+        -7.5796,
+        18.5626
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "4.5": {
+       "post": [
+        -61.0637,
+        12.2992,
+        -17.6922
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "5.25": {
+       "post": [
+        -61.0637,
+        12.2992,
+        -17.6922
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "5.5": {
+       "post": [
+        -52.5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "6.25": {
+       "post": [
+        -72.5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "6.5": {
+       "post": [
+        -57.5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "6.75": {
+       "post": [
+        -52.5,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      }
+     },
+     "position": {
+      "0.0": {
+       "post": [
+        0,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "0.25": {
+       "post": [
+        0,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "1.0": {
+       "post": [
+        0,
+        0,
+        6
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "1.75": {
+       "post": [
+        0,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "3.25": {
+       "post": [
+        0,
+        0,
+        6
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "4.0": {
+       "post": [
+        0,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "5.5": {
+       "post": [
+        0,
+        0,
+        6
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "6.25": {
+       "post": [
+        0,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      },
+      "6.75": {
+       "post": [
+        0,
+        0,
+        0
+       ],
+       "lerp_mode": "catmullrom"
+      }
+     }
+    },
+    "waist": {
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      0,
+      0
+     ]
+    },
+    "body": {
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      0,
+      0
+     ]
+    },
+    "rightLeg": {
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      0,
+      0
+     ]
+    },
+    "leftLeg": {
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "override_previous_animation": true,
+   "timeline": {
+    "0.0": "v.uc_pt = q.life_time;",
+    "0.1": "v.uc_pt = q.life_time;",
+    "0.2": "v.uc_pt = q.life_time;",
+    "0.3": "v.uc_pt = q.life_time;",
+    "0.4": "v.uc_pt = q.life_time;",
+    "0.5": "v.uc_pt = q.life_time;",
+    "0.6": "v.uc_pt = q.life_time;",
+    "0.7": "v.uc_pt = q.life_time;",
+    "0.8": "v.uc_pt = q.life_time;",
+    "0.9": "v.uc_pt = q.life_time;",
+    "1.0": "v.uc_pt = q.life_time;",
+    "1.1": "v.uc_pt = q.life_time;",
+    "1.2": "v.uc_pt = q.life_time;",
+    "1.3": "v.uc_pt = q.life_time;",
+    "1.4": "v.uc_pt = q.life_time;",
+    "1.5": "v.uc_pt = q.life_time;",
+    "1.6": "v.uc_pt = q.life_time;",
+    "1.7": "v.uc_pt = q.life_time;",
+    "1.8": "v.uc_pt = q.life_time;",
+    "1.9": "v.uc_pt = q.life_time;",
+    "2.0": "v.uc_pt = q.life_time;",
+    "2.1": "v.uc_pt = q.life_time;",
+    "2.2": "v.uc_pt = q.life_time;",
+    "2.3": "v.uc_pt = q.life_time;",
+    "2.4": "v.uc_pt = q.life_time;",
+    "2.5": "v.uc_pt = q.life_time;",
+    "2.6": "v.uc_pt = q.life_time;",
+    "2.7": "v.uc_pt = q.life_time;",
+    "2.8": "v.uc_pt = q.life_time;",
+    "2.9": "v.uc_pt = q.life_time;",
+    "3.0": "v.uc_pt = q.life_time;",
+    "3.1": "v.uc_pt = q.life_time;",
+    "3.2": "v.uc_pt = q.life_time;",
+    "3.3": "v.uc_pt = q.life_time;",
+    "3.4": "v.uc_pt = q.life_time;",
+    "3.5": "v.uc_pt = q.life_time;",
+    "3.6": "v.uc_pt = q.life_time;",
+    "3.7": "v.uc_pt = q.life_time;",
+    "3.8": "v.uc_pt = q.life_time;",
+    "3.9": "v.uc_pt = q.life_time;",
+    "4.0": "v.uc_pt = q.life_time;",
+    "4.1": "v.uc_pt = q.life_time;",
+    "4.2": "v.uc_pt = q.life_time;",
+    "4.3": "v.uc_pt = q.life_time;",
+    "4.4": "v.uc_pt = q.life_time;",
+    "4.5": "v.uc_pt = q.life_time;",
+    "4.6": "v.uc_pt = q.life_time;",
+    "4.7": "v.uc_pt = q.life_time;",
+    "4.8": "v.uc_pt = q.life_time;",
+    "4.9": "v.uc_pt = q.life_time;",
+    "5.0": "v.uc_pt = q.life_time;",
+    "5.1": "v.uc_pt = q.life_time;",
+    "5.2": "v.uc_pt = q.life_time;",
+    "5.3": "v.uc_pt = q.life_time;",
+    "5.4": "v.uc_pt = q.life_time;",
+    "5.5": "v.uc_pt = q.life_time;",
+    "5.6": "v.uc_pt = q.life_time;",
+    "5.7": "v.uc_pt = q.life_time;",
+    "5.8": "v.uc_pt = q.life_time;",
+    "5.9": "v.uc_pt = q.life_time;",
+    "6.0": "v.uc_pt = q.life_time;",
+    "6.1": "v.uc_pt = q.life_time;",
+    "6.2": "v.uc_pt = q.life_time;",
+    "6.3": "v.uc_pt = q.life_time;",
+    "6.4": "v.uc_pt = q.life_time;",
+    "6.5": "v.uc_pt = q.life_time;",
+    "6.6": "v.uc_pt = q.life_time;",
+    "6.7": "v.uc_pt = q.life_time;"
+   }
+  },
+  "animation.uc.pushup.stance": {
+   "animation_length": 0.75,
+   "bones": {
+    "root": {
+     "rotation": {
+      "0.0": [
+       0,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0
+      ],
+      "0.25": [
+       25,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0
+      ],
+      "0.5": [
+       50,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0
+      ],
+      "0.75": [
+       65,
+       "(q.is_in_ui ? 0 : q.target_y_rotation)",
+       0
+      ]
+     },
+     "position": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.25": [
+       "5 * math.sin((q.is_in_ui ? 0 : q.target_y_rotation))",
+       0,
+       "5 * math.cos((q.is_in_ui ? 0 : q.target_y_rotation))"
+      ],
+      "0.5": [
+       "8 * math.sin((q.is_in_ui ? 0 : q.target_y_rotation))",
+       1,
+       "8 * math.cos((q.is_in_ui ? 0 : q.target_y_rotation))"
+      ],
+      "0.75": [
+       "12 * math.sin((q.is_in_ui ? 0 : q.target_y_rotation))",
+       1,
+       "12 * math.cos((q.is_in_ui ? 0 : q.target_y_rotation))"
+      ]
+     }
+    },
+    "rightArm": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.25": [
+       -42.5,
+       0,
+       0
+      ],
+      "0.5": [
+       -47.1987,
+       -1.9109,
+       1.6868
+      ],
+      "0.75": [
+       -62.5,
+       0,
+       0
+      ]
+     },
+     "position": [
+      0,
+      0,
+      0
+     ]
+    },
+    "leftArm": {
+     "rotation": {
+      "0.0": [
+       0,
+       0,
+       0
+      ],
+      "0.25": [
+       -47.5,
+       0,
+       0
+      ],
+      "0.5": [
+       -55.4946,
+       2.5979,
+       -2.07
+      ],
+      "0.75": [
+       -65,
+       0,
+       0
+      ]
+     },
+     "position": [
+      0,
+      0,
+      0
+     ]
+    },
+    "rightLeg": {
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    },
+    "leftLeg": {
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    },
+    "head": {
+     "rotation": [
+      0,
+      0,
+      0
+     ]
+    },
+    "waist": {
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      0,
+      0
+     ]
+    },
+    "body": {
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "loop": "hold_on_last_frame",
+   "override_previous_animation": true,
+   "timeline": {
+    "0.0": "v.uc_pt = q.life_time;",
+    "0.1": "v.uc_pt = q.life_time;",
+    "0.2": "v.uc_pt = q.life_time;",
+    "0.3": "v.uc_pt = q.life_time;",
+    "0.4": "v.uc_pt = q.life_time;",
+    "0.5": "v.uc_pt = q.life_time;",
+    "0.6": "v.uc_pt = q.life_time;",
+    "0.7": "v.uc_pt = q.life_time;"
+   }
+  },
+  "animation.uc.pushup.flat": {
+   "loop": true,
+   "override_previous_animation": true,
+   "bones": {
+    "root": {
+     "rotation": [
+      90.0,
+      "(q.is_in_ui ? 0 : q.target_y_rotation)",
+      0.0
+     ],
+     "position": [
+      "12 * math.sin((q.is_in_ui ? 0 : q.target_y_rotation))",
+      2.0,
+      "12 * math.cos((q.is_in_ui ? 0 : q.target_y_rotation))"
+     ]
+    },
+    "head": {
+     "rotation": [
+      -29.389,
+      -3.704,
+      4.989
+     ],
+     "position": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "rightArm": {
+     "rotation": [
+      -45.0,
+      0.0,
+      0.0
+     ],
+     "position": [
+      0.0,
+      0.0,
+      6.0
+     ]
+    },
+    "leftArm": {
+     "rotation": [
+      -52.5,
+      0.0,
+      0.0
+     ],
+     "position": [
+      0.0,
+      0.0,
+      6.0
+     ]
+    },
+    "waist": {
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      0,
+      0
+     ]
+    },
+    "body": {
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      0,
+      0
+     ]
+    },
+    "rightLeg": {
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      0,
+      0
+     ]
+    },
+    "leftLeg": {
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "animation_length": 1.0,
+   "timeline": {
+    "0.0": "v.uc_pt = q.life_time;",
+    "0.1": "v.uc_pt = q.life_time;",
+    "0.2": "v.uc_pt = q.life_time;",
+    "0.3": "v.uc_pt = q.life_time;",
+    "0.4": "v.uc_pt = q.life_time;",
+    "0.5": "v.uc_pt = q.life_time;",
+    "0.6": "v.uc_pt = q.life_time;",
+    "0.7": "v.uc_pt = q.life_time;",
+    "0.8": "v.uc_pt = q.life_time;",
+    "0.9": "v.uc_pt = q.life_time;"
+   }
+  }
+ }
+}

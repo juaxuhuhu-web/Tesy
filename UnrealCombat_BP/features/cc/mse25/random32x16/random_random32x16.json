@@ -1,0 +1,32 @@
+{
+  "format_version": "1.21.132",
+
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "cc_mse25:cc/mse25/random32x16/random_random32x16"
+    },
+    "features": [
+      ["cc_mse25:cc/mse25/random32x16/random32x16_1_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_2_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_3_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_4_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_5_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_6_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_7_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_8_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_9_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_10_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_11_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_12_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_13_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_14_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_15_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_16_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_17_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_18_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_19_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_20_structure", 1],
+      ["cc_mse25:cc/mse25/random32x16/random32x16_21_structure", 1]
+    ]
+  }
+}

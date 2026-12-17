@@ -1,0 +1,37 @@
+{
+ "format_version": "1.20.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "uc:kunai_n3_drawing",
+   "menu_category": {
+    "category": "none"
+   }
+  },
+  "components": {
+   "minecraft:display_name": {
+    "value": "Kunai"
+   },
+   "minecraft:icon": {
+    "texture": "uc_mw_kunai"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:hand_equipped": true,
+   "minecraft:damage": 1,
+   "minecraft:can_destroy_in_creative": false,
+   "minecraft:enchantable": {
+    "slot": "sword",
+    "value": 15
+   },
+   "minecraft:tags": {
+    "tags": [
+     "minecraft:is_sword",
+     "uc:kunai_n3_drawing"
+    ]
+   },
+   "minecraft:food": {
+    "can_always_eat": true
+   },
+   "minecraft:use_duration": 99999999
+  }
+ }
+}

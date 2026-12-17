@@ -1,0 +1,25 @@
+{
+  "format_version": "1.21.132",
+
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "cc_mse25:cc/mse25/random16x16/random_random"
+    },
+    "features": [
+      ["cc_mse25:cc/mse25/random16x16/random_1_structure", 1],
+      ["cc_mse25:cc/mse25/random16x16/random_2_structure", 1],
+      ["cc_mse25:cc/mse25/random16x16/random_3_structure", 1],
+      ["cc_mse25:cc/mse25/random16x16/random_4_structure", 1],
+      ["cc_mse25:cc/mse25/random16x16/random_5_structure", 1],
+      ["cc_mse25:cc/mse25/random16x16/random_6_structure", 1],
+      ["cc_mse25:cc/mse25/random16x16/random_7_structure", 1],
+      ["cc_mse25:cc/mse25/random16x16/random_8_structure", 1],
+      ["cc_mse25:cc/mse25/random16x16/random_9_structure", 1],
+      ["cc_mse25:cc/mse25/random16x16/random_10_structure", 1],
+      ["cc_mse25:cc/mse25/random16x16/random_11_structure", 1],
+      ["cc_mse25:cc/mse25/random16x16/random_12_structure", 1],
+      ["cc_mse25:cc/mse25/random16x16/random_13_structure", 1],
+      ["cc_mse25:cc/mse25/random16x16/random_14_structure", 1]
+    ]
+  }
+}

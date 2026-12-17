@@ -1,0 +1,12 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.lua_ma.dyeable_armor": {
+      "materials": [
+        { "*": "v.is_dyed ? (v.is_enchanted ? Material.dyed_enchanted : Material.dyed) : (v.is_enchanted ? Material.enchanted : Material.default)" }
+      ],
+      "geometry": "variable.is_dyed ? Geometry.dyed : Geometry.default",
+      "textures": [ "variable.is_dyed ? Texture.dyed : Texture.default", "Texture.enchanted" ]
+    }
+  }
+}

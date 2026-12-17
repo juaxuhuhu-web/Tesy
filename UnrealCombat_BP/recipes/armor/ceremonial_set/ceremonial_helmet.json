@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_ceremonial_helmet"
+  },
+  "tags": [
+   "uc_armour"
+  ],
+  "pattern": [
+   " C ",
+   "ABA",
+   "BBB"
+  ],
+  "key": {
+   "A": {
+    "item": "lua_ma:infernal_metal_plate"
+   },
+   "B": {
+    "item": "minecraft:gold_ingot"
+   },
+   "C": {
+    "item": "minecraft:red_wool"
+   }
+  },
+  "unlock": {
+   "context": "AlwaysUnlocked"
+  },
+  "result": {
+   "item": "lua_ma:lua_ma_ceremonial_helmet"
+  }
+ }
+}

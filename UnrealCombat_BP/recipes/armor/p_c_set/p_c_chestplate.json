@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_padded_chainmail_chestplate"
+  },
+  "tags": [
+   "uc_armour"
+  ],
+  "pattern": [
+   "B B",
+   "BAB",
+   "CBC"
+  ],
+  "key": {
+   "A": {
+    "item": "lua_ma:chainmail_plate"
+   },
+   "B": {
+    "item": "minecraft:chain"
+   },
+   "C": {
+    "item": "minecraft:leather"
+   }
+  },
+  "unlock": {
+   "context": "AlwaysUnlocked"
+  },
+  "result": {
+   "item": "lua_ma:lua_ma_padded_chainmail_chestplate"
+  }
+ }
+}

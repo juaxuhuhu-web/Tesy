@@ -1,0 +1,27 @@
+{
+ "format_version": "1.21.60",
+ "minecraft:block": {
+  "description": {
+   "identifier": "uc:town_path",
+   "menu_category": {
+    "category": "nature"
+   }
+  },
+  "components": {
+   "minecraft:geometry": "minecraft:geometry.full_block",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "uc_town_path",
+     "render_method": "opaque"
+    }
+   },
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 0.6
+   },
+   "minecraft:destructible_by_explosion": {
+    "explosion_resistance": 3
+   },
+   "minecraft:map_color": "#7f7f7f"
+  }
+ }
+}

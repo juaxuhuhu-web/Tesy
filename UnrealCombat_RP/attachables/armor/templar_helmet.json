@@ -1,0 +1,30 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:attachable": {
+  "description": {
+   "identifier": "uc:templar_helmet",
+   "materials": {
+    "default": "armor",
+    "enchanted": "armor_enchanted"
+   },
+   "textures": {
+    "default": "textures/models/armor/knights_great_helm",
+    "enchanted": "textures/misc/enchanted_item_glint"
+   },
+   "geometry": {
+    "default": "geometry.knights_great_helm"
+   },
+   "scripts": {
+    "parent_setup": "variable.helmet_layer_visible = 0.0;",
+    "pre_animation": [
+     "v.is_first_person = c.is_first_person;"
+    ]
+   },
+   "render_controllers": [
+    {
+     "controller.render.armor": "c.item_slot != 'main_hand' && c.item_slot != 'off_hand' && (q.is_in_ui || !c.owning_entity->v.uc_fph)"
+    }
+   ]
+  }
+ }
+}

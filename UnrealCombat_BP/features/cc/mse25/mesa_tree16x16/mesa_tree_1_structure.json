@@ -1,0 +1,40 @@
+{
+  "format_version": "1.21.132",
+  "minecraft:structure_template_feature": {
+    "description": {
+      "identifier": "cc_mse25:cc/mse25/mesa_tree16x16/mesa_tree_1_structure"
+    },
+    "structure_name": "cc_mse25:mesa_tree16x16/mesa_tree_1",
+    "adjustment_radius": 0,
+    "facing_direction": "random",
+    "constraints": {
+      "grounded": {},
+      "unburied": {},
+      "block_intersection": {
+        "block_allowlist": [
+          "minecraft:air",
+          "minecraft:cactus",
+          "minecraft:deadbush",
+          "minecraft:cactus_flower",
+          "minecraft:red_sand",
+          "minecraft:stone",
+          "minecraft:dirt",
+          "minecraft:coarse_dirt",
+          "minecraft:hardened_clay",
+          "minecraft:red_terracotta",
+          "minecraft:orange_terracotta",
+          "minecraft:yellow_terracotta",
+          "minecraft:blue_terracotta",
+          "minecraft:green_terracotta",
+          "minecraft:black_terracotta",
+          "minecraft:lime_terracotta",
+          "minecraft:white_terracotta",
+          "minecraft:pink_terracotta",
+          "minecraft:short_dry_grass",
+          "minecraft:tall_dry_grass",
+          "minecraft:reeds"
+        ]
+      }
+    }
+  }
+}

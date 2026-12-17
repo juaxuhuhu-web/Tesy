@@ -1,0 +1,27 @@
+{
+ "format_version": "1.10",
+ "minecraft:attachable": {
+  "description": {
+   "identifier": "dat:white1_flag",
+   "materials": {
+    "default": "entity_alphatest",
+    "enchanted": "entity_alphatest_glint"
+   },
+   "textures": {
+    "default": "textures/items/weapon/white1_flag",
+    "enchanted": "textures/misc/enchanted_item_glint"
+   },
+   "geometry": {
+    "default": "geometry.geo48_48"
+   },
+   "render_controllers": [
+    "controller.render.item_default"
+   ],
+   "scripts": {
+    "pre_animation": [
+     "v.is_first_person = c.is_first_person;"
+    ]
+   }
+  }
+ }
+}

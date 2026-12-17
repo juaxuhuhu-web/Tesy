@@ -1,0 +1,1 @@
+structure load "cc_mse25/chests/farmers_barn/chest2" ~ ~-1 ~

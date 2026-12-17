@@ -1,0 +1,37 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+		"description": {
+			"identifier": "fc:cairn_wight",
+			"materials": {
+				"default": "entity_emissive_alpha"
+			},
+			"textures": {
+				"default": "textures/entities/cairn_wight"
+            },
+            "geometry": {
+                "default": "geometry.cairn_wight"
+            },
+			"spawn_egg": {
+				"texture": "cairn_wight_spawn_egg"
+			},
+            "animations": {
+                "walk_controller": "controller.animation.ochi_nekros.walk_controller",
+                "attack_controller": "controller.animation.ochi_nekros.attack_controller",
+                
+                "walk": "animation.cairn_wight.walk",
+                "attack": "animation.cairn_wight.attack",
+                "idle": "animation.cairn_wight.idle"
+            },
+            "scripts": {
+                "animate": [
+                    "walk_controller",
+					"attack_controller"
+                ]
+            },
+            "render_controllers": [
+                "controller.render.nekros_colossus"
+            ]
+        }
+    }
+}

@@ -1,0 +1,39 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:fl_crossbow"
+  },
+  "tags": [
+   "uc_fletch"
+  ],
+  "pattern": [
+   "SIS",
+   "TJT",
+   " S "
+  ],
+  "key": {
+   "S": {
+    "item": "minecraft:stick"
+   },
+   "I": {
+    "item": "minecraft:iron_ingot"
+   },
+   "T": {
+    "item": "minecraft:string"
+   },
+   "J": {
+    "item": "minecraft:tripwire_hook"
+   }
+  },
+  "unlock": [
+   {
+    "item": "minecraft:stick"
+   }
+  ],
+  "result": {
+   "item": "minecraft:crossbow",
+   "count": 1
+  }
+ }
+}

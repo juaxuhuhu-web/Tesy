@@ -1,0 +1,178 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.uc.ninja.walk.arms": {
+   "loop": true,
+   "bones": {
+    "rightArm": {
+     "rotation": [
+      "-20 + math.sin(query.modified_distance_moved * 30) * 18",
+      0,
+      6
+     ]
+    },
+    "leftArm": {
+     "rotation": [
+      "-20 - math.sin(query.modified_distance_moved * 30) * 18",
+      0,
+      -6
+     ]
+    }
+   }
+  },
+  "animation.uc.ninja.walk.legs": {
+   "loop": true,
+   "bones": {
+    "head": {
+     "rotation": [
+      -12,
+      0,
+      0
+     ]
+    },
+    "rightLeg": {
+     "rotation": [
+      "math.sin(query.modified_distance_moved * 30) * 32 - 10",
+      0,
+      0
+     ],
+     "position": [
+      0,
+      0,
+      -1
+     ]
+    },
+    "leftLeg": {
+     "rotation": [
+      "-math.sin(query.modified_distance_moved * 30) * 32 - 10",
+      0,
+      0
+     ],
+     "position": [
+      0,
+      0,
+      -1
+     ]
+    },
+    "waist": {
+     "rotation": [
+      14,
+      "math.sin(query.modified_distance_moved * 30) * 4",
+      0
+     ]
+    }
+   }
+  },
+  "animation.uc.ninja.run.arms": {
+   "loop": true,
+   "bones": {
+    "rightArm": {
+     "rotation": [
+      "62 + math.sin(query.modified_distance_moved * 36) * 6",
+      -8,
+      14
+     ]
+    },
+    "leftArm": {
+     "rotation": [
+      "62 - math.sin(query.modified_distance_moved * 36) * 6",
+      8,
+      -14
+     ]
+    }
+   }
+  },
+  "animation.uc.ninja.run.legs": {
+   "loop": true,
+   "bones": {
+    "head": {
+     "rotation": [
+      -30,
+      0,
+      0
+     ]
+    },
+    "rightLeg": {
+     "rotation": [
+      "math.sin(query.modified_distance_moved * 36) * 58 - 12",
+      0,
+      0
+     ],
+     "position": [
+      0,
+      0,
+      -2
+     ]
+    },
+    "leftLeg": {
+     "rotation": [
+      "-math.sin(query.modified_distance_moved * 36) * 58 - 12",
+      0,
+      0
+     ],
+     "position": [
+      0,
+      0,
+      -2
+     ]
+    },
+    "waist": {
+     "rotation": [
+      34,
+      0,
+      0
+     ],
+     "position": [
+      0,
+      -1,
+      -1.5
+     ]
+    }
+   }
+  },
+  "animation.uc.ninja.ready": {
+   "loop": true,
+   "animation_length": 3.0,
+   "bones": {
+    "head": {
+     "rotation": [
+      -8,
+      0,
+      0
+     ]
+    },
+    "rightLeg": {
+     "rotation": [
+      -14,
+      8,
+      0
+     ],
+     "position": [
+      0,
+      0.8,
+      -1
+     ]
+    },
+    "leftLeg": {
+     "rotation": [
+      8,
+      -8,
+      0
+     ],
+     "position": [
+      0,
+      0.8,
+      1
+     ]
+    },
+    "waist": {
+     "rotation": [
+      10,
+      0,
+      0
+     ]
+    }
+   }
+  }
+ }
+}

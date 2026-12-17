@@ -1,0 +1,34 @@
+{
+ "format_version": "1.21.132",
+ "minecraft:weighted_random_feature": {
+  "description": {
+   "identifier": "cc_mse25:cc/mse25/a_structures_all/random_land_32x32_picker"
+  },
+  "features": [
+   [
+    "cc_mse25:cc/mse25/catedral32x32/catedral_1_structure",
+    14
+   ],
+   [
+    "cc_mse25:cc/mse25/house32x32/random_house",
+    14
+   ],
+   [
+    "cc_mse25:cc/mse25/large_tower32x32/random_large_tower",
+    14
+   ],
+   [
+    "cc_mse25:cc/mse25/ruins32x32/random_ruins",
+    14
+   ],
+   [
+    "cc_mse25:cc/mse25/windmill32x32/windmill_1_structure",
+    14
+   ],
+   [
+    "cc_mse25:cc/mse25/random32x16/random_random32x16",
+    14
+   ]
+  ]
+ }
+}

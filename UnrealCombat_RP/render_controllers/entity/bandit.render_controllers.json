@@ -1,0 +1,24 @@
+{
+	"format_version": "1.8.0",
+	"render_controllers": {
+		"controller.render.bandit": {
+			"arrays": {
+                "textures": {
+                    "Array.skins": [
+                        "Texture.skin_1",
+                        "Texture.skin_2"
+                    ]
+                }
+			},
+			"geometry": "geometry.default",
+			"materials": [
+				{
+				"*": "material.default"
+				}
+			],
+			"textures": [
+				"Array.skins[query.skin_id]"
+			]
+		}
+	}
+}

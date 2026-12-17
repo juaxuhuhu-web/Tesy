@@ -1,0 +1,46 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "knights:training_dummy",
+      "materials": {
+        "entity": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/training_dummy/training_dummy"
+      },
+      "geometry": {
+        "default": "geometry.training_dummy_model"
+      },
+      "animations": {
+        "rotation": "animation.dummy.rotation",
+        "hurt_front": "animation.dummy.hurt_front",
+        "hurt_front_right": "animation.dummy.hurt_front_right",
+        "hurt_right": "animation.dummy.hurt_right",
+        "hurt_back_left": "animation.dummy.hurt_back_left",
+        "hurt_back": "animation.dummy.hurt_back",
+        "hurt_back_right": "animation.dummy.hurt_back_right",
+        "hurt_left": "animation.dummy.hurt_left",
+        "hurt_front_left": "animation.dummy.hurt_front_left",
+        "hurt_undef_right": "animation.dummy.hurt_undef_right",
+        "hurt_undef_left": "animation.dummy.hurt_undef_left",
+        "hurt_controller": "controller.animation.target_dummy"
+      },
+      "scripts": {
+        "pre_animation": [
+          "variable.hurt_direction = q.property('trainingdummy:hurt_direction');"
+        ],
+        "animate": [
+          "hurt_controller",
+          "rotation"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.training_dummy"
+      ],
+      "spawn_egg": {
+        "texture": "training_dummy_item"
+      }
+    }
+  }
+}

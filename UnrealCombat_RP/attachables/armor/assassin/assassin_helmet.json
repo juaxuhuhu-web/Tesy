@@ -1,0 +1,33 @@
+{
+ "format_version": "1.8.0",
+ "minecraft:attachable": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_assassin_helmet",
+   "materials": {
+    "default": "armor",
+    "dyed": "entity_alphatest_change_color",
+    "dyed_enchanted": "armor_leather_enchanted",
+    "enchanted": "armor_enchanted"
+   },
+   "textures": {
+    "default": "textures/lua/ma/models/armor/assassin_armor",
+    "dyed": "textures/lua/ma/models/armor/assassin_armor_dyed.tga",
+    "enchanted": "textures/misc/enchanted_actor_glint"
+   },
+   "geometry": {
+    "default": "geometry.lua_ma.assassin_helmet",
+    "dyed": "geometry.lua_ma.assassin_helmet"
+   },
+   "scripts": {
+    "parent_setup": "variable.helmet_layer_visible = 0.0;",
+    "pre_animation": [
+     "v.is_first_person = c.is_first_person;",
+     "variable.is_dyed = query.armor_color_slot(0, 0) != 1.0 || query.armor_color_slot(0, 1) != 1.0 || query.armor_color_slot(0, 2) != 1.0;"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.lua_ma.dyeable_armor"
+   ]
+  }
+ }
+}

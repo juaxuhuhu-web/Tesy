@@ -1,0 +1,600 @@
+{
+ "format_version": "1.18.0",
+ "minecraft:entity": {
+  "description": {
+   "identifier": "dat:mon_infantry",
+   "is_spawnable": true,
+   "is_summonable": true,
+   "is_experimental": false
+  },
+  "component_groups": {
+   "soldier_attack": {
+    "minecraft:behavior.nearest_attackable_target": {
+     "priority": 4,
+     "must_see": true,
+     "reselect_targets": true,
+     "must_reach": false,
+     "within_radius": 126,
+     "entity_types": [
+      {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "operator": "!=",
+          "value": "mon"
+         },
+         {
+          "test": "is_family",
+          "subject": "other",
+          "operator": "==",
+          "value": "dat_soldier"
+         },
+         {
+          "test": "has_tag",
+          "subject": "self",
+          "operator": "==",
+          "value": "attack"
+         }
+        ]
+       },
+       "max_dist": 126,
+       "priority": 4
+      },
+      {
+       "filters": {
+        "all_of": [
+         {
+          "test": "has_tag",
+          "subject": "other",
+          "operator": "!=",
+          "value": "mon"
+         },
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "player"
+         },
+         {
+          "test": "has_tag",
+          "subject": "self",
+          "operator": "==",
+          "value": "attack"
+         }
+        ]
+       },
+       "max_dist": 126,
+       "priority": 4
+      },
+      {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "operator": "!=",
+          "value": "mon"
+         },
+         {
+          "test": "is_family",
+          "subject": "other",
+          "operator": "==",
+          "value": "dat_soldier"
+         },
+         {
+          "test": "has_tag",
+          "subject": "self",
+          "operator": "!=",
+          "value": "attack"
+         }
+        ]
+       },
+       "max_dist": 30,
+       "priority": 4
+      },
+      {
+       "filters": {
+        "all_of": [
+         {
+          "test": "has_tag",
+          "subject": "other",
+          "operator": "!=",
+          "value": "mon"
+         },
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "player"
+         },
+         {
+          "test": "has_tag",
+          "subject": "self",
+          "operator": "!=",
+          "value": "attack"
+         }
+        ]
+       },
+       "max_dist": 30,
+       "priority": 5
+      },
+      {
+       "filters": {
+        "any_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "monster"
+         },
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "illager"
+         },
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "undead"
+         }
+        ]
+       },
+       "max_dist": 5,
+       "priority": 5
+      }
+     ]
+    }
+   },
+   "melee_mode": {
+    "minecraft:behavior.delayed_attack": {
+     "attack_duration": 0.5,
+     "hit_delay_pct": 0.3,
+     "reach_multiplier": 2.8,
+     "speed_multiplier": 1.0,
+     "priority": 4
+    },
+    "minecraft:skin_id": {
+     "value": 9
+    },
+    "minecraft:equipment": {
+     "table": "loot_tables/dat/pike.json"
+    },
+    "minecraft:area_attack": {
+     "damage_range": 0.5,
+     "damage_per_tick": 1,
+     "entity_filter": {
+      "all_of": [
+       {
+        "test": "is_family",
+        "subject": "other",
+        "value": "cavalry"
+       },
+       {
+        "test": "is_family",
+        "subject": "other",
+        "operator": "!=",
+        "value": "mon"
+       }
+      ]
+     },
+     "cause": "entity_attack"
+    }
+   },
+   "ranged_mode": {
+    "minecraft:behavior.avoid_mob_type": {
+     "priority": 2,
+     "entity_types": [
+      {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "dat_soldier"
+         },
+         {
+          "test": "is_family",
+          "subject": "other",
+          "operator": "!=",
+          "value": "mon"
+         }
+        ]
+       },
+       "max_dist": 6
+      },
+      {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "player"
+         },
+         {
+          "test": "has_tag",
+          "subject": "other",
+          "operator": "!=",
+          "value": "mon"
+         }
+        ]
+       },
+       "max_dist": 8
+      }
+     ]
+    },
+    "minecraft:behavior.ranged_attack": {
+     "priority": 3,
+     "attack_interval_min": 1,
+     "attack_interval_max": 3,
+     "attack_radius": 40,
+     "speed_multiplier": 0.8
+    },
+    "minecraft:shooter": {
+     "def": "dat:arrow"
+    },
+    "minecraft:skin_id": {
+     "value": 10
+    },
+    "minecraft:equipment": {
+     "table": "loot_tables/dat/bow.json"
+    }
+   },
+   "trained": {
+    "minecraft:variant": {
+     "value": 0
+    },
+    "minecraft:health": {
+     "value": 40,
+     "max": 45
+    },
+    "minecraft:knockback_resistance": {
+     "value": 0.35,
+     "max": 0.4
+    },
+    "minecraft:type_family": {
+     "family": [
+      "mon_infantry",
+      "mon",
+      "dat_soldier"
+     ]
+    }
+   },
+   "expert": {
+    "minecraft:variant": {
+     "value": 1
+    },
+    "minecraft:health": {
+     "value": 80,
+     "max": 85
+    },
+    "minecraft:knockback_resistance": {
+     "value": 0.6,
+     "max": 0.6
+    },
+    "minecraft:type_family": {
+     "family": [
+      "mon_infantry",
+      "mon",
+      "dat_soldier"
+     ]
+    }
+   },
+   "add_flag": {
+    "minecraft:addrider": {
+     "entity_type": "dat:mon_banner"
+    },
+    "minecraft:rideable": {
+     "pull_in_entities": false,
+     "family_types": [
+      "mon_banner"
+     ],
+     "seat_count": 1,
+     "seats": {
+      "position": [
+       0.2,
+       1.0,
+       -0.25
+      ]
+     }
+    }
+   }
+  },
+  "components": {
+   "minecraft:attack": {
+    "damage": 1
+   },
+   "minecraft:is_hidden_when_invisible": {},
+   "minecraft:collision_box": {
+    "width": 0.6,
+    "height": 1.9
+   },
+   "minecraft:type_family": {
+    "family": [
+     "mon"
+    ]
+   },
+   "minecraft:tick_world": {
+    "never_despawn": true
+   },
+   "minecraft:conditional_bandwidth_optimization": {},
+   "minecraft:experience_reward": {
+    "on_death": "query.last_hit_by_player ? 10 : 0"
+   },
+   "minecraft:breathable": {
+    "total_supply": 15,
+    "suffocate_time": 0
+   },
+   "minecraft:health": {
+    "value": 30,
+    "max": 35
+   },
+   "minecraft:hurt_on_condition": {
+    "damage_conditions": [
+     {
+      "filters": {
+       "test": "in_lava",
+       "subject": "self",
+       "operator": "==",
+       "value": true
+      },
+      "cause": "lava",
+      "damage_per_tick": 4
+     }
+    ]
+   },
+   "minecraft:movement": {
+    "value": 0.38
+   },
+   "minecraft:navigation.walk": {
+    "can_path_over_water": true,
+    "can_open_doors": true,
+    "avoid_water": true
+   },
+   "minecraft:annotation.open_door": {},
+   "minecraft:movement.basic": {},
+   "minecraft:jump.static": {},
+   "minecraft:nameable": {},
+   "minecraft:behavior.hurt_by_target": {
+    "priority": 1,
+    "entity_types": [
+     {
+      "filters": {
+       "all_of": [
+        {
+         "test": "has_tag",
+         "subject": "other",
+         "operator": "!=",
+         "value": "mon"
+        },
+        {
+         "test": "is_family",
+         "subject": "other",
+         "value": "player"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "minecraft:behavior.look_at_player": {
+    "priority": 8,
+    "look_distance": 8
+   },
+   "minecraft:physics": {},
+   "minecraft:pushable": {
+    "is_pushable": true,
+    "is_pushable_by_piston": true
+   },
+   "minecraft:follow_range": {
+    "value": 128
+   },
+   "minecraft:damage_sensor": {
+    "triggers": [
+     {
+      "on_damage": {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "mon"
+         },
+         {
+          "test": "has_damage",
+          "operator": "==",
+          "value": "attack"
+         }
+        ]
+       }
+      },
+      "deals_damage": false
+     },
+     {
+      "on_damage": {
+       "filters": {
+        "all_of": [
+         {
+          "test": "has_tag",
+          "subject": "other",
+          "value": "mon"
+         },
+         {
+          "test": "has_damage",
+          "operator": "==",
+          "value": "attack"
+         }
+        ]
+       }
+      },
+      "deals_damage": false
+     }
+    ]
+   },
+   "minecraft:behavior.float": {
+    "priority": 0
+   },
+   "minecraft:interact": {
+    "interactions": [
+     {
+      "use_item": true,
+      "interact_text": "Expert",
+      "on_interact": {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "player"
+         },
+         {
+          "test": "is_family",
+          "subject": "self",
+          "value": "mon"
+         },
+         {
+          "test": "has_tag",
+          "subject": "player",
+          "operator": "==",
+          "value": "mon"
+         },
+         {
+          "test": "is_variant",
+          "subject": "self",
+          "operator": "==",
+          "value": 0
+         },
+         {
+          "test": "has_equipment",
+          "subject": "other",
+          "domain": "hand",
+          "value": "minecraft:gold_block"
+         }
+        ]
+       },
+       "event": "expert",
+       "target": "self"
+      }
+     },
+     {
+      "use_item": true,
+      "interact_text": "Banner",
+      "on_interact": {
+       "filters": {
+        "all_of": [
+         {
+          "test": "is_family",
+          "subject": "other",
+          "value": "player"
+         },
+         {
+          "test": "is_family",
+          "subject": "self",
+          "value": "mon"
+         },
+         {
+          "test": "has_tag",
+          "subject": "player",
+          "operator": "==",
+          "value": "mon"
+         },
+         {
+          "test": "is_variant",
+          "subject": "self",
+          "operator": "==",
+          "value": 1
+         },
+         {
+          "test": "has_equipment",
+          "subject": "other",
+          "domain": "hand",
+          "value": "dat:mon_banner_spawn_egg"
+         },
+         {
+          "test": "rider_count",
+          "subject": "self",
+          "operator": "==",
+          "value": 0
+         }
+        ]
+       },
+       "event": "add_flag",
+       "target": "self"
+      }
+     }
+    ]
+   },
+   "minecraft:behavior.move_to_land": {
+    "priority": 5,
+    "goal_radius": 0.5,
+    "search_range": 16,
+    "search_height": 5,
+    "speed_multiplier": 1
+   },
+   "minecraft:can_climb": {},
+   "minecraft:equip_item": {},
+   "minecraft:behavior.equip_item": {
+    "priority": 2
+   }
+  },
+  "events": {
+   "minecraft:entity_spawned": {
+    "add": {
+     "component_groups": [
+      "trained",
+      "ranged_mode",
+      "soldier_attack"
+     ]
+    }
+   },
+   "soldier_attack": {
+    "add": {
+     "component_groups": [
+      "soldier_attack"
+     ]
+    }
+   },
+   "add_flag": {
+    "add": {
+     "component_groups": [
+      "add_flag"
+     ]
+    }
+   },
+   "melee_mode": {
+    "add": {
+     "component_groups": [
+      "melee_mode"
+     ]
+    },
+    "remove": {
+     "component_groups": [
+      "ranged_mode"
+     ]
+    }
+   },
+   "ranged_mode": {
+    "remove": {
+     "component_groups": [
+      "melee_mode"
+     ]
+    },
+    "add": {
+     "component_groups": [
+      "ranged_mode"
+     ]
+    }
+   },
+   "expert": {
+    "remove": {
+     "component_groups": [
+      "trained"
+     ]
+    },
+    "add": {
+     "component_groups": [
+      "expert"
+     ]
+    }
+   }
+  }
+ }
+}

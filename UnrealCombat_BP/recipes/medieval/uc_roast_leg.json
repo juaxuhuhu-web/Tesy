@@ -1,0 +1,28 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shapeless": {
+  "description": {
+   "identifier": "uc:roast_leg"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "ingredients": [
+   {
+    "item": "minecraft:cooked_mutton"
+   },
+   {
+    "item": "minecraft:bone"
+   }
+  ],
+  "unlock": [
+   {
+    "item": "minecraft:cooked_mutton"
+   }
+  ],
+  "result": {
+   "item": "uc:roast_leg",
+   "count": 1
+  }
+ }
+}

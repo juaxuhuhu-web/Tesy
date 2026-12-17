@@ -1,0 +1,48 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.knights_leggings",
+				"texture_width": 64,
+				"texture_height": 32,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 2,
+				"visible_bounds_offset": [0, 1, 0]
+			},
+			"bones": [
+				{
+					"name": "rightLeg",
+					"pivot": [-1.9, 12, 0],
+					"cubes": [
+						{"origin": [-4.2, 6, -2], "size": [4, 6, 4], "inflate": 0.4, "uv": [0, 16]}
+					]
+				},
+				{
+					"name": "lowerrleg",
+					"parent": "rightLeg",
+					"pivot": [-1.9, 7, 0],
+					"cubes": [
+						{"origin": [-4.2, 0, -2], "size": [4, 8, 4], "inflate": 0.41, "uv": [0, 20]}
+					]
+				},
+				{
+					"name": "leftLeg",
+					"pivot": [1.9, 12, 0],
+					"mirror": true,
+					"cubes": [
+						{"origin": [0.25, 7, -2], "size": [4, 5, 4], "inflate": 0.4, "uv": [0, 16]}
+					]
+				},
+				{
+					"name": "lowerlleg",
+					"parent": "leftLeg",
+					"pivot": [1.9, 7, 0],
+					"cubes": [
+						{"origin": [0.25, 0, -2], "size": [4, 8, 4], "inflate": 0.41, "uv": [0, 20], "mirror": true}
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,18 @@
+{
+ "format_version": "1.21.20",
+ "minecraft:template_pool": {
+  "description": {
+   "identifier": "fc:cairn_ruins_1"
+  },
+  "elements": [
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "small_ruins_4",
+     "processors": "fc:cairn_structures"
+    },
+    "weight": 1
+   }
+  ]
+ }
+}

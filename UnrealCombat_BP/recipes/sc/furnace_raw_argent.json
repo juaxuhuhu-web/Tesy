@@ -1,0 +1,14 @@
+{
+ "format_version": "1.12",
+ "minecraft:recipe_furnace": {
+  "description": {
+   "identifier": "sc:furnace_raw_argent"
+  },
+  "tags": [
+   "furnace",
+   "blast_furnace"
+  ],
+  "input": "sc:raw_argent",
+  "output": "sc:argent_ingot"
+ }
+}

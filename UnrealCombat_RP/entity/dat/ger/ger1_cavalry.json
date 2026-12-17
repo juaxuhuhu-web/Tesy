@@ -1,0 +1,93 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "dat:ger1_cavalry",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "horse": "textures/entity/ger_horse",
+    "expert": "textures/entity/ger/ger1/ger_expert",
+    "elite": "textures/entity/ger/ger1/ger_elite"
+   },
+   "geometry": {
+    "default": "geometry.cavalry_soldier2",
+    "horse": "geometry.horse_knight"
+   },
+   "spawn_egg": {
+    "texture": "dat_ger1_cavalry_item",
+    "texture_index": 0
+   },
+   "scripts": {
+    "pre_animation": [
+     "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+     "variable.attack = Math.sin((1.0 - (1.0 - variable.attack_time) * (1.0 - variable.attack_time)) * 180.0) * 57.3;",
+     "variable.attack2 = Math.sin(variable.attack_time * 180.0) * 57.3;",
+     "variable.z_bob = Math.cos(query.life_time * 103.13244) * 2.865 + 2.865;",
+     "variable.x_bob = Math.sin(query.life_time * 76.776372) * 2.865;",
+     "variable.attack_body_rot_y = Math.sin(360*Math.sqrt(variable.attack_time)) * 5.0;",
+     "variable.pike = query.equipped_item_any_tag('slot.weapon.mainhand','minecraft:is_pike');",
+     "variable.lance = query.equipped_item_any_tag('slot.weapon.mainhand','minecraft:is_lance');",
+     "variable.spear = query.equipped_item_any_tag('slot.weapon.mainhand','minecraft:is_spear');",
+     "variable.zweihander = query.equipped_item_any_tag('slot.weapon.mainhand','minecraft:is_zweihander');",
+     "variable.claymore = query.equipped_item_any_tag('slot.weapon.mainhand','minecraft:is_claymore');",
+     "variable.flamebladedsword = query.equipped_item_any_tag('slot.weapon.mainhand','minecraft:is_flamebladedsword');",
+     "variable.heavy_sword = variable.flamebladedsword||variable.claymore||variable.zweihander;",
+     "variable.long_weapon = variable.pike||variable.spear;"
+    ],
+    "animate": [
+     {
+      "heavy_controller": "query.skin_id==3"
+     },
+     {
+      "pike_controller": "query.skin_id==2"
+     },
+     "bob",
+     "look_at_target_controller",
+     "riding_controller",
+     "attack_controller"
+    ]
+   },
+   "animations": {
+    "pike_move": "animation.cavalry.move1",
+    "pike_run": "animation.cavalry.run",
+    "pike_idle": "animation.cavalry.idle1",
+    "pike_controller": "controller.animation.soldier_pike",
+    "heavy_move": "animation.cavalry.move2",
+    "idle_heavy": "animation.cavalry.idle2",
+    "heavy_controller": "controller.animation.soldier_heavy",
+    "attack_controller": "controller.animation.soldier_v2.attack",
+    "pike_attack": "animation.heavy_sword.attack_2",
+    "bob": "animation.humanoid.bob",
+    "look_at_target_controller": "controller.animation.humanoid.look_at_target",
+    "look_at_target_default": "animation.humanoid.look_at_target.default",
+    "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+    "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+    "melee_attack": "animation.piglin.sword.attack",
+    "riding_controller": "controller.animation.humanoid.riding",
+    "riding.arms": "animation.humanoid.riding.arms",
+    "riding.legs": "animation.soldier.idle",
+    "holding": "animation.humanoid.holding.v1.0",
+    "spear_attack": "animation.spear.attack",
+    "sword_attack": "animation.sword.attack",
+    "zweihander_attack": "animation.heavy_sword.attack_2",
+    "long_handled_ax_attack": "animation.long_handled_ax.attack",
+    "lance_attack": "animation.lance.attack",
+    "axe_attack": "animation.axe.attack",
+    "flamebladedsword_attack": "animation.heavy_sword.attack_2",
+    "claymore_attack": "animation.heavy_sword.attack_1"
+   },
+   "render_controllers": [
+    "controller.render.cavalry_horse",
+    {
+     "controller.render.expert": "query.variant==1"
+    },
+    {
+     "controller.render.elite": "query.variant==2"
+    }
+   ],
+   "enable_attachables": true
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "format_version": "1.13.0",
+ "minecraft:feature_rules": {
+  "description": {
+   "identifier": "uc:master_katana_dojo_rule",
+   "places_feature": "uc:master_katana_dojo_feature"
+  },
+  "conditions": {
+   "placement_pass": "surface_pass",
+   "minecraft:biome_filter": [
+    {
+     "any_of": [
+      {
+       "test": "has_biome_tag",
+       "operator": "==",
+       "value": "cherry_grove"
+      },
+      {
+       "test": "has_biome_tag",
+       "operator": "==",
+       "value": "mountains"
+      },
+      {
+       "test": "has_biome_tag",
+       "operator": "==",
+       "value": "forest"
+      }
+     ]
+    }
+   ]
+  },
+  "distribution": {
+   "iterations": 1,
+   "scatter_chance": {
+    "numerator": 1,
+    "denominator": 525
+   },
+   "x": 0,
+   "y": "q.heightmap(v.worldx, v.worldz)",
+   "z": 0
+  }
+ }
+}

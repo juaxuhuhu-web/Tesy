@@ -1,0 +1,94 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.footsoldier_attacks": {
+			"initial_state": "default",
+			"states": {
+				"default": {
+					"transitions": [
+						{
+							"attack": "query.is_delayed_attacking==1&&query.variant==2"
+						},
+						{
+							"attack_0": "query.is_delayed_attacking==1&&query.variant==3"
+						},
+						{
+							"attack_1": "query.is_delayed_attacking==1&&query.variant==4"
+						},
+						{
+							"attack_2": "query.is_delayed_attacking==1&&query.variant==5"
+						}
+					]
+				},
+				"attack": {
+					"animations": [
+						"attack"
+					],
+					"transitions": [
+						{
+							"default": "query.all_animations_finished"
+						}
+					],
+					"on_entry": [
+						"@s hold_ground"
+					],
+					"on_exit": [
+						"@s move_now",
+						"@s attacks"
+					]
+				},
+				"attack_0": {
+					"animations": [
+						"attack_0"
+					],
+					"transitions": [
+						{
+							"default": "query.all_animations_finished"
+						}
+					],
+					"on_entry": [
+						"@s hold_ground"
+					],
+					"on_exit": [
+						"@s move_now",
+						"@s attacks"
+					]
+				},
+				"attack_1": {
+					"animations": [
+						"attack_1"
+					],
+					"transitions": [
+						{
+							"default": "query.all_animations_finished"
+						}
+					],
+					"on_entry": [
+						"@s hold_ground"
+					],
+					"on_exit": [
+						"@s move_now",
+						"@s attacks"
+					]
+				},
+				"attack_2": {
+					"animations": [
+						"attack_2"
+					],
+					"transitions": [
+						{
+							"default": "query.all_animations_finished"
+						}
+					],
+					"on_entry": [
+						"@s hold_ground"
+					],
+					"on_exit": [
+						"@s move_now",
+						"@s attacks"
+					]
+				}
+			}
+		}
+	}
+}

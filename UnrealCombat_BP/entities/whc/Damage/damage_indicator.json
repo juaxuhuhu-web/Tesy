@@ -1,0 +1,86 @@
+{
+  "format_version": "1.20.60",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "knights:damage_indicator",
+      "is_summonable": true,
+      "is_spawnable": false,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "prepare_to_despawn": {
+        "minecraft:timer": {
+          "time": 0.60,
+          "looping": false,
+          "time_down_event": {
+            "event": "on_despawn"
+          }
+        }
+      },
+      "can_despawn": {
+        "minecraft:instant_despawn": {
+        }
+      }
+    },
+    "components": {
+      "minecraft:nameable": {
+        "always_show": true
+      },
+      "minecraft:health": {
+        "value": 1
+      },
+      "minecraft:damage_sensor": {
+        "triggers": {
+          "on_damage": {
+          },
+          "deals_damage": false
+        }
+      },
+      "minecraft:spell_effects": {
+        "add_effects": [
+          {
+            "effect": "levitation",
+            "duration": 5,
+            "amplifier": 2,
+            "visible": false
+          }
+        ]
+      },
+      "minecraft:type_family": {
+        "family": [
+          "inanimate"
+        ]
+      },
+      "minecraft:knockback_resistance": {
+        "value": 100
+      },
+      "minecraft:collision_box": {
+        "width": 0,
+        "height": 0
+      },
+      "minecraft:physics": {
+        "has_gravity": false
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      }
+    },
+    "events": {
+      "minecraft:entity_spawned": {
+        "add": {
+          "component_groups": [
+            "prepare_to_despawn"
+          ]
+        }
+      },
+      "on_despawn": {
+        "add": {
+          "component_groups": [
+            "can_despawn"
+          ]
+        }
+      }
+    }
+  }
+}

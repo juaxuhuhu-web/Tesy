@@ -1,0 +1,25 @@
+{
+	"format_version": "1.16.100",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "fc:silver_block_to_ingot"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"pattern": [
+            "X"
+		],
+		"key": {
+			"X": {
+				"item": "fc:silver_block"
+			}
+		},
+		"result": [
+			{
+				"item": "fc:silver_ingot",
+				"count": 9
+			}
+		]
+	}
+}

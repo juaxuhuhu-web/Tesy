@@ -1,0 +1,47 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.cave_spiderling",
+				"texture_width": 32,
+				"texture_height": 32,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 1.5,
+				"visible_bounds_offset": [0, 0.25, 0]
+			},
+			"bones": [
+				{
+					"name": "bone",
+					"pivot": [0, 1, 0],
+					"cubes": [
+						{"origin": [-3, 1, 0], "size": [6, 5, 6], "uv": [0, 0]},
+						{"origin": [-2, 1, -4], "size": [4, 4, 4], "uv": [0, 11]}
+					]
+				},
+				{
+					"name": "bone2",
+					"parent": "bone",
+					"pivot": [2, 2, -1],
+					"cubes": [
+						{"origin": [0.86331, 0.82181, -2.26105], "size": [6, 1, 0], "pivot": [3.86331, 1.32181, -2.26105], "rotation": [-180, -7.5, -160], "uv": [20, 31]},
+						{"origin": [1, 1.5, -3], "size": [6, 1, 0], "pivot": [2, 2, -3], "rotation": [12.5, 22.5, 22.5], "uv": [20, 31], "mirror": true},
+						{"origin": [0.86331, 0.82181, -0.73895], "size": [6, 1, 0], "pivot": [3.86331, 1.32181, -0.73895], "rotation": [180, 7.5, -160], "uv": [20, 31]},
+						{"origin": [1, 1.5, 0], "size": [6, 1, 0], "pivot": [2, 2, 0], "rotation": [-5, -12.5, 22.5], "uv": [20, 31], "mirror": true}
+					]
+				},
+				{
+					"name": "bone3",
+					"parent": "bone",
+					"pivot": [-2, 2, -1],
+					"cubes": [
+						{"origin": [-7, 1.5, 0], "size": [6, 1, 0], "pivot": [-2, 2, 0], "rotation": [-5, 12.5, -22.5], "uv": [0, 31]},
+						{"origin": [-7, 1.5, -3], "size": [6, 1, 0], "pivot": [-2, 2, -3], "rotation": [12.5, -22.5, -22.5], "uv": [0, 31]},
+						{"origin": [-6.86331, 0.82181, -0.73895], "size": [6, 1, 0], "pivot": [-3.86331, 1.32181, -0.73895], "rotation": [-180, -7.5, 160], "uv": [0, 31], "mirror": true},
+						{"origin": [-6.86331, 0.82181, -2.26105], "size": [6, 1, 0], "pivot": [-3.86331, 1.32181, -2.26105], "rotation": [180, 7.5, 160], "uv": [0, 31], "mirror": true}
+					]
+				}
+			]
+		}
+	]
+}

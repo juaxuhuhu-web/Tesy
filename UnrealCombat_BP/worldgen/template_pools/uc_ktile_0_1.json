@@ -1,0 +1,18 @@
+{
+ "format_version": "1.21.20",
+ "minecraft:template_pool": {
+  "description": {
+   "identifier": "uc:ktile_0_1"
+  },
+  "elements": [
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "uc/kingdom_0_1"
+    },
+    "weight": 1,
+    "projection": "minecraft:rigid"
+   }
+  ]
+ }
+}

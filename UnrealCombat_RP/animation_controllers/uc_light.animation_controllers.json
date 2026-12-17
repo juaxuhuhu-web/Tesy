@@ -1,0 +1,131 @@
+{
+ "format_version": "1.10.0",
+ "animation_controllers": {
+  "controller.animation.uc.light": {
+   "initial_state": "none",
+   "states": {
+    "none": {
+     "transitions": [
+      {
+       "idle": "v.uc_lset > 0"
+      }
+     ]
+    },
+    "idle": {
+     "animations": [
+      {
+       "lt_halberd_idle": "v.uc_lset == 2"
+      },
+      {
+       "lt_axe_idle": "v.uc_lset == 3"
+      },
+      {
+       "lt_mace_idle": "v.uc_lset == 4"
+      },
+      {
+       "lt_long_sword_idle": "v.uc_lset == 7"
+      },
+      {
+       "lt_rapier_idle": "v.uc_lset == 8"
+      },
+      {
+       "lt_staff_idle": "v.uc_lset == 9"
+      },
+      {
+       "lt_gaunlet_idle": "v.uc_lset == 10"
+      },
+      {
+       "lt_sword_and_shield_idle": "v.uc_lset == 11"
+      }
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "none": "v.uc_lset == 0"
+      },
+      {
+       "walk": "q.ground_speed > 0.6"
+      }
+     ]
+    },
+    "walk": {
+     "animations": [
+      {
+       "lt_halberd_walk": "v.uc_lset == 2"
+      },
+      {
+       "lt_axe_walk": "v.uc_lset == 3"
+      },
+      {
+       "lt_mace_walk": "v.uc_lset == 4"
+      },
+      {
+       "lt_long_sword_walk": "v.uc_lset == 7"
+      },
+      {
+       "lt_rapier_walk": "v.uc_lset == 8"
+      },
+      {
+       "lt_staff_walk": "v.uc_lset == 9"
+      },
+      {
+       "lt_gaunlet_walk": "v.uc_lset == 10"
+      },
+      {
+       "lt_sword_and_shield_walk": "v.uc_lset == 11"
+      }
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "none": "v.uc_lset == 0"
+      },
+      {
+       "idle": "q.ground_speed < 0.4"
+      },
+      {
+       "sprint": "q.is_sprinting"
+      }
+     ]
+    },
+    "sprint": {
+     "animations": [
+      {
+       "lt_halberd_sprint": "v.uc_lset == 2"
+      },
+      {
+       "lt_axe_sprint": "v.uc_lset == 3"
+      },
+      {
+       "lt_mace_sprint": "v.uc_lset == 4"
+      },
+      {
+       "lt_long_sword_sprint": "v.uc_lset == 7"
+      },
+      {
+       "lt_rapier_sprint": "v.uc_lset == 8"
+      },
+      {
+       "lt_staff_sprint": "v.uc_lset == 9"
+      },
+      {
+       "lt_gaunlet_sprint": "v.uc_lset == 10"
+      },
+      {
+       "lt_sword_and_shield_sprint": "v.uc_lset == 11"
+      }
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "none": "v.uc_lset == 0"
+      },
+      {
+       "walk": "!q.is_sprinting"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

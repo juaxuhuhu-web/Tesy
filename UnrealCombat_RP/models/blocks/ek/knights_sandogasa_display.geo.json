@@ -1,0 +1,51 @@
+{
+	"format_version": "1.21.20",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.knights_sandogasa_display",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3,
+				"visible_bounds_offset": [0, 1.5, 0]
+			},
+			"bones": [
+				{
+					"name": "head6",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "strawhat3",
+					"parent": "head6",
+					"pivot": [0.13, -2, -0.13],
+					"rotation": [180, 0, 180],
+					"cubes": [
+						{"origin": [-5.74, 1.2, -6.26], "size": [12, 6, 12], "inflate": 0.6, "uv": [2, 34]},
+						{
+							"origin": [-6.24, 0.15, -6.76],
+							"size": [13, 6, 13],
+							"uv": {
+								"north": {"uv": [24, 12], "uv_size": [-12, 5]},
+								"east": {"uv": [0, 12], "uv_size": [12, 5]},
+								"south": {"uv": [36, 12], "uv_size": [12, 5]},
+								"west": {"uv": [24, 12], "uv_size": [12, 5]},
+								"up": {"uv": [12, 0], "uv_size": [12, 12]},
+								"down": {"uv": [24, 12], "uv_size": [12, -12]}
+							}
+						}
+					]
+				}
+			],
+			"item_display_transforms": {
+				"thirdperson_righthand": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 4.25, 1.5],
+					"scale": [1, 1, 1],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				}
+			}
+		}
+	]
+}

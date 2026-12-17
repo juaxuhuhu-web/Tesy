@@ -1,0 +1,2162 @@
+{
+	"format_version": "1.8.0",
+	"render_controllers": {
+		"controller.render.uc_mob_skin": {
+			"arrays": {
+				"textures": {
+					"Array.skins": [
+						"Texture.skin0",
+						"Texture.skin1"
+					]
+				}
+			},
+			"geometry": "Geometry.default",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.skins[math.clamp(query.mark_variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				}
+			]
+		},
+		"controller.render.uc_npc_kit": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				}
+			]
+		},
+		"controller.render.uc_mob_skin4": {
+			"arrays": {
+				"textures": {
+					"Array.skins": [
+						"Texture.skin0",
+						"Texture.skin1",
+						"Texture.skin2",
+						"Texture.skin3"
+					]
+				}
+			},
+			"geometry": "Geometry.default",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.skins[math.clamp(query.mark_variant, 0, 3)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				}
+			]
+		},
+		"controller.render.uc_warhorse": {
+			"part_visibility": [
+				{
+					"Saddle": "query.is_saddled"
+				},
+				{
+					"Bit*": "query.is_saddled"
+				},
+				{
+					"Bridle": "query.is_saddled"
+				},
+				{
+					"Reins*": "query.is_saddled && query.has_rider"
+				},
+				{
+					"Bag*": false
+				},
+				{
+					"MuleEar*": false
+				}
+			],
+			"arrays": {
+				"textures": {
+					"Array.base": [
+						"Texture.base_white",
+						"Texture.base_creamy",
+						"Texture.base_chestnut",
+						"Texture.base_brown",
+						"Texture.base_black",
+						"Texture.base_gray",
+						"Texture.base_darkbrown"
+					],
+					"Array.markings": [
+						"Texture.markings_none",
+						"Texture.markings_white",
+						"Texture.markings_whitefield",
+						"Texture.markings_whitedots",
+						"Texture.markings_blackdots"
+					]
+				}
+			},
+			"geometry": "Geometry.default",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.base[query.variant]",
+				"Array.markings[query.mark_variant]",
+				"Texture.uc_barding"
+			]
+		},
+		"controller.render.uc_steed": {
+			"part_visibility": [
+				{
+					"Saddle": "query.is_saddled"
+				},
+				{
+					"Bit*": "query.is_saddled"
+				},
+				{
+					"Bridle": "query.is_saddled"
+				},
+				{
+					"Reins*": "query.is_saddled && query.has_rider"
+				},
+				{
+					"Bag*": false
+				},
+				{
+					"MuleEar*": false
+				}
+			],
+			"arrays": {
+				"textures": {
+					"Array.base": [
+						"Texture.base_white",
+						"Texture.base_creamy",
+						"Texture.base_chestnut",
+						"Texture.base_brown",
+						"Texture.base_black",
+						"Texture.base_gray",
+						"Texture.base_darkbrown"
+					],
+					"Array.markings": [
+						"Texture.markings_none",
+						"Texture.markings_white",
+						"Texture.markings_whitefield",
+						"Texture.markings_whitedots",
+						"Texture.markings_blackdots"
+					]
+				}
+			},
+			"geometry": "Geometry.default",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.base[query.variant]",
+				"Array.markings[query.mark_variant]",
+				"Texture.armor_none"
+			]
+		},
+		"controller.render.uc_folk_skin": {
+			"arrays": {
+				"textures": {
+					"Array.skins": [
+						"Texture.skin0",
+						"Texture.skin1",
+						"Texture.skin2",
+						"Texture.skin3"
+					]
+				}
+			},
+			"geometry": "Geometry.default",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.skins[math.clamp(query.mark_variant, 0, 3)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				}
+			]
+		},
+		"controller.render.uc_shop_skin": {
+			"arrays": {
+				"textures": {
+					"Array.skins": [
+						"Texture.s_baker",
+						"Texture.s_butcher",
+						"Texture.s_fishmonger",
+						"Texture.s_tailor",
+						"Texture.s_cobbler",
+						"Texture.s_apothecary",
+						"Texture.s_chandler",
+						"Texture.s_potter",
+						"Texture.s_cooper",
+						"Texture.s_jeweler",
+						"Texture.s_scribe",
+						"Texture.s_farrier",
+						"Texture.s_innkeeper",
+						"Texture.s_florist",
+						"Texture.s_carpenter",
+						"Texture.s_grocer",
+						"Texture.s_moneychanger"
+					]
+				}
+			},
+			"geometry": "Geometry.default",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.skins[math.clamp(query.mark_variant, 0, 16)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				}
+			]
+		},
+		"controller.render.uc_npc_ekw": {
+			"arrays": {
+				"geometries": {
+					"Array.eg": [
+						"Geometry.ekw0",
+						"Geometry.ekw1"
+					]
+				},
+				"textures": {
+					"Array.et": [
+						"Texture.ekw0",
+						"Texture.ekw1"
+					]
+				}
+			},
+			"geometry": "Array.eg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.et[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_master_longsword": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_teacher_fang": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_plague_zombie": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_shogun": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": "math.clamp(query.variant, 0, 1) != 1"
+				},
+				{
+					"npc_l": "math.clamp(query.variant, 0, 1) != 1"
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_butler": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_teacher_longsword": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_master_rondel": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_town_guard": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_samurai": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": "math.clamp(query.variant, 0, 1) != 1"
+				},
+				{
+					"npc_l": "math.clamp(query.variant, 0, 1) != 1"
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_assassin": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_kingdom_commander": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_princess": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_royal_guard": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_veteran_lance": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_teacher_naginata": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_veteran_fang": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_master_arming_sword": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_teacher_kunai": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_bandit": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_teacher_rondel": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_ghoul": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_undead_soldier": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_teacher_lance": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_bladesmith": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_zombie_warrior": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_hatamoto": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_prince": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_kage": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_kingdom_warrior": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_ashigaru": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_master_lance": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_teacher_arming_sword": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_prince_tutor": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_veteran_rondel": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_veteran_tanto": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_veteran_longsword": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_master_naginata": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_huntsman": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_royal_knight": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_master_fang": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_master_tanto": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_ninja": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_knight_lancer": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_jonin": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_knight_archer": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_knight": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_veteran_arming_sword": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_veteran_kunai": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_teacher_tanto": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_kit_ek_veteran_naginata": {
+			"arrays": {
+				"geometries": {
+					"Array.kg": [
+						"Geometry.kit0",
+						"Geometry.kit1"
+					]
+				},
+				"textures": {
+					"Array.kt": [
+						"Texture.kit0",
+						"Texture.kit1"
+					]
+				}
+			},
+			"geometry": "Array.kg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.kt[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				},
+				{
+					"npc_r": false
+				},
+				{
+					"npc_l": false
+				}
+			]
+		},
+		"controller.render.uc_npc_sheath": {
+			"arrays": {
+				"geometries": {
+					"Array.sg": [
+						"Geometry.sh0",
+						"Geometry.sh1"
+					]
+				},
+				"textures": {
+					"Array.st": [
+						"Texture.sh0",
+						"Texture.sh1"
+					]
+				}
+			},
+			"geometry": "Array.sg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.st[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible"
+				}
+			]
+		},
+		"controller.render.uc_npc_ekw_hidden": {
+			"arrays": {
+				"geometries": {
+					"Array.eg": [
+						"Geometry.ekw0",
+						"Geometry.ekw1"
+					]
+				},
+				"textures": {
+					"Array.et": [
+						"Texture.ekw0",
+						"Texture.ekw1"
+					]
+				}
+			},
+			"geometry": "Array.eg[math.clamp(query.variant, 0, 1)]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.et[math.clamp(query.variant, 0, 1)]"
+			],
+			"part_visibility": [
+				{
+					"*": "!query.is_invisible && v.uc_bn == 1 && q.life_time - v.uc_bt < 0.75"
+				}
+			]
+		},
+		"controller.render.uc_stuck": {
+			"geometry": "Geometry.default",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Texture.default"
+			],
+			"part_visibility": [
+				{
+					"*": false
+				}
+			]
+		}
+	}
+}

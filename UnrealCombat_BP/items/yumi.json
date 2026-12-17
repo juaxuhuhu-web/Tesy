@@ -1,0 +1,48 @@
+{
+ "format_version": "1.21.40",
+ "minecraft:item": {
+  "description": {
+   "identifier": "uc:yumi",
+   "menu_category": {
+    "category": "equipment"
+   }
+  },
+  "components": {
+   "minecraft:icon": {
+    "textures": {
+     "default": "yumi_bow"
+    }
+   },
+   "minecraft:display_name": {
+    "value": "\u00a7r\u00a7fYumi\n\u00a77[ \u00a7eYumi \u00a77]\n\n\u00a7r\u00a7tDraw \u00a77(\u00a7eHold Right-Click\u00a77)\n\u00a7r\u00a7tLoose \u00a77(\u00a7eRelease\u00a77)\n\u00a78  needs arrows; full draw shoots hardest\n\n\u00a7r\u00a75- \u00a7oThe tall bow of the samurai archers."
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:hand_equipped": true,
+   "minecraft:durability": {
+    "max_durability": 384
+   },
+   "minecraft:use_animation": "bow",
+   "minecraft:use_modifiers": {
+    "use_duration": 3600,
+    "movement_modifier": 0.35
+   },
+   "minecraft:shooter": {
+    "ammunition": [
+     {
+      "item": "minecraft:arrow",
+      "use_offhand": true,
+      "search_inventory": true,
+      "use_in_creative": true
+     }
+    ],
+    "max_draw_duration": 1.0,
+    "scale_power_by_draw_duration": true,
+    "charge_on_draw": false
+   },
+   "minecraft:enchantable": {
+    "slot": "bow",
+    "value": 1
+   }
+  }
+ }
+}

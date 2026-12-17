@@ -1,0 +1,25 @@
+{
+ "format_version": "1.12",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "sc:argent_ingots_from_blocks"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   " # "
+  ],
+  "key": {
+   "#": {
+    "item": "sc:argent_block"
+   }
+  },
+  "result": [
+   {
+    "item": "sc:argent_ingot",
+    "count": 9
+   }
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shapeless": {
+  "description": {
+   "identifier": "uc:ale_barrel"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "ingredients": [
+   {
+    "item": "minecraft:barrel"
+   },
+   {
+    "item": "minecraft:iron_nugget"
+   },
+   {
+    "item": "minecraft:iron_nugget"
+   }
+  ],
+  "unlock": [
+   {
+    "item": "minecraft:barrel"
+   }
+  ],
+  "result": {
+   "item": "uc:ale_barrel",
+   "count": 1
+  }
+ }
+}

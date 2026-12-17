@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:fl_bow"
+  },
+  "tags": [
+   "uc_fletch"
+  ],
+  "pattern": [
+   " ST",
+   "S T",
+   " ST"
+  ],
+  "key": {
+   "S": {
+    "item": "minecraft:stick"
+   },
+   "T": {
+    "item": "minecraft:string"
+   }
+  },
+  "unlock": [
+   {
+    "item": "minecraft:stick"
+   }
+  ],
+  "result": {
+   "item": "minecraft:bow",
+   "count": 1
+  }
+ }
+}

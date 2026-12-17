@@ -1,0 +1,29 @@
+{
+	"format_version": "1.16.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.geometry.nekros_guard_spear",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 9,
+				"visible_bounds_height": 4.5,
+				"visible_bounds_offset": [0, 1.75, 0]
+			},
+			"bones": [
+				{
+					"name": "pole",
+					"pivot": [2, 14, 18],
+					"rotation": [-90, 0, 0],
+					"binding": "query.item_slot_to_bone_name(context.item_slot)",
+					"cubes": [
+						{"origin": [6, 23, -6], "size": [2, 2, 38], "inflate": -0.01, "uv": [48, 82]},
+						{"origin": [6.5, 23, -12], "size": [1, 2, 5], "uv": [-1, 121]},
+						{"origin": [5.5, 22.5, -7], "size": [3, 3, 1], "inflate": 0.01, "pivot": [7, 24, -6.5], "rotation": [0, 0, 45], "uv": [0, 104]},
+						{"origin": [7, 21.5, -17], "size": [0, 5, 10], "uv": [0, 100]}
+					]
+				}
+			]
+		}
+	]
+}

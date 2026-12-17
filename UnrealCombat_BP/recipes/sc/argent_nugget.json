@@ -1,0 +1,23 @@
+{
+ "format_version": "1.12",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "sc:argent_nugget"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "#"
+  ],
+  "key": {
+   "#": {
+    "item": "sc:argent_ingot"
+   }
+  },
+  "result": {
+   "item": "sc:argent_nugget",
+   "count": 9
+  }
+ }
+}

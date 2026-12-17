@@ -1,0 +1,205 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "knights:training_dummy",
+      "is_summonable": true,
+      "is_spawnable": false,
+      "is_experimental": false,
+      "properties": {
+        "trainingdummy:hurt_direction":{
+          "client_sync": true,
+          "type": "enum",
+          "values": [
+            "undefined",
+            "front",
+            "front_right",
+            "right",
+            "back_left",
+            "back",
+            "back_right",
+            "left",
+            "front_left",
+            "undef_right",
+            "undef_left"
+          ],
+          "default": "undefined"
+        }
+      }
+    },
+    "component_groups": {
+      "prepare_to_despawn": {
+        "minecraft:spawn_entity": {
+          "entities": [
+            {
+              "min_wait_time": 0,
+              "max_wait_time": 0,
+              "single_use": true,
+              "spawn_item": "knights:training_dummy_item",
+              "spawn_item_event": {
+                "event": "despawn_entity"
+              },
+              "num_to_spawn": 1
+            }
+          ]
+        }
+      },
+
+      "can_despawn": {
+        "minecraft:instant_despawn": {}
+      }
+    },
+
+    "components": {
+      "minecraft:nameable": {
+      },
+      "minecraft:health": {
+        "value": 1000
+      },
+      "minecraft:collision_box": {
+        "width": 0.8,
+        "height": 1.8
+      },
+      "minecraft:type_family": {
+        "family": ["inanimate"]
+      },
+      "minecraft:interact": {
+        "interactions": [
+          {
+            "interact_text": "action.interact.on_destroy",
+            "on_interact": {
+              "filters": {
+                "all_of": [
+                  {
+                    "test": "is_family",
+                    "subject" : "other",
+                    "value" : "player"
+                  },
+                  {
+                    "test": "is_sneaking",
+                    "subject": "player",
+                    "value": true
+                  }
+                ]
+              },
+              "event": "on_entity_destroyed"
+            },
+            "spawn_items": {
+              "table": "loot_tables"
+            }
+          }
+        ]
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "all",
+            "on_damage": {
+              "filters": {
+                "test": "has_damage",
+                "value": "fatal"
+              },
+              "deals_damage": "no"
+            }
+          }
+        ]
+      },
+      "minecraft:hurt_on_condition": {
+        "damage_conditions": [
+          {
+            "filters": {
+              "test": "in_lava",
+              "subject": "self",
+              "operator": "==",
+              "value": true
+            },
+            "cause": "lava",
+            "damage_per_tick": 4
+          }
+        ]
+      },
+      "minecraft:knockback_resistance": {
+        "value": 1.0
+      },
+      "minecraft:persistent": {
+      },
+      "minecraft:conditional_bandwidth_optimization": {
+      },
+      "minecraft:physics": {
+        "has_collision": true
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      }
+    },
+    "events": {
+      "on_entity_placed": {
+        "queue_command": {
+          "command": [
+            "playsound mob.armor_stand.place @a[r=10] ~~~",
+            "effect @s regeneration infinite 255 true"
+          ]
+        }
+      },
+
+      "on_entity_destroyed": {
+        "add": {
+          "component_groups": [
+            "prepare_to_despawn"
+          ]
+        },
+        "queue_command": {
+          "command": [
+            "playsound mob.armor_stand.break @a[r=10] ~~~"
+          ]
+        }
+      },
+
+      "despawn_entity": {
+        "add": {
+          "component_groups": [
+            "can_despawn"
+          ]
+        }
+      },
+
+      "on_hurt_entity": {
+        "sequence": [
+          {
+            "filters": {
+              "test": "has_tag",
+              "subject": "self",
+              "operator": "!=",
+              "value": "get_hurt"
+            },
+            "set_property": {
+              "trainingdummy:hurt_direction": "undef_right"
+            },
+            "queue_command": {
+              "command": [
+                "tag @s add get_hurt"
+              ]
+            }
+          },
+          {
+            "filters": {
+              "test": "has_tag",
+              "subject": "self",
+              "operator": "==",
+              "value": "get_hurt"
+            },
+            "set_property": {
+              "targetdummy:hurt_direction": "undef_left"
+            },
+            "queue_command": {
+              "command": [
+                "tag @s remove get_hurt"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,669 @@
+{
+  "npc_screen@common.base_screen": {
+    "type": "screen",
+    "$screen_content": "npc_interact.mcpe_contents",
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_exit",
+        "to_button_id": "button.menu_continue",
+        "mapping_type": "global"
+      }
+    ]
+  },
+  "mcpe_background_npc@common_dialogs.dialog_background_hollow_common": {
+    "size": [
+      "100%",
+      "100%c + 30px"
+    ],
+    "texture": "textures/ui/dat/invisible",
+    "$fill_alpha": 0
+  },
+  "mcpe_background_rus_team": {
+    "type": "image",
+    "size": [
+      250,
+      250
+    ],
+    "offset": [
+      0,
+      -5
+    ],
+    "texture": "textures/ui/dat/rus_gui"
+  },
+  "mcpe_background_ger_team": {
+    "type": "image",
+    "size": [
+      250,
+      250
+    ],
+    "offset": [
+      0,
+      -5
+    ],
+    "texture": "textures/ui/dat/ger_gui"
+  },
+  "mcpe_background_mon_team": {
+    "type": "image",
+    "size": [
+      250,
+      250
+    ],
+    "offset": [
+      0,
+      -5
+    ],
+    "texture": "textures/ui/dat/mon_gui"
+  },
+  "mcpe_background_build1": {
+    "type": "image",
+    "size": [
+      250,
+      250
+    ],
+    "offset": [
+      0,
+      -5
+    ],
+    "texture": "textures/ui/dat/build1"
+  },
+  "mcpe_background_gui_team": {
+    "type": "image",
+    "size": [
+      200,
+      200
+    ],
+    "offset": [
+      400,
+      -5
+    ],
+    "texture": "textures/ui/dat/ui_team"
+  },
+
+  "close_button_image": {
+    "type": "image",
+    "layer": 3,
+    "size": [
+      15,
+      15
+    ],
+    "offset": [
+      -2.5,
+      2.5
+    ],
+    "texture": "textures/ui/dat/close_button_image"
+  },
+  "close_button_holder2": {
+    "type": "panel",
+    "size": [ "150%c", "150%c" ],
+    "anchor_from": "top_right",
+    "anchor_to": "bottom_right",
+    "offset": [ 110, -35 ],
+    "controls": [
+      {
+        "b@npc_interact.close_button_image": {}
+      },
+      {
+        "close_basic@npc_interact.x_close_button": {
+          "$close_button_to_button_id": "button.exit_basic",
+          "$visibility_binding_name": "#basic_visible"
+        }
+      },
+      {
+        "close_student_edit@npc_interact.ignorable_x_close_button": {
+          "ignored": "(not $is_worldbuilder)",
+          "$close_button_to_button_id": "button.exit_student_edit",
+          "$visibility_binding_name": "#student_view_visible"
+        }
+      },
+      {
+        "close_student@npc_interact.ignorable_x_close_button": {
+          "ignored": "$is_worldbuilder",
+          "$close_button_to_button_id": "button.exit_student",
+          "$visibility_binding_name": "#student_view_visible"
+        }
+      },
+      {
+        "close_maximized_action_edit@npc_interact.close_button_base": {
+          "$close_button_to_button_id": "button.exit_maximized",
+          "$default_texture": "textures/ui/minimize",
+          "$hover_texture": "textures/ui/minimizeHover",
+          "$pressed_texture": "textures/ui/minimizePress",
+          "$visibility_binding_name": "#maximized_edit_visible"
+        }
+      },
+      {
+        "close_advanced@npc_interact.close_button_base": {
+          "$close_button_to_button_id": "button.exit_advanced",
+          "$default_texture": "textures/ui/back_button_default",
+          "$hover_texture": "textures/ui/back_button_hover",
+          "$pressed_texture": "textures/ui/back_button_pressed",
+          "$visibility_binding_name": "#advanced_visible"
+        }
+      }
+    ]
+  },
+  "dialog_button": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "100%c"
+    ],
+    "controls": [
+      {
+        "button@common_buttons.light_text_form_fitting_button": {
+          "$pressed_button_name": "button.dialog_button",
+          "$button_text": "npcscreen.editdialog",
+          "layer": 2,
+          "$default_button_texture": "textures/ui/dat/button",
+          "anchor_from": "bottom_right",
+          "anchor_to": "bottom_right",
+          "offset": [
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "buttons_default@common.empty_panel": {
+    "size": [ "100%", "100%c"],
+    "controls": [
+      {
+        "button@common_buttons.light_text_button": {
+          "$button_type_panel": "npc_interact.student_button_label_panel",
+          "$pressed_button_name": "button.student_button",
+          "layer": 4,
+          "$default_button_texture": "textures/ui/dat/button",
+          "size": [
+            "100% - 2px",
+            "100% - 2px"
+          ],
+          "bindings": [
+            {
+              "binding_type": "collection_details",
+              "binding_collection_name": "student_buttons_collection",
+              "binding_collection_prefix": "student_buttons"
+            }
+          ]
+        }
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "#student_button_visible",
+        "binding_type": "collection",
+        "binding_name_override": "#visible",
+        "binding_collection_name": "student_buttons_collection"
+      }
+    ]
+  },
+  "buttons_default2@common.empty_panel": {
+    "size": [ "100%", "100%c"],
+    "controls": [
+      {
+        "button@common_buttons.light_text_button": {
+          "$button_type_panel": "npc_interact.student_button_label_panel",
+          "$pressed_button_name": "button.student_button",
+          "layer": 4,
+          "$default_button_texture": "textures/ui/dat/button",
+          "size": [
+            "100% - 2px",
+            "100% - 2px"
+          ],
+          "bindings": [
+            {
+              "binding_type": "collection_details",
+              "binding_collection_name": "student_buttons_collection",
+              "binding_collection_prefix": "student_buttons"
+            }
+          ]
+        }
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "#student_button_visible",
+        "binding_type": "collection",
+        "binding_name_override": "#visible",
+        "binding_collection_name": "student_buttons_collection"
+      }
+    ]
+  },
+
+
+  "button_team@common.empty_panel": {
+    "size": [ "100%", "100%c"],
+    "controls": [
+      {
+        "button@common_buttons.light_text_button": {
+          "$button_type_panel": "npc_interact.student_button_label_panel",
+          "$pressed_button_name": "button.student_button",
+          "layer": 4,
+          "$default_button_texture": "textures/ui/dat/button",
+          "size": [
+            "100% - 2px",
+            "100% - 2px"
+          ],
+          "bindings": [
+            {
+              "binding_type": "collection_details",
+              "binding_collection_name": "student_buttons_collection",
+              "binding_collection_prefix": "student_buttons"
+            }
+          ],
+          "controls": [
+            {
+              "1@npc_interact.buttonteam1": {}
+            },
+            {
+              "2@npc_interact.buttonteam2": {}
+            },
+            {
+              "3@npc_interact.buttonteam3": {}
+            }
+          ]
+        }
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "#student_button_visible",
+        "binding_type": "collection",
+        "binding_name_override": "#visible",
+        "binding_collection_name": "student_buttons_collection"
+      }
+    ]
+  },
+  "buttonteam1": {
+    "type": "stack_panel",
+    "collection_name": "student_buttons_collection",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "offset": [ 60, 120 ],
+    "controls": [
+      {
+        "0@npc_interact.buttons_default2": {
+          "size": [
+            "25px",
+            "25px"
+          ],
+          "collection_index": 0
+        }
+      }
+    ]
+  },
+  "buttonteam2": {
+    "type": "stack_panel",
+    "collection_name": "student_buttons_collection",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "offset": [ 88, 120 ],
+    "controls": [
+      {
+        "1@npc_interact.buttons_default2": {
+          "size": [
+            "60px",
+            "25px"
+          ],
+          "collection_index": 1
+        }
+      }
+    ]
+  },
+  "buttonteam3": {
+    "type": "stack_panel",
+    "collection_name": "student_buttons_collection",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "offset": [ 150, 120 ],
+    "controls": [
+      {
+        "2@npc_interact.buttons_default2": {
+          "size": [
+            "25px",
+            "25px"
+          ],
+          "collection_index": 2
+        }
+      }
+    ]
+  },
+
+
+
+  "mcpe_rus_team_gui@common.empty_panel": {
+    "size": [
+      "100%",
+      97
+    ],
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "controls": [
+      {
+        "close@npc_interact.close_button_holder2": {}
+      },
+      {
+        "background@npc_interact.mcpe_background_rus_team": {}
+      },
+      {
+        "description@npc_interact.npc_message": {
+          "$enabled": false,
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "offset": [
+            0,
+            -50
+          ]
+        }
+      },
+      {
+        "button": {
+          "type": "panel",
+          "offset": [
+            0,
+            120
+          ],
+          "controls": [
+            {
+              "buttons@npc_interact.button_team": {}
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "mcpe_ger_team_gui@common.empty_panel": {
+    "size": [
+      "100%",
+      97
+    ],
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "controls": [
+      {
+        "close@npc_interact.close_button_holder2": {}
+      },
+      {
+        "background@npc_interact.mcpe_background_ger_team": {}
+      },
+      {
+        "description@npc_interact.npc_message": {
+          "$enabled": false,
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "offset": [
+            0,
+            -50
+          ]
+        }
+      },
+      {
+        "button": {
+          "type": "panel",
+          "offset": [
+            0,
+            120
+          ],
+          "controls": [
+            {
+              "buttons@npc_interact.button_team": {}
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "mcpe_mon_team_gui@common.empty_panel": {
+    "size": [
+      "100%",
+      97
+    ],
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "controls": [
+      {
+        "close@npc_interact.close_button_holder2": {}
+      },
+      {
+        "background@npc_interact.mcpe_background_mon_team": {}
+      },
+      {
+        "description@npc_interact.npc_message": {
+          "$enabled": false,
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "offset": [
+            0,
+            -50
+          ]
+        }
+      },
+      {
+        "button": {
+          "type": "panel",
+          "offset": [
+            0,
+            120
+          ],
+          "controls": [
+            {
+              "buttons@npc_interact.button_team": {}
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "mcpe_build1_gui@common.empty_panel": {
+    "size": [
+      "100%",
+      97
+    ],
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "controls": [
+      {
+        "background@npc_interact.mcpe_background_build1": {}
+      },
+      {
+        "description@npc_interact.npc_message": {
+          "$enabled": false,
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "offset": [
+            0,
+            -10
+          ]
+        }
+      },
+      {
+        "button": {
+          "type": "panel",
+          "offset": [
+            0,
+            90
+          ],
+          "controls": [
+            {
+              "buttons@npc_interact.button_team": {}
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+
+  "main_content": {
+    "controls": [
+      {
+        "basic@npc_interact.basic_content": {}
+      },
+      {
+        "advanced@npc_interact.advanced_scrolling_panel": {}
+      },
+      {
+        "maximized_action_edit@npc_interact.maximized_action_edit": {}
+      },
+      {
+        "close@npc_interact.close_button_holder": {}
+      }
+    ]
+  },
+  "mcpe_teacher_view_content":{
+    "type": "panel",
+    "size": [ "100%","100%cm" ],
+    "controls": [
+      {
+        "close@npc_interact.close_button_holder":{
+          "$close_button_to_button_id":"button.exit_student"
+        }
+      },
+      {
+        "change_log@npc_interact.mcpe_change_log":{}
+      }
+    ]
+  },
+  "mcpe_student_view_content": {
+    "type": "panel",
+    "size": [ "100%", "100%cm" ],
+    "controls": [
+      {
+        "student@npc_interact.mcpe_stack_panel": {}
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "#student_view_visible",
+        "binding_name_override": "#visible",
+        "binding_type": "global"
+      }
+    ]
+  },
+  "mcpe_stack_panel@npc_interact.main_stack_panel": {
+    "size": [ "100%", "100%c" ],
+    "controls": [
+      {
+        "npc@npc_interact.mcpe_rus_team_gui": {
+          "bindings": [
+            {
+              "binding_name": "#title_text",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#title_text = 'mcpe_rus_team_gui')",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "npc@npc_interact.mcpe_ger_team_gui": {
+          "bindings": [
+            {
+              "binding_name": "#title_text",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#title_text = 'mcpe_ger_team_gui')",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "npc@npc_interact.mcpe_mon_team_gui": {
+          "bindings": [
+            {
+              "binding_name": "#title_text",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#title_text = 'mcpe_mon_team_gui')",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "npc@npc_interact.mcpe_build1_gui": {
+          "bindings": [
+            {
+              "binding_name": "#title_text",
+              "binding_type": "global"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#title_text = 'mcpe_build1_gui')",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "mcpe_contents": {
+    "type": "panel",
+    "controls": [
+      {
+        "teacher@npc_interact.root_panel": {
+          "$child_control": "npc_interact.main_content",
+          "bindings": [
+            {
+              "binding_name": "#teacher_view_visible",
+              "binding_name_override": "#visible",
+              "binding_type": "global"
+            }
+          ]
+        }
+      },
+      {
+        "student@common_dialogs.form_fitting_main_panel_no_buttons": {
+          "$panel_size": [
+            250,
+            "100%cm"
+          ],
+          "size": "$panel_size",
+          "$child_control": "npc_interact.mcpe_student_view_content",
+          "$title_panel": "common_dialogs.standard_title_label",
+          "$show_close_button": false,
+          "$custom_background": "npc_interact.mcpe_background_npc",
+          "bindings": [
+            {
+              "binding_name": "#student_view_visible",
+              "binding_name_override": "#visible",
+              "binding_type": "global"
+            }
+          ]
+        }
+      },
+      {
+        "npc_screen_close@npc_interact.close_text": {
+          "anchor_to": "bottom_left",
+          "anchor_from": "bottom_left",
+          "offset": [
+            20,
+            0
+          ]
+        }
+      }
+    ]
+  }
+}

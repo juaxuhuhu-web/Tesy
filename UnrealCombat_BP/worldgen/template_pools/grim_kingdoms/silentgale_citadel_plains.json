@@ -1,0 +1,18 @@
+{
+ "format_version": "1.21.20",
+ "minecraft:template_pool": {
+  "description": {
+   "identifier": "grim_kingdoms:silentgale_citadel_plains"
+  },
+  "elements": [
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "grim_kingdoms/plains/silentgale_citadel_plains"
+    },
+    "weight": 1,
+    "projection": "minecraft:rigid"
+   }
+  ]
+ }
+}

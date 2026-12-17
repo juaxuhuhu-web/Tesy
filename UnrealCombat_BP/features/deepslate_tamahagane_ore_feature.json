@@ -1,0 +1,17 @@
+{
+ "format_version": "1.13.0",
+ "minecraft:ore_feature": {
+  "description": {
+   "identifier": "uc:deepslate_tamahagane_ore_feature"
+  },
+  "count": 4,
+  "replace_rules": [
+   {
+    "places_block": "uc:deepslate_tamahagane_ore",
+    "may_replace": [
+     "minecraft:deepslate"
+    ]
+   }
+  ]
+ }
+}

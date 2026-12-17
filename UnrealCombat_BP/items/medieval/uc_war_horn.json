@@ -1,0 +1,27 @@
+{
+ "format_version": "1.21.60",
+ "minecraft:item": {
+  "description": {
+   "identifier": "uc:war_horn",
+   "menu_category": {
+    "category": "equipment"
+   }
+  },
+  "components": {
+   "minecraft:icon": "uc_war_horn",
+   "minecraft:display_name": {
+    "value": "War Horn\n\u00a77Blow it: you and the kingdom's people near you fight harder"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:cooldown": {
+    "category": "uc_war_horn",
+    "duration": 60
+   },
+   "minecraft:use_animation": "bow",
+   "minecraft:use_modifiers": {
+    "use_duration": 1.4,
+    "movement_modifier": 0.5
+   }
+  }
+ }
+}

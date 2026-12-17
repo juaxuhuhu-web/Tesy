@@ -1,0 +1,39 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:attachable": {
+  "description": {
+   "identifier": "uc:wooden_longsword",
+   "materials": {
+    "default": "entity_alphatest",
+    "enchanted": "entity_alphatest_glint"
+   },
+   "textures": {
+    "default": "textures/entity/uc_wood_longsword",
+    "enchanted": "textures/misc/enchanted_item_glint"
+   },
+   "geometry": {
+    "default": "geometry.uc_ek_longsword"
+   },
+   "animations": {
+    "vis": "animation.uc.ekvis.longsword.drawn",
+    "grip": "animation.uc.ekgrip.longsword",
+    "wood_hide": "animation.uc.wood.hide.longsword"
+   },
+   "scripts": {
+    "animate": [
+     "vis",
+     {
+      "grip": "!c.is_first_person"
+     },
+     "wood_hide"
+    ],
+    "pre_animation": [
+     "v.is_first_person = c.is_first_person;"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.uc_weapon"
+   ]
+  }
+ }
+}

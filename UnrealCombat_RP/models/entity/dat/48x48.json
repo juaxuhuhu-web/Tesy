@@ -1,0 +1,30 @@
+{
+	"format_version": "1.16.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.geo48_48",
+				"texture_width": 48,
+				"texture_height": 48,
+				"visible_bounds_width": 1,
+				"visible_bounds_height": 1,
+				"visible_bounds_offset": [0, 0, 0]
+			},
+			"bones": [
+				{
+					"name": "rightitem",
+					"pivot": [0, 0, 0],
+					"texture_meshes": [
+						{
+							"texture": "default",
+							"position": [1.7, 21.1, -17.2],
+							"rotation": [0, 35, -95],
+							"local_pivot": [6, 0, 6],
+							"scale": [0.92, 0.1, 0.92]
+						}
+					]
+				}
+			]
+		}
+	]
+}

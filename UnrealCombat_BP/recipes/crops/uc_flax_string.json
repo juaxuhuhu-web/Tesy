@@ -1,0 +1,31 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shapeless": {
+  "description": {
+   "identifier": "uc:flax_string"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "ingredients": [
+   {
+    "item": "uc:flax"
+   },
+   {
+    "item": "uc:flax"
+   },
+   {
+    "item": "uc:flax"
+   }
+  ],
+  "unlock": [
+   {
+    "item": "uc:flax"
+   }
+  ],
+  "result": {
+   "item": "minecraft:string",
+   "count": 2
+  }
+ }
+}

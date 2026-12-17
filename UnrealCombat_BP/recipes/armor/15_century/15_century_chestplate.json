@@ -1,0 +1,35 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_15_century_chestplate"
+  },
+  "tags": [
+   "uc_armour"
+  ],
+  "pattern": [
+   "A A",
+   "CAC",
+   "AAA"
+  ],
+  "key": {
+   "A": {
+    "item": "lua_ma:steel_plate"
+   },
+   "B": {
+    "item": "lua_ma:iron_plate"
+   },
+   "C": {
+    "item": "minecraft:iron_ingot"
+   }
+  },
+  "unlock": {
+   "context": "AlwaysUnlocked"
+  },
+  "result": [
+   {
+    "item": "lua_ma:lua_ma_15_century_chestplate"
+   }
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_furnace": {
+		"description": {
+			"identifier": "knights:molten_steel"
+		},
+		"tags": [
+			"blast_furnace"
+		],
+		"input": "knights:steel_scrap",
+		"output": "knights:molten_steel"
+	}
+}

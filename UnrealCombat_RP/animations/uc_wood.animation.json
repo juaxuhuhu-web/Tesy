@@ -1,0 +1,135 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.uc.wood.hide.katana": {
+   "loop": true,
+   "bones": {
+    "uc_sheath": {
+     "scale": 0
+    },
+    "uc_sheathed": {
+     "scale": 0
+    }
+   }
+  },
+  "animation.uc.wood.hide.nodachi": {
+   "loop": true,
+   "bones": {
+    "uc_sheath": {
+     "scale": 0
+    },
+    "uc_sheathed": {
+     "scale": 0
+    }
+   }
+  },
+  "animation.uc.wood.hide.longsword": {
+   "loop": true,
+   "bones": {
+    "uc_sheath": {
+     "scale": 0
+    },
+    "uc_sheathed": {
+     "scale": 0
+    },
+    "uc_saya_root": {
+     "scale": 0
+    },
+    "uc_saya": {
+     "scale": 0
+    }
+   }
+  },
+  "animation.uc.wood.hide.arming_sword": {
+   "loop": true,
+   "bones": {
+    "uc_sheathed": {
+     "scale": 0
+    },
+    "uc_saya_root": {
+     "scale": 0
+    },
+    "uc_saya": {
+     "scale": 0
+    }
+   }
+  },
+  "animation.uc.wood.hide.lance": {
+   "loop": true,
+   "bones": {
+    "uc_sheathed": {
+     "scale": 0
+    }
+   }
+  },
+  "animation.uc.wood.hide.naginata": {
+   "loop": true,
+   "bones": {
+    "uc_sheathed": {
+     "scale": 0
+    }
+   }
+  },
+  "animation.uc.wood.hide.yari": {
+   "loop": true,
+   "bones": {
+    "uc_sheathed": {
+     "scale": 0
+    }
+   }
+  },
+  "animation.uc.wood.hide.fang": {
+   "loop": true,
+   "bones": {
+    "uc_sheath": {
+     "scale": 0
+    },
+    "uc_sheathed": {
+     "scale": 0
+    },
+    "uc_sheath_l": {
+     "scale": 0
+    },
+    "uc_sheathed_l": {
+     "scale": 0
+    }
+   }
+  },
+  "animation.uc.wood.hide.kunai": {
+   "loop": true,
+   "bones": {
+    "uc_sheathed": {
+     "scale": 0
+    }
+   }
+  },
+  "animation.uc.wood.hide.rondel": {
+   "loop": true,
+   "bones": {
+    "uc_sheathed": {
+     "scale": 0
+    },
+    "uc_saya_root": {
+     "scale": 0
+    },
+    "uc_saya": {
+     "scale": 0
+    }
+   }
+  },
+  "animation.uc.wood.hide.tanto": {
+   "loop": true,
+   "bones": {
+    "uc_sheathed": {
+     "scale": 0
+    },
+    "uc_saya_root": {
+     "scale": 0
+    },
+    "uc_saya": {
+     "scale": 0
+    }
+   }
+  }
+ }
+}

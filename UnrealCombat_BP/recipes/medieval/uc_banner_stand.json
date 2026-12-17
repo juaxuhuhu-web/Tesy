@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:banner_stand"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "SSS",
+   "WSW",
+   " S "
+  ],
+  "key": {
+   "S": {
+    "item": "minecraft:stick"
+   },
+   "W": {
+    "item": "minecraft:red_wool"
+   }
+  },
+  "unlock": [
+   {
+    "item": "minecraft:stick"
+   }
+  ],
+  "result": {
+   "item": "uc:banner_stand",
+   "count": 1
+  }
+ }
+}

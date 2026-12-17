@@ -1,0 +1,38 @@
+{
+ "format_version": "1.20.30",
+ "minecraft:item": {
+  "description": {
+   "identifier": "uc:katana_obsidian_ms",
+   "menu_category": {
+    "category": "none"
+   }
+  },
+  "components": {
+   "minecraft:display_name": {
+    "value": "\u00a7r\u00a7fObsidian Katana\n\u00a77[ \u00a7eKatana \u00a77]\n\n\u00a7r\u00a7t5-Hit Combo \u00a77(\u00a7eAttack\u00a77)\n\u00a7r\u00a7tIntersection \u00a77(\u00a7eSneak + Right-Click, no target\u00a77)\n\u00a7r\u00a7tParry \u00a77(\u00a7eSneak\u00a77)\n\u00a7r\u00a7tDash \u00a77(\u00a7eDouble Jump\u00a77)\n\u00a7r\u00a7tRoll \u00a77(\u00a7eSneak + Jump\u00a77)\n\u00a7r\u00a7cFinisher: Iai Requiem \u00a77(\u00a7eSneak + Right-Click a stunned enemy\u00a77)\n\n\u00a7r\u00a75- \u00a7oA blade forged in ash and quiet fury."
+   },
+   "minecraft:icon": {
+    "texture": "uc_katana_obsidian"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:hand_equipped": true,
+   "minecraft:damage": 1,
+   "minecraft:can_destroy_in_creative": false,
+   "minecraft:enchantable": {
+    "slot": "sword",
+    "value": 15
+   },
+   "minecraft:tags": {
+    "tags": [
+     "minecraft:is_sword",
+     "uc:katana_obsidian_ms",
+     "uc:w_katana"
+    ]
+   },
+   "minecraft:food": {
+    "can_always_eat": true
+   },
+   "minecraft:use_duration": 99999999
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+  "format_version": "1.10.0",
+  "render_controllers": {
+    "controller.render.trained": {
+      "geometry": "geometry.default",
+      "materials": [ { "*": "Material.default" } ],
+      "textures": [ "texture.trained" ]
+    },
+    "controller.render.expert": {
+      "geometry": "geometry.default",
+      "materials": [ { "*": "Material.default" } ],
+      "textures": [ "texture.expert" ]
+    },
+    "controller.render.elite": {
+      "geometry": "geometry.default",
+      "materials": [ { "*": "Material.default" } ],
+      "textures": [ "texture.elite" ]
+    },
+    "controller.render.captain": {
+      "geometry": "geometry.default",
+      "materials": [ { "*": "Material.default" } ],
+      "textures": [ "texture.captain" ]
+    },
+    "controller.render.texture_custom": {
+      "arrays": {
+        "textures": {
+          "Array.biomes": [
+            "Texture.texture1",
+            "Texture.texture2",
+            "Texture.texture3",
+            "Texture.texture4",
+            "Texture.texture5",
+            "Texture.texture6"
+          ]
+        }
+      },
+      "geometry": "geometry.default",
+        "materials": [
+          {
+            "*": "material.default"
+          }
+        ],
+        "textures": [
+          "array.biomes[query.mark_variant]"
+        ]
+      }
+  }
+}

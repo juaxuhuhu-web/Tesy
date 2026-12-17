@@ -1,0 +1,13 @@
+{
+  "format_version": "1.21.132",
+
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "cc_mse25:cc/mse25/a_structures_snow/random_snow"
+    },
+    "features": [
+      ["cc_mse25:cc/mse25/snow_house32x32/snow_house_1_structure", 75],
+      ["cc_mse25:cc/mse25/snow_random16x16/snow_random_1_structure", 25]
+    ]
+  }
+}

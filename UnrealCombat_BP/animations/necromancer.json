@@ -1,0 +1,30 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.humanoid.duck": {
+			"animation_length": 0.75,
+			"loop": true
+		},
+		"animation.humanoid.scythe_attack_1": {
+			"animation_length": 0.75,
+			"loop": false
+		},
+		"animation.humanoid.nekros_colossus_invocation": {
+			"animation_length": 3.75,
+			"timeline": {
+				"1.75": [
+					"/summon nekros_colossus ~ ~ ~"
+				]
+			},
+			"loop": false
+		},
+		"animation.humanoid.jaws_of_death_attack_1": {
+			"animation_length": 1.75,
+			"loop": false
+		},
+		"animation.humanoid.kiss_of_death_attack_1": {
+			"animation_length": 2.25,
+			"loop": false
+		}
+	}
+}

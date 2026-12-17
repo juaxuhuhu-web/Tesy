@@ -1,0 +1,40 @@
+{
+ "format_version": "1.12.0",
+ "minecraft:attachable": {
+  "description": {
+   "identifier": "fc:ancient_brass_spear",
+   "materials": {
+    "default": "entity_alphatest",
+    "enchanted": "entity_alphatest_glint"
+   },
+   "textures": {
+    "default": "textures/entities/nekros_knight_1",
+    "enchanted": "textures/misc/enchanted_item_glint"
+   },
+   "geometry": {
+    "default": "geometry.geometry.nekros_guard_spear"
+   },
+   "animations": {
+    "wield": "controller.animation.custom_trident.my_trident.wield",
+    "wield_first_person": "animation.custom_trident.my_trident.wield_first_person",
+    "wield_first_person_raise": "animation.custom_trident.my_trident.wield_first_person_raise",
+    "wield_first_person_raise_shake": "animation.custom_trident.my_trident.wield_first_person_raise_shake",
+    "wield_first_person_riptide": "animation.custom_trident.my_trident.wield_first_person_riptide",
+    "wield_third_person": "animation.custom_trident.my_trident.wield_third_person",
+    "wield_third_person_raise": "animation.custom_trident.my_trident.wield_third_person_raise"
+   },
+   "scripts": {
+    "pre_animation": [
+     "v.is_first_person = c.is_first_person;",
+     "variable.charge_amount = math.clamp((query.main_hand_item_max_duration - (query.main_hand_item_use_duration - query.frame_alpha + 1.0)) / 10.0, 0.0, 1.0f);"
+    ],
+    "animate": [
+     "wield"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.item_default"
+   ]
+  }
+ }
+}

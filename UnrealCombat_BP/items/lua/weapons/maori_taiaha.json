@@ -1,0 +1,60 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:item": {
+  "description": {
+   "identifier": "lua_ma:maori_taiaha",
+   "menu_category": {
+    "category": "none"
+   }
+  },
+  "components": {
+   "minecraft:tags": {
+    "tags": [
+     "minecraft:wooden_tier"
+    ]
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "lua_ma:maori_taiaha"
+      ],
+      "repair_amount": "context.other->query.remaining_durability + 0.05 * context.other->query.max_durability"
+     }
+    ]
+   },
+   "minecraft:can_destroy_in_creative": false,
+   "minecraft:max_stack_size": 1,
+   "minecraft:enchantable": {
+    "slot": "melee_spear",
+    "value": 15
+   },
+   "minecraft:hand_equipped": {
+    "value": true
+   },
+   "minecraft:cooldown": {
+    "category": "spear",
+    "duration": 0.6,
+    "type": "attack"
+   },
+   "minecraft:swing_sounds": {
+    "attack_miss": "item.wooden_spear.attack_miss",
+    "attack_hit": "item.wooden_spear.attack_hit"
+   },
+   "minecraft:damage": {
+    "value": 5
+   },
+   "minecraft:fuel": {
+    "duration": 10.0
+   },
+   "minecraft:icon": {
+    "textures": {
+     "default": "lua_ma:maori_taiaha"
+    }
+   },
+   "minecraft:durability": {
+    "max_durability": 250
+   }
+  }
+ }
+}

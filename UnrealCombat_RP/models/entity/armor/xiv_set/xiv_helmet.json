@@ -1,0 +1,27 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.lua_ma.xiv_helmet",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 5,
+				"visible_bounds_height": 4.5,
+				"visible_bounds_offset": [0, 1.75, 0]
+			},
+			"bones": [
+				{
+					"name": "head",
+					"pivot": [0, 24, 0],
+					"cubes": [
+						{"origin": [-4, 24, -4], "size": [8, 8, 8], "inflate": 0.9, "uv": [0, 0]},
+						{"origin": [-4, 25, -4], "size": [8, 8, 8], "inflate": 0.9, "pivot": [0, 25, 0], "rotation": [-15, 0, 0], "uv": [87, 56]},
+						{"origin": [-4, 24, -4], "size": [8, 8, 8], "inflate": 0.6, "uv": [70, 21]},
+						{"origin": [-5, 28, -2.4], "size": [10, 2, 4], "pivot": [0, 26, -2.4], "rotation": [80, 0, 0], "uv": [2, 99]}
+					]
+				}
+			]
+		}
+	]
+}

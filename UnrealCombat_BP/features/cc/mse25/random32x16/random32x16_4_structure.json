@@ -1,0 +1,65 @@
+{
+  "format_version": "1.21.132",
+  "minecraft:structure_template_feature": {
+    "description": {
+      "identifier": "cc_mse25:cc/mse25/random32x16/random32x16_4_structure"
+    },
+    "structure_name": "cc_mse25:random32x16/random32x16_4",
+    "adjustment_radius": 16,
+    "facing_direction": "south",
+    "constraints": {
+      "grounded": {},
+      "unburied": {},
+      "block_intersection": {
+        "block_allowlist": [
+          "minecraft:air",
+          "minecraft:short_grass",
+          "minecraft:fern",
+          "minecraft:tall_grass",
+          "minecraft:poppy",
+          "minecraft:dandelion",
+          "minecraft:rose_bush",
+          "minecraft:lilac",
+          "minecraft:large_fern",
+          "minecraft:grass_block",
+          "minecraft:wildflowers",
+          "minecraft:bush",
+          "minecraft:blue_orchid",
+          "minecraft:cornflower",
+          "minecraft:lily_of_the_valley",
+          "minecraft:azure_bluet",
+          "minecraft:oxeye_daisy",
+          "minecraft:peony",
+          "minecraft:sunflower",
+          "minecraft:pumpkin",
+          "minecraft:leaf_litter",
+          "minecraft:vine",
+          "minecraft:melon_block",
+          "minecraft:rose_bush",
+          "minecraft:acacia_leaves",
+          "minecraft:acacia_log",
+          "minecraft:birch_leaves",
+          "minecraft:birch_log",
+          "minecraft:oak_leaves",
+          "minecraft:oak_log",
+          "minecraft:jungle_leaves",
+          "minecraft:jungle_log",
+          "minecraft:cocoa",
+          "minecraft:gravel",
+          "minecraft:dark_oak_log",
+          "minecraft:coarse_dirt",
+          "minecraft:podzol",
+          "minecraft:mossy_cobblestone",
+          "minecraft:sand",
+          "minecraft:granite",
+          "minecraft:andesite",
+          "minecraft:diorite",
+          "minecraft:coal_ore",
+          "minecraft:iron_ore",
+          "minecraft:brown_mushroom",
+          "minecraft:red_mushroom"
+        ]
+      }
+    }
+  }
+}

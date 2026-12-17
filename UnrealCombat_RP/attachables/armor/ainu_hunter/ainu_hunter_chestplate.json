@@ -1,0 +1,33 @@
+{
+ "format_version": "1.8.0",
+ "minecraft:attachable": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_ainu_hunter_chestplate",
+   "materials": {
+    "default": "armor",
+    "dyed": "entity_alphatest_change_color",
+    "dyed_enchanted": "armor_leather_enchanted",
+    "enchanted": "armor_enchanted"
+   },
+   "textures": {
+    "default": "textures/lua/ma/models/armor/ainu_hunter_1",
+    "dyed": "textures/lua/ma/models/armor/ainu_hunter_1_dyed.tga",
+    "enchanted": "textures/misc/enchanted_actor_glint"
+   },
+   "geometry": {
+    "default": "geometry.humanoid.armor.chestplate",
+    "dyed": "geometry.humanoid.armor.chestplate"
+   },
+   "scripts": {
+    "parent_setup": "variable.chest_layer_visible = 0.0;",
+    "pre_animation": [
+     "v.is_first_person = c.is_first_person;",
+     "variable.is_dyed = query.armor_color_slot(1, 0) != 1.0 || query.armor_color_slot(1, 1) != 1.0 || query.armor_color_slot(1, 2) != 1.0;"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.lua_ma.dyeable_armor"
+   ]
+  }
+ }
+}

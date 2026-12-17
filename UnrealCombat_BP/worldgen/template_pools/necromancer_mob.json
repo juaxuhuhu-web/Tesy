@@ -1,0 +1,18 @@
+{
+ "format_version": "1.21.20",
+ "minecraft:template_pool": {
+  "description": {
+   "identifier": "fc:necromancer_mob"
+  },
+  "elements": [
+   {
+    "element": {
+     "element_type": "minecraft:single_pool_element",
+     "location": "undead_dungeon_1/necromancer_mob",
+     "processors": "fc:empty"
+    },
+    "weight": 1
+   }
+  ]
+ }
+}

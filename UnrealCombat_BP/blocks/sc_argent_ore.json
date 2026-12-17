@@ -1,0 +1,28 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:block": {
+  "description": {
+   "identifier": "sc:argent_ore",
+   "menu_category": {
+    "category": "nature"
+   }
+  },
+  "components": {
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "sc_argent_ore",
+     "render_method": "opaque"
+    }
+   },
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 3.0
+   },
+   "minecraft:destructible_by_explosion": {
+    "explosion_resistance": 6
+   },
+   "minecraft:display_name": "tile.sc:argent_ore.name",
+   "minecraft:geometry": "minecraft:geometry.full_block",
+   "minecraft:loot": "loot_tables/sc/argent_ore.json"
+  }
+ }
+}

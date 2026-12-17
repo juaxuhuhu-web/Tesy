@@ -1,0 +1,143 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.knights_headband",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3,
+				"visible_bounds_offset": [
+					0,
+					1.5,
+					0
+				]
+			},
+			"bones": [
+				{
+					"name": "head",
+					"pivot": [
+						0,
+						24,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								-4,
+								24,
+								-4
+							],
+							"size": [
+								8,
+								8,
+								8
+							],
+							"uv": [
+								0,
+								0
+							]
+						},
+						{
+							"origin": [
+								-4.5,
+								29,
+								-4.5
+							],
+							"size": [
+								9,
+								2,
+								9
+							],
+							"inflate": 0.05,
+							"uv": [
+								0,
+								16
+							]
+						},
+						{
+							"origin": [
+								-1,
+								29,
+								3.75
+							],
+							"size": [
+								2,
+								2,
+								1
+							],
+							"pivot": [
+								0,
+								30,
+								5
+							],
+							"rotation": [
+								0,
+								0,
+								45
+							],
+							"uv": [
+								1,
+								28
+							]
+						},
+						{
+							"origin": [
+								-3.3,
+								22.35,
+								4.55
+							],
+							"size": [
+								3,
+								7,
+								0.0001
+							],
+							"pivot": [
+								0,
+								28,
+								6
+							],
+							"rotation": [
+								10,
+								0,
+								17.5
+							],
+							"uv": [
+								8,
+								28
+							],
+							"mirror": true
+						},
+						{
+							"origin": [
+								0.3,
+								22.35,
+								4.55
+							],
+							"size": [
+								3,
+								7,
+								0.0001
+							],
+							"pivot": [
+								0,
+								28,
+								6
+							],
+							"rotation": [
+								10,
+								0,
+								-17.5
+							],
+							"uv": [
+								8,
+								28
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

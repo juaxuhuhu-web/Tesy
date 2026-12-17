@@ -1,0 +1,66 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+		"description": {
+			"identifier": "fc:nekros_knight",
+			"materials": {
+				"default": "spider"
+			},
+			"textures": {
+				"basic": "textures/entities/ochi_nekros_sword1",
+                "corrupted": "textures/entities/ochi_nekros_sword2",
+                "frenzy": "textures/entities/ochi_nekros_sword3"
+            },
+            "geometry": {
+                "default": "geometry.ochi_nekros"
+            },
+            "spawn_egg": {
+				"texture": "nekros_knight_spawn_egg"
+			},
+            "animations": {
+                "walk_controller": "controller.animation.ochi_nekros.walk_controller",
+                "attack_controller": "controller.animation.ochi_nekros.attack_controller",
+                "ranged_attack": "controller.animation.ochi_nekros.ranged_attack_controller",
+                "ride_controller": "controller.animation.ochi_nekros.riding_controller",
+                
+                "walk": "animation.ochi_nekros.walk",
+                "holding": "animation.humanoid.holding",
+                "brandish_spear": "animation.ochi_nekros.brandish_spear",
+				"charging": "animation.humanoid.charging",
+                "riding": "animation.ochi_nekros.riding",
+				"attack.rotations": "animation.ochi_nekros.attack_rotations",
+				"sneaking": "animation.humanoid.sneaking",
+				"bob": "animation.humanoid.bob",
+				"damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+				"bow_and_arrow": "animation.humanoid.bow_and_arrow",
+				"use_item_progress": "animation.humanoid.use_item_progress",
+				"swimming": "animation.zombie.swimming",
+                "attack": "animation.ochi_nekros.nekros_knight_attack",
+                "idle": "animation.ochi_nekros.idle",
+				"shield": "animation.mercenary_noarmor.shield",
+                "particle": "animation.geometry.ochi_nekros.particles",
+                "look_at_target_default": "animation.geometry.default.loot_at_target",
+                "attack_rotations": "animation.ochi_nekros.attack_rotations",
+                "ranged_attack_spear": "animation.ochi_nekros.throwing_spear"
+            },
+            "scripts": {
+                "animate": [
+                    "walk_controller",
+					"attack_controller",
+                    "particle",
+                    "ranged_attack",
+                    "look_at_target_default",
+                    "ride_controller",
+					{
+						"shield": "query.is_stunned"
+					}
+                ]
+            },
+            "render_controllers": ["controller.render.ochi_nekros"],
+            "enable_attachables": true,
+            "particle_effects": {
+				"green": "fc:green_magic"
+			}
+        }
+    }
+}

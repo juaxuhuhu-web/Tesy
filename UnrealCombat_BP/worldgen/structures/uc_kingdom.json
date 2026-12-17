@@ -1,0 +1,83 @@
+{
+ "format_version": "1.21.80",
+ "minecraft:jigsaw": {
+  "description": {
+   "identifier": "uc:kingdom"
+  },
+  "step": "surface_structures",
+  "biome_filters": {
+   "all_of": [
+    {
+     "test": "has_biome_tag",
+     "operator": "==",
+     "value": "plains"
+    },
+    {
+     "test": "has_biome_tag",
+     "operator": "!=",
+     "value": "mountains"
+    },
+    {
+     "test": "has_biome_tag",
+     "operator": "!=",
+     "value": "hills"
+    },
+    {
+     "test": "has_biome_tag",
+     "operator": "!=",
+     "value": "mountain"
+    },
+    {
+     "test": "has_biome_tag",
+     "operator": "!=",
+     "value": "meadow"
+    },
+    {
+     "test": "has_biome_tag",
+     "operator": "!=",
+     "value": "river"
+    },
+    {
+     "test": "has_biome_tag",
+     "operator": "!=",
+     "value": "ocean"
+    },
+    {
+     "test": "has_biome_tag",
+     "operator": "!=",
+     "value": "beach"
+    },
+    {
+     "test": "has_biome_tag",
+     "operator": "!=",
+     "value": "swamp"
+    },
+    {
+     "test": "has_biome_tag",
+     "operator": "!=",
+     "value": "frozen"
+    },
+    {
+     "test": "has_biome_tag",
+     "operator": "!=",
+     "value": "cold"
+    }
+   ]
+  },
+  "start_pool": "uc:ktile_1_1",
+  "max_depth": 3,
+  "terrain_adaptation": "beard_box",
+  "liquid_settings": "ignore_waterlogging",
+  "heightmap_projection": "world_surface",
+  "start_height": {
+   "type": "constant",
+   "value": {
+    "absolute": -15
+   }
+  },
+  "max_distance_from_center": {
+   "horizontal": 128,
+   "vertical": 128
+  }
+ }
+}

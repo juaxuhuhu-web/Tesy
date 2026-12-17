@@ -1,0 +1,23 @@
+{
+	"format_version": "1.16.0",
+	"animation_controllers": {
+		"controller.animation.basic_smoke": {
+			"states": {
+				"default": {
+					"transitions": [{
+						"shooting": "(0.5)"
+					}],
+					"on_entry": ["/particle dat:small_smoke_particle ~~~"
+					
+					]
+				},
+				"shooting": {
+					"transitions": [{
+						"default": "(0.5)"
+					}],
+					"on_entry": ["/particle dat:small_smoke_particle ~~~"]
+				}
+			}
+		}
+	}
+}

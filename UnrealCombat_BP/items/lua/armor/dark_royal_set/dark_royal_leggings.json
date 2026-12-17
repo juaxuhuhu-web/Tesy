@@ -1,0 +1,52 @@
+{
+ "format_version": "1.20.50",
+ "minecraft:item": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_dark_royal_leggings",
+   "menu_category": {
+    "category": "equipment",
+    "group": "itemGroup.name.leggings"
+   }
+  },
+  "components": {
+   "minecraft:fire_resistant": {
+    "value": true
+   },
+   "minecraft:tags": {
+    "tags": [
+     "minecraft:transformable_items"
+    ]
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:enchantable": {
+    "value": 15,
+    "slot": "armor_legs"
+   },
+   "minecraft:durability": {
+    "max_durability": 555,
+    "damage_chance": {
+     "min": 60,
+     "max": 100
+    }
+   },
+   "minecraft:icon": {
+    "texture": "lua_ma:lua_ma_dark_royal_leggings"
+   },
+   "minecraft:wearable": {
+    "protection": 8,
+    "slot": "slot.armor.legs"
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "minecraft:gold_ingot"
+      ],
+      "repair_amount": "query.max_durability * 0.25"
+     }
+    ]
+   },
+   "minecraft:display_name": {}
+  }
+ }
+}

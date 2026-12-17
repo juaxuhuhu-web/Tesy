@@ -1,0 +1,74 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "minecraft:evocation_illager",
+   "min_engine_version": "1.8.0",
+   "materials": {
+    "default": "evoker"
+   },
+   "textures": {
+    "default": "textures/entity/illager/evoker"
+   },
+   "geometry": {
+    "default": "geometry.evoker.v1.8"
+   },
+   "scripts": {
+    "scale": "0.9375",
+    "animate": [
+     "controller_general",
+     {
+      "controller_move": "!v.uc_ow && !v.uc_pl"
+     },
+     "uc_vm"
+    ],
+    "pre_animation": [
+     "variable.riding_y_offset_with_respect_to_player = 1.25;",
+     "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand = query.is_riding_any_entity_of_type('minecraft:minecart', 'minecraft:boat', 'minecraft:chest_boat') ? -3.0 : 0.0;",
+     "variable.riding_y_offset = variable.riding_y_offset_with_respect_to_player + variable.riding_y_offset_on_vehicle_where_other_entites_can_stand;",
+     "v.uc_wk = 0;",
+     "v.uc_clk = (v.attack_time >= 0 && (v.uc_pat ?? -1) < 0) ? q.life_time : (v.uc_clk ?? -9);",
+     "v.uc_pat = v.attack_time ?? -1;",
+     "v.uc_bn = (q.life_time - v.uc_clk > 3 && q.life_time - v.uc_bt > 3) ? 1 : v.uc_bn;"
+    ],
+    "initialize": [
+     "v.uc_pl = 0;",
+     "v.uc_ow = 0;",
+     "v.uc_fr = 0;",
+     "v.uc_bn = 1;",
+     "v.uc_clk = -9;",
+     "v.uc_pat = -1;",
+     "v.uc_bt = -9;",
+     "v.uc_wk = 0;"
+    ]
+   },
+   "animations": {
+    "general": "animation.evoker.general",
+    "casting": "animation.evoker.casting",
+    "look_at_target": "animation.common.look_at_target",
+    "move": "animation.evoker.move",
+    "celebrating": "animation.humanoid.celebrating",
+    "controller_general": "controller.animation.evoker.general",
+    "controller_move": "controller.animation.villager.move",
+    "riding.legs": "animation.humanoid.riding.legs",
+    "controller_riding": "controller.animation.humanoid.riding_legs_only",
+    "riding.body": "animation.humanoid.riding.body",
+    "fa_walk_arms": "animation.uc.life.walk.arms",
+    "fa_walk_legs": "animation.uc.life.walk.legs",
+    "fa_run_arms": "animation.uc.life.run.arms",
+    "fa_run_legs": "animation.uc.life.run.legs",
+    "uc_vm": "controller.animation.uc.vmob.evocation_illager"
+   },
+   "particle_effects": {
+    "spell": "minecraft:evoker_spell"
+   },
+   "render_controllers": [
+    "controller.render.evoker"
+   ],
+   "spawn_egg": {
+    "base_color": "#4a4038",
+    "overlay_color": "#a08a60"
+   }
+  }
+ }
+}

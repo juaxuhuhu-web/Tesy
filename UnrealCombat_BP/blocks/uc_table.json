@@ -1,0 +1,353 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:block": {
+  "description": {
+   "identifier": "uc:table",
+   "menu_category": {
+    "category": "items"
+   },
+   "states": {
+    "uc:n": [
+     false,
+     true
+    ],
+    "uc:e": [
+     false,
+     true
+    ],
+    "uc:s": [
+     false,
+     true
+    ],
+    "uc:w": [
+     false,
+     true
+    ],
+    "uc:clothed": [
+     false,
+     true
+    ],
+    "uc:cloth": {
+     "values": {
+      "min": 0,
+      "max": 15
+     }
+    }
+   }
+  },
+  "components": {
+   "minecraft:geometry": {
+    "identifier": "geometry.uc_table",
+    "bone_visibility": {
+     "top": "true",
+     "rail_n": "!q.block_state('uc:n')",
+     "rail_s": "!q.block_state('uc:s')",
+     "rail_e": "!q.block_state('uc:w')",
+     "rail_w": "!q.block_state('uc:e')",
+     "rail_n_w": "!q.block_state('uc:n') && q.block_state('uc:e')",
+     "rail_n_e": "!q.block_state('uc:n') && q.block_state('uc:w')",
+     "rail_s_w": "!q.block_state('uc:s') && q.block_state('uc:e')",
+     "rail_s_e": "!q.block_state('uc:s') && q.block_state('uc:w')",
+     "rail_w_n": "!q.block_state('uc:e') && q.block_state('uc:n')",
+     "rail_w_s": "!q.block_state('uc:e') && q.block_state('uc:s')",
+     "rail_e_n": "!q.block_state('uc:w') && q.block_state('uc:n')",
+     "rail_e_s": "!q.block_state('uc:w') && q.block_state('uc:s')",
+     "leg_nw": "!q.block_state('uc:n') && !q.block_state('uc:e')",
+     "leg_ne": "!q.block_state('uc:n') && !q.block_state('uc:w')",
+     "leg_sw": "!q.block_state('uc:s') && !q.block_state('uc:e')",
+     "leg_se": "!q.block_state('uc:s') && !q.block_state('uc:w')",
+     "cloth_top": "q.block_state('uc:clothed')",
+     "cloth_n": "q.block_state('uc:clothed') && !q.block_state('uc:n')",
+     "cloth_s": "q.block_state('uc:clothed') && !q.block_state('uc:s')",
+     "cloth_e": "q.block_state('uc:clothed') && !q.block_state('uc:w')",
+     "cloth_w": "q.block_state('uc:clothed') && !q.block_state('uc:e')"
+    }
+   },
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "uc_throne",
+     "render_method": "alpha_test"
+    },
+    "cloth": {
+     "texture": "uc_wool_15",
+     "render_method": "alpha_test"
+    }
+   },
+   "minecraft:collision_box": {
+    "origin": [
+     -8,
+     0,
+     -8
+    ],
+    "size": [
+     16,
+     16,
+     16
+    ]
+   },
+   "minecraft:selection_box": {
+    "origin": [
+     -8,
+     0,
+     -8
+    ],
+    "size": [
+     16,
+     16,
+     16
+    ]
+   },
+   "minecraft:light_dampening": 0,
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 1.0
+   },
+   "minecraft:destructible_by_explosion": {
+    "explosion_resistance": 3
+   },
+   "minecraft:display_name": "Table",
+   "uc:table": {}
+  },
+  "permutations": [
+   {
+    "condition": "q.block_state('uc:cloth') == 0",
+    "components": {
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "uc_throne",
+       "render_method": "alpha_test"
+      },
+      "cloth": {
+       "texture": "uc_wool_1",
+       "render_method": "alpha_test"
+      }
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:cloth') == 1",
+    "components": {
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "uc_throne",
+       "render_method": "alpha_test"
+      },
+      "cloth": {
+       "texture": "uc_wool_2",
+       "render_method": "alpha_test"
+      }
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:cloth') == 2",
+    "components": {
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "uc_throne",
+       "render_method": "alpha_test"
+      },
+      "cloth": {
+       "texture": "uc_wool_3",
+       "render_method": "alpha_test"
+      }
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:cloth') == 3",
+    "components": {
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "uc_throne",
+       "render_method": "alpha_test"
+      },
+      "cloth": {
+       "texture": "uc_wool_4",
+       "render_method": "alpha_test"
+      }
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:cloth') == 4",
+    "components": {
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "uc_throne",
+       "render_method": "alpha_test"
+      },
+      "cloth": {
+       "texture": "uc_wool_5",
+       "render_method": "alpha_test"
+      }
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:cloth') == 5",
+    "components": {
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "uc_throne",
+       "render_method": "alpha_test"
+      },
+      "cloth": {
+       "texture": "uc_wool_6",
+       "render_method": "alpha_test"
+      }
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:cloth') == 6",
+    "components": {
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "uc_throne",
+       "render_method": "alpha_test"
+      },
+      "cloth": {
+       "texture": "uc_wool_7",
+       "render_method": "alpha_test"
+      }
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:cloth') == 7",
+    "components": {
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "uc_throne",
+       "render_method": "alpha_test"
+      },
+      "cloth": {
+       "texture": "uc_wool_8",
+       "render_method": "alpha_test"
+      }
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:cloth') == 8",
+    "components": {
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "uc_throne",
+       "render_method": "alpha_test"
+      },
+      "cloth": {
+       "texture": "uc_wool_9",
+       "render_method": "alpha_test"
+      }
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:cloth') == 9",
+    "components": {
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "uc_throne",
+       "render_method": "alpha_test"
+      },
+      "cloth": {
+       "texture": "uc_wool_10",
+       "render_method": "alpha_test"
+      }
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:cloth') == 10",
+    "components": {
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "uc_throne",
+       "render_method": "alpha_test"
+      },
+      "cloth": {
+       "texture": "uc_wool_11",
+       "render_method": "alpha_test"
+      }
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:cloth') == 11",
+    "components": {
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "uc_throne",
+       "render_method": "alpha_test"
+      },
+      "cloth": {
+       "texture": "uc_wool_12",
+       "render_method": "alpha_test"
+      }
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:cloth') == 12",
+    "components": {
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "uc_throne",
+       "render_method": "alpha_test"
+      },
+      "cloth": {
+       "texture": "uc_wool_13",
+       "render_method": "alpha_test"
+      }
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:cloth') == 13",
+    "components": {
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "uc_throne",
+       "render_method": "alpha_test"
+      },
+      "cloth": {
+       "texture": "uc_wool_14",
+       "render_method": "alpha_test"
+      }
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:cloth') == 14",
+    "components": {
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "uc_throne",
+       "render_method": "alpha_test"
+      },
+      "cloth": {
+       "texture": "uc_wool_15",
+       "render_method": "alpha_test"
+      }
+     }
+    }
+   },
+   {
+    "condition": "q.block_state('uc:cloth') == 15",
+    "components": {
+     "minecraft:material_instances": {
+      "*": {
+       "texture": "uc_throne",
+       "render_method": "alpha_test"
+      },
+      "cloth": {
+       "texture": "uc_wool_16",
+       "render_method": "alpha_test"
+      }
+     }
+    }
+   }
+  ]
+ }
+}

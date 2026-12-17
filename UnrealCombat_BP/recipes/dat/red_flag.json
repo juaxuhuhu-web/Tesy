@@ -1,0 +1,28 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "dat_red_flag"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "AB"
+    ],
+    "key": {
+      "A": {
+        "item": "uc:naginata",
+        "data": 0
+      },
+      "B": {
+        "item": "minecraft:red_dye",
+        "data": 0
+      }
+    },
+    "result": {
+      "item": "dat:red1_flag",
+      "count": 1
+    }
+  }
+}

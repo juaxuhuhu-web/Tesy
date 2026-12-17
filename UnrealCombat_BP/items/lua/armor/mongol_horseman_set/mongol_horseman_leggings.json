@@ -1,0 +1,58 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:item": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_mongol_horseman_leggings",
+   "menu_category": {
+    "category": "equipment",
+    "group": "minecraft:itemGroup.name.leggings"
+   }
+  },
+  "components": {
+   "lua_ma:lore": [
+    "\u00a7r\u00a7c+0.5 Quick Extinguish"
+   ],
+   "lua_ma:on_fire_time": {
+    "value": -0.5
+   },
+   "minecraft:tags": {
+    "tags": [
+     "minecraft:transformable_items"
+    ]
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:enchantable": {
+    "value": 15,
+    "slot": "armor_legs"
+   },
+   "minecraft:durability": {
+    "max_durability": 495,
+    "damage_chance": {
+     "min": 60,
+     "max": 100
+    }
+   },
+   "minecraft:dyeable": {},
+   "minecraft:icon": {
+    "textures": {
+     "default": "lua_ma:lua_ma_mongol_horseman_leggings",
+     "dyed": "lua_ma:lua_ma_mongol_horseman_leggings_dyed"
+    }
+   },
+   "minecraft:wearable": {
+    "protection": 6,
+    "slot": "slot.armor.legs"
+   },
+   "minecraft:repairable": {
+    "repair_items": [
+     {
+      "items": [
+       "lua_ma:heavy_plate"
+      ],
+      "repair_amount": "query.max_durability * 0.25"
+     }
+    ]
+   }
+  }
+ }
+}

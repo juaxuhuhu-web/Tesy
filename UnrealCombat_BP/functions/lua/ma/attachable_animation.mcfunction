@@ -1,0 +1,1 @@
+playanimation @a[tag=lua_ma:holding_attachable] animation.lua_ma.attachable.fp_attack none 0 "v.attack_time <= 0.0" "lua_ma.attack_animation"

@@ -1,0 +1,119 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "uc:ashigaru",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "skin0": "textures/entity/uc_ashigaru",
+    "skin1": "textures/entity/uc_ashigaru",
+    "kit0": "textures/entity/uc_npc_yumi",
+    "kit1": "textures/entity/uc_npc_yumi",
+    "uc_off": "textures/entity/uc_off",
+    "ekw0": "textures/entity/uc_mw_tanto",
+    "ekw1": "textures/entity/uc_mw_tanto"
+   },
+   "geometry": {
+    "default": "geometry.humanoid.custom",
+    "kit0": "geometry.uc_npc_yumi",
+    "kit1": "geometry.uc_npc_yumi",
+    "uc_locators": "geometry.uc_locator_players",
+    "ekw0": "geometry.uc_npc_ek_yumi",
+    "ekw1": "geometry.uc_npc_ek_yumi"
+   },
+   "particle_effects": {
+    "uc_jj_katana_slash1": "uc:jj_katana_slash1",
+    "uc_jj_katana_slash2": "uc:jj_katana_slash2",
+    "uc_jj_katana_slash4": "uc:jj_katana_slash4",
+    "uc_jj_katana_ab1": "uc:jj_katana_ab1",
+    "uc_jj_katana_slash1d": "uc:jj_katana_slash1d",
+    "uc_jj_katana_slash1u": "uc:jj_katana_slash1u",
+    "uc_jj_katana_slash2d": "uc:jj_katana_slash2d",
+    "uc_jj_katana_slash2u": "uc:jj_katana_slash2u",
+    "uc_jj_katana_slash4u": "uc:jj_katana_slash4u",
+    "uc_jj_katana_slash2t": "uc:jj_katana_slash2t",
+    "uc_air_pierce": "uc:uc_air_pierce",
+    "uc_air_pierce_b": "uc:uc_air_pierce_b",
+    "uc_air_pierce_l": "uc:uc_air_pierce_l",
+    "uc_air_pierce_lb": "uc:uc_air_pierce_lb",
+    "uc_air_pierce_s": "uc:uc_air_pierce_s",
+    "uc_jj_heavy_impact2": "uc:jj_heavy_impact2",
+    "uc_jj_intersection1": "uc:jj_intersection1",
+    "uc_jj_intersection2": "uc:jj_intersection2",
+    "uc_jj_intersection3": "uc:jj_intersection3",
+    "uc_jj_intersection4": "uc:jj_intersection4",
+    "uc_jj_intersection": "uc:jj_intersection"
+   },
+   "animations": {
+    "look_at_target_default": "animation.humanoid.look_at_target.default",
+    "move": "animation.humanoid.move",
+    "bob": "animation.humanoid.bob",
+    "riding_legs": "animation.humanoid.riding.legs",
+    "ride_drop": "animation.uc.npc.ride_drop",
+    "ctrl": "controller.animation.uc.npc.ashigaru",
+    "yumi_bow_idle": "animation.uc.npc.yumi.bow_idle",
+    "yumi_aim": "animation.uc.npc.yumi.aim",
+    "yumi_dagger_idle": "animation.uc.npc.yumi.dagger_idle",
+    "yumi_d1": "animation.npcfx.uc.tanto.m1_1",
+    "yumi_d2": "animation.npcfx.uc.tanto.m1_2",
+    "vis_bow": "animation.uc.npc.vis_bow",
+    "fa_walk_rarm": "animation.uc.life.walk.rarm",
+    "fa_run_rarm": "animation.uc.life.run.rarm",
+    "fa_walk_arms": "animation.uc.life.walk.arms",
+    "fa_walk_legs": "animation.uc.life.walk.legs",
+    "fa_run_arms": "animation.uc.life.run.arms",
+    "fa_run_legs": "animation.uc.life.run.legs"
+   },
+   "scripts": {
+    "initialize": [
+     "variable.gliding_speed_value = 1.0;",
+     "v.uc_bn = 1;",
+     "v.uc_bclk = -9;",
+     "v.uc_bpat = 0;",
+     "v.uc_bt = -9;",
+     "v.uc_ms = 0;",
+     "v.uc_m0 = -9;",
+     "v.uc_sw = 0;",
+     "v.uc_ft = -99;",
+     "v.uc_pl = 0;",
+     "variable.is_first_person = 0.0;"
+    ],
+    "pre_animation": [
+     "variable.tcos0 = (math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+     "v.uc_bclk = (q.is_delayed_attacking && !v.uc_bpat) ? q.life_time : v.uc_bclk;",
+     "v.uc_bpat = q.is_delayed_attacking;",
+     "v.uc_bn = (q.life_time - v.uc_bclk > 3 && q.life_time - v.uc_bt > 3) ? 1 : v.uc_bn;"
+    ],
+    "animate": [
+     "look_at_target_default",
+     {
+      "move": "!v.uc_pl"
+     },
+     {
+      "bob": "!v.uc_pl"
+     },
+     "vis_bow",
+     "ctrl"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.uc_mob_skin",
+    "controller.render.uc_npc_kit_ek_ashigaru",
+    "controller.render.uc_npc_ekw",
+    "controller.render.uc_locators"
+   ],
+   "spawn_egg": {
+    "base_color": "#1c1e28",
+    "overlay_color": "#b02020"
+   },
+   "sound_effects": {
+    "uc_wh_sword": "uc.whoosh.sword",
+    "uc_wh_dagger": "uc.whoosh.dagger",
+    "uc_wh_great": "uc.whoosh.great",
+    "uc_wh_stab": "uc.whoosh.stab"
+   }
+  }
+ }
+}

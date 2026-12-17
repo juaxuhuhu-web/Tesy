@@ -1,0 +1,22 @@
+{
+ "format_version": "1.13.0",
+ "minecraft:weighted_random_feature": {
+  "description": {
+   "identifier": "uc:tree_willow_pick0"
+  },
+  "features": [
+   [
+    "uc:tree_willow_1",
+    1
+   ],
+   [
+    "uc:tree_willow_2",
+    1
+   ],
+   [
+    "uc:tree_willow_3",
+    1
+   ]
+  ]
+ }
+}

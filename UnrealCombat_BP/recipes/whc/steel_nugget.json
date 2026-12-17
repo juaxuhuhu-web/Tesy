@@ -1,0 +1,13 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_furnace": {
+		"description": {
+			"identifier": "knights:steel_nugget"
+		},
+		"tags": [
+			"blast_furnace"
+		],
+		"input": "knights:molten_steel",
+		"output": "knights:steel_nugget"
+	}
+}

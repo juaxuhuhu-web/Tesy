@@ -1,0 +1,29 @@
+{
+ "format_version": "1.21.40",
+ "minecraft:item": {
+  "description": {
+   "identifier": "uc:blueprint_kingdom",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": {
+    "textures": {
+     "default": "uc_blueprint_kingdom"
+    }
+   },
+   "minecraft:display_name": {
+    "value": "Blueprint: Kingdom"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:use_modifiers": {
+    "use_duration": 0.1
+   },
+   "minecraft:cooldown": {
+    "category": "uc_blueprint",
+    "duration": 0.5
+   }
+  }
+ }
+}

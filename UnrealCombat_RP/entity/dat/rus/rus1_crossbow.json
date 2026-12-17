@@ -1,0 +1,97 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "dat:rus1_crossbow",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "trained": "textures/entity/rus/rus1/rus_trained",
+    "expert": "textures/entity/rus/rus1/rus_expert",
+    "elite": "textures/entity/rus/rus1/rus_elite",
+    "arrow": "textures/entity/arrow",
+    "helmet": "textures/entity/captain_helmet",
+    "render1": "textures/items/weapon/iron_shortsword"
+   },
+   "geometry": {
+    "default": "geometry.soldier_rus",
+    "arrow": "geometry.arrow_soldier",
+    "helmet": "geometry.captain_helmet",
+    "render1": "geometry.short_weapon_off"
+   },
+   "spawn_egg": {
+    "texture": "dat_rus1_soldier_item",
+    "texture_index": 0
+   },
+   "scripts": {
+    "pre_animation": [
+     "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+     "variable.attack = Math.sin((1.0 - (1.0 - variable.attack_time) * (1.0 - variable.attack_time)) * 180.0) * 57.3;",
+     "variable.attack2 = Math.sin(variable.attack_time * 180.0) * 57.3;",
+     "variable.z_bob = Math.cos(query.life_time * 103.13244) * 2.865 + 2.865;",
+     "variable.x_bob = Math.sin(query.life_time * 76.776372) * 2.865;",
+     "variable.attack_body_rot_y = Math.sin(360*Math.sqrt(variable.attack_time)) * 5.0;"
+    ],
+    "animate": [
+     "lance_controller",
+     "bob",
+     "look_at_target_controller",
+     "riding_controller",
+     {
+      "controller_crossbow_attack": "query.skin_id==10"
+     },
+     {
+      "attack_controller": "query.skin_id==1"
+     }
+    ]
+   },
+   "animations": {
+    "lance_move": "animation.soldier.normal_move",
+    "lance_run": "animation.soldier.sneak_with_move",
+    "lance_idle": "animation.soldier.idle",
+    "lance_controller": "controller.animation.soldier_lance",
+    "attack_controller": "controller.animation.soldier_v2.attack",
+    "sword_attack": "animation.sword.attack",
+    "controller_crossbow_attack": "controller.animation.crossbow.attack",
+    "shoot": "animation.crossbowman.charge",
+    "bob": "animation.humanoid.bob",
+    "look_at_target_controller": "controller.animation.humanoid.look_at_target",
+    "look_at_target_default": "animation.humanoid.look_at_target.default",
+    "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+    "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+    "riding_controller": "controller.animation.humanoid.riding",
+    "riding.arms": "animation.humanoid.riding.arms",
+    "riding.legs": "animation.soldier.idle",
+    "holding": "animation.humanoid.holding.v1.0",
+    "spear_attack": "animation.spear.attack",
+    "zweihander_attack": "animation.heavy_sword.attack_2",
+    "long_handled_ax_attack": "animation.long_handled_ax.attack",
+    "pike_attack": "animation.long_handled_ax.attack",
+    "lance_attack": "animation.lance.attack",
+    "axe_attack": "animation.axe.attack",
+    "flamebladedsword_attack": "animation.heavy_sword.attack_2",
+    "claymore_attack": "animation.heavy_sword.attack_1"
+   },
+   "render_controllers": [
+    {
+     "controller.render.trained": "query.mark_variant==1"
+    },
+    {
+     "controller.render.expert": "query.mark_variant==2"
+    },
+    {
+     "controller.render.elite": "query.mark_variant==3"
+    },
+    {
+     "controller.render.helmet_soldier": "query.variant==2"
+    },
+    "controller.render.arrow_soldier",
+    {
+     "controller.render.render1": "query.skin_id==10"
+    }
+   ],
+   "enable_attachables": true
+  }
+ }
+}

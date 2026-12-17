@@ -1,0 +1,39 @@
+{
+ "format_version": 2,
+ "header": {
+  "name": "UnrealCombat RPG (RP)",
+  "description": "Weapon models, textures and combat animations. By Tryoo.",
+  "uuid": "9ccff5b3-b9b5-4342-8c36-818df899b39c",
+  "version": [
+   2,
+   47,
+   114
+  ],
+  "min_engine_version": [
+   1,
+   21,
+   0
+  ]
+ },
+ "modules": [
+  {
+   "type": "resources",
+   "uuid": "052e36b1-2377-4004-8f86-337f52f37cd0",
+   "version": [
+    2,
+    47,
+    114
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "uuid": "7e1a58c9-1f1c-421f-b0ac-5cc96b0cd106",
+   "version": [
+    2,
+    47,
+    114
+   ]
+  }
+ ]
+}

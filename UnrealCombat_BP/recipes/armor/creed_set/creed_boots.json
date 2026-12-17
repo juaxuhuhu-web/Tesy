@@ -1,0 +1,1 @@
+{"format_version": "1.20.10", "minecraft:recipe_shaped": {"description": {"identifier": "lua_ma:lua_ma_creed_boots"}, "tags": ["uc_armour"], "pattern": ["A A", "B B"], "key": {"A": {"item": "uc:dark_steel_ingot"}, "B": {"item": "minecraft:coal"}}, "unlock": {"context": "AlwaysUnlocked"}, "result": [{"item": "lua_ma:lua_ma_creed_boots"}]}}

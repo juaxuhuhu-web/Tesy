@@ -1,0 +1,1 @@
+structure load "cc_mse25/chests/cobbler/chest1" ~ ~-1 ~

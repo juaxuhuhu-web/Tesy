@@ -1,0 +1,28 @@
+{
+ "format_version": "1.10.0",
+ "animation_controllers": {
+  "controller.animation.fa.player.damage": {
+   "states": {
+    "default": {
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "1": "query.hurt_time"
+      }
+     ]
+    },
+    "1": {
+     "animations": [
+      "fa_hurt"
+     ],
+     "blend_transition": 0.2,
+     "transitions": [
+      {
+       "default": "!query.hurt_time"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

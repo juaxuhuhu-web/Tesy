@@ -1,0 +1,242 @@
+{
+  "format_version": "1.17.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "fc:cairn_wight",
+      "is_summonable": true,
+      "is_spawnable": true,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "minecraft:static": {
+        "minecraft:behavior.nearest_attackable_target": {
+          "priority": 2,
+          "reselect_targets": true,
+          "must_see": true,
+          "entity_types": [
+            {
+              "filters": {
+                "all_of": [
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "undead"
+                  },
+                  {
+                    "any_of": [
+                      {
+                        "test": "is_family",
+                        "operator": "==",
+                        "subject": "other",
+                        "value": "player"
+                      },
+                      {
+                        "test": "is_family",
+                        "operator": "==",
+                        "subject": "other",
+                        "value": "irongolem"
+                      },
+                      {
+                        "test": "is_family",
+                        "operator": "==",
+                        "subject": "other",
+                        "value": "villager"
+                      },
+                      {
+                        "test": "is_family",
+                        "operator": "==",
+                        "subject": "other",
+                        "value": "human"
+                      },
+                      {
+                        "test": "is_family",
+                        "operator": "==",
+                        "subject": "other",
+                        "value": "orc"
+                      },
+                      {
+                        "test": "is_family",
+                        "operator": "==",
+                        "subject": "other",
+                        "value": "enemy_of_undead"
+                      },
+                      {
+                        "test": "is_family",
+                        "operator": "==",
+                        "subject": "other",
+                        "value": "elf"
+                      },
+                      {
+                        "test": "is_family",
+                        "operator": "==",
+                        "subject": "other",
+                        "value": "draconic_knight"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "minecraft:type_family": {
+          "family": [
+            "monster",
+            "undead",
+            "ghost"
+          ]
+        },
+        "minecraft:loot": {
+          "table": "loot_tables/entities/cairn_wight.json"
+        },
+        "minecraft:knockback_resistance": {
+          "value": 1
+        },
+        "minecraft:experience_reward": {
+          "on_death": "query.last_hit_by_player ? 10 : 20"
+        },
+        "minecraft:health": {
+          "value": 30,
+          "max": 30
+        },
+        "minecraft:behavior.move_towards_home_restriction": {
+          "priority": 5
+        },
+        "minecraft:collision_box": {
+          "width": 0.8,
+          "height": 1.8
+        },
+        "minecraft:variant": {
+          "value": 0
+        },
+        "minecraft:physics": {
+          "has_collision": true,
+          "has_gravity": true
+        },
+        "minecraft:behavior.delayed_attack": {
+          "attack_duration": 1.25,
+          "speed_multiplier": 1.2,
+          "reach_multiplier": 1.5,
+          "track_target": true,
+          "require_complete_path": true,
+          "priority": 3,
+          "hit_delay_pct": 0.58,
+          "attack_once": false
+        },
+        "minecraft:movement": {
+          "value": 0.25
+        },
+        "minecraft:navigation.walk": {
+          "avoid_sun": true,
+          "avoid_water": true,
+          "is_amphibious": true,
+          "can_pass_doors": true,
+          "can_open_doors": true
+        },
+        "minecraft:movement.basic": {},
+        "minecraft:can_climb": {},
+        "minecraft:attack": {
+          "damage": 2
+        },
+        "minecraft:behavior.random_stroll": {
+          "priority": 5,
+          "speed_multiplier": 1
+        },
+        "minecraft:behavior.random_look_around": {
+          "priority": 6
+        },
+        "minecraft:behavior.look_at_target": {
+          "priority": 4,
+          "angle_of_view_horizontal": 90,
+          "angle_of_view_vertical": 45,
+          "probability": 1
+        },
+        "minecraft:scale": {
+          "value": 1
+        },
+        "minecraft:jump.static": {}
+      }
+    },
+    "components": {
+      "minecraft:behavior.flee_sun": {
+        "priority": 2,
+        "speed_multiplier": 1.2
+      },
+      "minecraft:home": {
+        "restriction_radius": 18
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "fall",
+            "deals_damage": false
+          },
+          {
+            "cause": "projectile",
+            "damage_modifier": 0.2
+          }
+        ]
+      },
+      "minecraft:is_hidden_when_invisible": {},
+      "minecraft:nameable": {},
+      "minecraft:breathable": {
+        "total_supply": 15,
+        "suffocate_time": 0,
+        "breathes_water": true
+      },
+      "minecraft:follow_range": {
+        "value": 64,
+        "max": 64
+      },
+      "minecraft:behavior.hurt_by_target": {
+        "priority": 1,
+        "entity_types": {
+          "filters": {
+            "test": "is_family",
+            "subject": "other",
+            "operator": "!=",
+            "value": "undead"
+          }
+        }
+      },
+      "minecraft:behavior.random_stroll": {
+        "priority": 6,
+        "speed_multiplier": 1
+      },
+      "minecraft:behavior.look_at_player": {
+        "priority": 7,
+        "look_distance": 8
+      },
+      "minecraft:behavior.random_look_around": {
+        "priority": 8
+      },
+      "minecraft:pushable": {
+        "is_pushable": true,
+        "is_pushable_by_piston": true
+      },
+      "minecraft:conditional_bandwidth_optimization": {}
+    },
+    "events": {
+      "minecraft:entity_spawned": {
+        "add": {
+          "component_groups": [
+            "minecraft:static"
+          ]
+        }
+      },
+      "minecraft:static_event": {
+        "add": {
+          "component_groups": [
+            "minecraft:static"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "minecraft:fly"
+          ]
+        }
+      }
+    }
+  }
+}

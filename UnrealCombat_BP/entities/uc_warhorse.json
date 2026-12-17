@@ -1,0 +1,278 @@
+{
+ "format_version": "1.21.0",
+ "minecraft:entity": {
+  "description": {
+   "identifier": "uc:warhorse",
+   "is_spawnable": true,
+   "is_summonable": true
+  },
+  "component_groups": {
+   "uc:coat0": {
+    "minecraft:variant": {
+     "value": 4
+    }
+   },
+   "uc:coat1": {
+    "minecraft:variant": {
+     "value": 6
+    }
+   },
+   "uc:coat2": {
+    "minecraft:variant": {
+     "value": 5
+    }
+   },
+   "uc:rider": {
+    "minecraft:addrider": {
+     "entity_type": "uc:knight_lancer"
+    }
+   },
+   "uc:keep": {
+    "minecraft:persistent": {}
+   },
+   "uc:free": {
+    "minecraft:behavior.random_stroll": {
+     "priority": 6,
+     "speed_multiplier": 0.7
+    }
+   },
+   "uc:posted": {
+    "minecraft:home": {
+     "restriction_radius": 2,
+     "restriction_type": "random_movement"
+    },
+    "minecraft:behavior.move_towards_home_restriction": {
+     "priority": 3,
+     "speed_multiplier": 1.35
+    },
+    "minecraft:behavior.random_stroll": {
+     "priority": 9,
+     "speed_multiplier": 0.6,
+     "interval": 2000000,
+     "xz_dist": 1,
+     "y_dist": 1
+    }
+   }
+  },
+  "events": {
+   "uc:keep": {
+    "add": {
+     "component_groups": [
+      "uc:keep"
+     ]
+    }
+   },
+   "uc:ridden": {
+    "remove": {
+     "component_groups": [
+      "uc:free",
+      "uc:posted"
+     ]
+    }
+   },
+   "uc:riderless": {
+    "add": {
+     "component_groups": [
+      "uc:free"
+     ]
+    }
+   },
+   "minecraft:entity_spawned": {
+    "sequence": [
+     {
+      "add": {
+       "component_groups": [
+        "uc:rider",
+        "uc:free"
+       ]
+      }
+     },
+     {
+      "randomize": [
+       {
+        "weight": 1,
+        "add": {
+         "component_groups": [
+          "uc:coat0"
+         ]
+        }
+       },
+       {
+        "weight": 1,
+        "add": {
+         "component_groups": [
+          "uc:coat1"
+         ]
+        }
+       },
+       {
+        "weight": 1,
+        "add": {
+         "component_groups": [
+          "uc:coat2"
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "uc:post": {
+    "add": {
+     "component_groups": [
+      "uc:posted"
+     ]
+    }
+   },
+   "uc:stable": {
+    "sequence": [
+     {
+      "add": {
+       "component_groups": [
+        "uc:free",
+        "uc:keep",
+        "uc:posted"
+       ]
+      }
+     },
+     {
+      "randomize": [
+       {
+        "weight": 1,
+        "add": {
+         "component_groups": [
+          "uc:coat0"
+         ]
+        }
+       },
+       {
+        "weight": 1,
+        "add": {
+         "component_groups": [
+          "uc:coat1"
+         ]
+        }
+       },
+       {
+        "weight": 1,
+        "add": {
+         "component_groups": [
+          "uc:coat2"
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "components": {
+   "minecraft:type_family": {
+    "family": [
+     "warhorse",
+     "horse",
+     "mob"
+    ]
+   },
+   "minecraft:health": {
+    "value": 40,
+    "max": 40
+   },
+   "minecraft:collision_box": {
+    "width": 1.4,
+    "height": 1.6
+   },
+   "minecraft:physics": {},
+   "minecraft:pushable": {
+    "is_pushable": true,
+    "is_pushable_by_piston": true
+   },
+   "minecraft:movement": {
+    "value": 0.24
+   },
+   "minecraft:movement.basic": {},
+   "minecraft:jump.static": {},
+   "minecraft:mark_variant": {
+    "value": 0
+   },
+   "minecraft:navigation.walk": {
+    "avoid_water": true,
+    "avoid_damage_blocks": true
+   },
+   "minecraft:is_saddled": {},
+   "minecraft:rideable": {
+    "seat_count": 1,
+    "controlling_seat": 0,
+    "family_types": [
+     "lancer",
+     "player"
+    ],
+    "pull_in_entities": true,
+    "interact_text": "action.interact.mount",
+    "seats": {
+     "position": [
+      0.0,
+      1.1,
+      -0.2
+     ]
+    }
+   },
+   "minecraft:input_ground_controlled": {},
+   "minecraft:horse.jump_strength": {
+    "value": 0.7
+   },
+   "minecraft:can_power_jump": {},
+   "minecraft:behavior.float": {
+    "priority": 0
+   },
+   "minecraft:environment_sensor": {
+    "triggers": [
+     {
+      "filters": {
+       "all_of": [
+        {
+         "test": "rider_count",
+         "operator": ">",
+         "value": 0
+        },
+        {
+         "test": "has_component",
+         "value": "minecraft:behavior.random_stroll"
+        }
+       ]
+      },
+      "event": "uc:ridden"
+     },
+     {
+      "filters": {
+       "all_of": [
+        {
+         "test": "rider_count",
+         "operator": "==",
+         "value": 0
+        },
+        {
+         "test": "has_component",
+         "operator": "!=",
+         "value": "minecraft:behavior.random_stroll"
+        }
+       ]
+      },
+      "event": "uc:riderless"
+     }
+    ]
+   },
+   "minecraft:breathable": {
+    "total_supply": 15,
+    "suffocate_time": 0
+   },
+   "minecraft:nameable": {},
+   "minecraft:despawn": {
+    "despawn_from_distance": {}
+   },
+   "minecraft:loot": {
+    "table": "loot_tables/entities/horse.json"
+   }
+  }
+ }
+}

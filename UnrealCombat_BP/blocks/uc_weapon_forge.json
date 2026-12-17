@@ -1,0 +1,58 @@
+{
+ "format_version": "1.21.60",
+ "minecraft:block": {
+  "description": {
+   "identifier": "uc:weapon_forge",
+   "menu_category": {
+    "category": "equipment"
+   }
+  },
+  "components": {
+   "minecraft:geometry": "geometry.uc_weapon_forge",
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "uc_weapon_forge",
+     "render_method": "alpha_test"
+    }
+   },
+   "minecraft:crafting_table": {
+    "crafting_tags": [
+     "uc_forge"
+    ],
+    "table_name": "Weapon Forge"
+   },
+   "minecraft:collision_box": {
+    "origin": [
+     -8,
+     0,
+     -8
+    ],
+    "size": [
+     16,
+     16,
+     16
+    ]
+   },
+   "minecraft:selection_box": {
+    "origin": [
+     -8,
+     0,
+     -8
+    ],
+    "size": [
+     16,
+     16,
+     16
+    ]
+   },
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 2.5
+   },
+   "minecraft:destructible_by_explosion": {
+    "explosion_resistance": 12
+   },
+   "minecraft:light_dampening": 0,
+   "minecraft:map_color": "#5a3c22"
+  }
+ }
+}

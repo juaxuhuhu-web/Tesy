@@ -1,0 +1,54 @@
+{
+  "format_version": "1.21.132",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "cc_mse25:boats_rules",
+      "places_feature": "cc_mse25:cc/mse25/boats/random_boat"
+    },
+    "conditions": {
+      "placement_pass": "surface_pass",
+      "minecraft:biome_filter": {
+        "all_of": [
+          {
+            "test": "has_biome_tag",
+            "operator": "!=",
+            "value": "desert"
+          },
+          {
+            "test": "has_biome_tag",
+            "operator": "!=",
+            "value": "nether"
+          }
+        ],
+        "any_of": [
+          {
+            "test": "has_biome_tag",
+            "operator": "==",
+            "value": "ocean"
+          },
+          {
+            "test": "has_biome_tag",
+            "operator": "==",
+            "value": "river"
+          }
+        ]
+      }
+    },
+    "distribution": {
+      "iterations": 2,
+      "x": {
+        "distribution": "fixed_grid",
+        "extent": [0, 15]
+      },
+      "z": {
+        "distribution": "fixed_grid",
+        "extent": [0, 15]
+      },
+      "y": 62,
+      "scatter_chance": {
+        "numerator": 1,
+        "denominator": 300
+      }
+    }
+  }
+}

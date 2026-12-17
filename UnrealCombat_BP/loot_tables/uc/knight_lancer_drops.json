@@ -1,0 +1,157 @@
+{
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "item",
+     "name": "minecraft:iron_ingot",
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "item",
+     "name": "minecraft:leather",
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 0,
+        "max": 2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "item",
+     "name": "uc:copper_coin",
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 5
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "conditions": [
+    {
+     "condition": "killed_by_player"
+    },
+    {
+     "condition": "random_chance_with_looting",
+     "chance": 0.012,
+     "looting_multiplier": 0.004
+    }
+   ],
+   "entries": [
+    {
+     "type": "item",
+     "name": "uc:lance",
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.15,
+        "max": 0.45
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "conditions": [
+    {
+     "condition": "killed_by_player"
+    },
+    {
+     "condition": "random_chance_with_looting",
+     "chance": 0.006,
+     "looting_multiplier": 0.0015
+    }
+   ],
+   "entries": [
+    {
+     "type": "item",
+     "name": "uc:templar_helmet",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.15,
+        "max": 0.4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "uc:templar_chestplate",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.15,
+        "max": 0.4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "uc:templar_leggings",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.15,
+        "max": 0.4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "uc:templar_boots",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_damage",
+       "damage": {
+        "min": 0.15,
+        "max": 0.4
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

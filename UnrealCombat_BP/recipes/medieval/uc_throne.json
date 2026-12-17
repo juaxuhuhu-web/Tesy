@@ -1,0 +1,35 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:throne"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   "G G",
+   "GWG",
+   "PPP"
+  ],
+  "key": {
+   "G": {
+    "item": "minecraft:gold_ingot"
+   },
+   "W": {
+    "item": "minecraft:red_wool"
+   },
+   "P": {
+    "tag": "minecraft:planks"
+   }
+  },
+  "unlock": [
+   {
+    "item": "minecraft:gold_ingot"
+   }
+  ],
+  "result": {
+   "item": "uc:throne"
+  }
+ }
+}

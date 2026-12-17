@@ -1,0 +1,28 @@
+{
+ "format_version": "1.8.0",
+ "minecraft:attachable": {
+  "description": {
+   "identifier": "lua_ma:lua_ma_sentinel_helmet",
+   "materials": {
+    "default": "armor",
+    "enchanted": "armor_enchanted"
+   },
+   "textures": {
+    "default": "textures/lua/ma/models/armor/sentinel_set",
+    "enchanted": "textures/misc/enchanted_actor_glint"
+   },
+   "geometry": {
+    "default": "geometry.lua_ma.sentinel_helmet"
+   },
+   "scripts": {
+    "parent_setup": "variable.helmet_layer_visible = 0.0;",
+    "pre_animation": [
+     "v.is_first_person = c.is_first_person;"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.armor"
+   ]
+  }
+ }
+}

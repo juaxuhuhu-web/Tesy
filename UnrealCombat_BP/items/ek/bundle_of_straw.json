@@ -1,0 +1,20 @@
+{
+ "format_version": "1.20.80",
+ "minecraft:item": {
+  "description": {
+   "identifier": "knights:bundle_of_straw",
+   "menu_category": {
+    "category": "nature"
+   }
+  },
+  "components": {
+   "minecraft:display_name": {
+    "value": "Bundle O\u2019 Straw"
+   },
+   "minecraft:icon": "knights_bundle_of_straw",
+   "minecraft:hand_equipped": true,
+   "minecraft:max_stack_size": 16,
+   "minecraft:stacked_by_data": true
+  }
+ }
+}

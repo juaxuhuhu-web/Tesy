@@ -1,0 +1,36 @@
+{
+ "format_version": "1.8.0",
+ "minecraft:spawn_rules": {
+  "description": {
+   "identifier": "uc:knight_archer",
+   "population_control": "monster"
+  },
+  "conditions": [
+   {
+    "minecraft:spawns_on_surface": {},
+    "minecraft:spawns_on_block_filter": [
+     "uc:outpost_cobble"
+    ],
+    "minecraft:brightness_filter": {
+     "min": 0,
+     "max": 15,
+     "adjust_for_weather": false
+    },
+    "minecraft:difficulty_filter": {
+     "min": "easy",
+     "max": "hard"
+    },
+    "minecraft:weight": {
+     "default": 60
+    },
+    "minecraft:herd": {
+     "min_size": 1,
+     "max_size": 2
+    },
+    "minecraft:density_limit": {
+     "surface": 3
+    }
+   }
+  ]
+ }
+}

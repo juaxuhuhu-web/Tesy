@@ -1,0 +1,141 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.soldier_v2.attack": {
+			"initial_state": "default",
+			"states": {
+				"default": {
+					"blend_transition": 0.2,
+					"transitions": [
+						{
+							"sword_attack": "query.is_delayed_attacking&&query.skin_id==1"
+						},
+						{
+							"axe_attack": "query.is_delayed_attacking&&query.skin_id==7"
+						},
+						{
+							"spear_attack": "query.is_delayed_attacking&&query.skin_id==2"
+						},
+						{
+							"pike_attack": "query.is_delayed_attacking&&query.skin_id==3"
+						},
+						{
+							"lance_attack": "query.is_delayed_attacking&&query.skin_id==8"
+						},
+						{
+							"claymore_attack": "query.is_delayed_attacking&&query.skin_id==5"
+						},
+						{
+							"zweihander_attack": "query.is_delayed_attacking&&query.skin_id==6"
+						},
+						{
+							"flamebladedsword_attack": "query.is_delayed_attacking&&query.skin_id==4"
+						},
+						{
+							"long_handled_ax_attack": "query.is_delayed_attacking&&query.skin_id==9"
+						}
+					]
+				},
+				"long_handled_ax_attack": {
+					"animations": [
+						"long_handled_ax_attack"
+					],
+					"blend_transition": 0.3,
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking"
+						}
+					]
+				},
+				"sword_attack": {
+					"animations": [
+						"sword_attack"
+					],
+					"blend_transition": 0.3,
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking"
+						}
+					]
+				},
+				"axe_attack": {
+					"animations": [
+						"axe_attack"
+					],
+					"blend_transition": 0.3,
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking"
+						}
+					]
+				},
+				"spear_attack": {
+					"animations": [
+						"spear_attack"
+					],
+					"blend_transition": 0.3,
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking"
+						}
+					]
+				},
+				"pike_attack": {
+					"animations": [
+						"pike_attack"
+					],
+					"blend_transition": 0.3,
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking"
+						}
+					]
+				},
+				"lance_attack": {
+					"animations": [
+						"lance_attack"
+					],
+					"blend_transition": 0.3,
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking"
+						}
+					]
+				},
+				"claymore_attack": {
+					"animations": [
+						"claymore_attack"
+					],
+					"blend_transition": 0.3,
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking"
+						}
+					]
+				},
+				"zweihander_attack": {
+					"animations": [
+						"zweihander_attack"
+					],
+					"blend_transition": 0.3,
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking"
+						}
+					]
+				},
+				"flamebladedsword_attack": {
+					"animations": [
+						"flamebladedsword_attack"
+					],
+					"blend_transition": 0.3,
+					"transitions": [
+						{
+							"default": "!query.is_delayed_attacking"
+						}
+					]
+				}
+			}
+		}
+	}
+}

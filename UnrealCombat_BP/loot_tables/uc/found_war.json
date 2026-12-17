@@ -1,0 +1,357 @@
+{
+ "pools": [
+  {
+   "rolls": {
+    "min": 3,
+    "max": 6
+   },
+   "entries": [
+    {
+     "type": "item",
+     "name": "minecraft:arrow",
+     "weight": 10,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 4,
+        "max": 12
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:bread",
+     "weight": 8,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:cooked_beef",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:iron_ingot",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:iron_nugget",
+     "weight": 8,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 2,
+        "max": 8
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:leather",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:shield",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:chainmail_helmet",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:chainmail_chestplate",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:iron_sword",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:bow",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:gold_nugget",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 2,
+        "max": 8
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:bone",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:string",
+     "weight": 5,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "minecraft:golden_apple",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "item",
+     "name": "uc:katana",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:dual_blades",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:longsword",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:machete",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:hatchet",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:steel_sword",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:lance",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:nodachi",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:naginata",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:yari",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:kunai",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:rondel",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:tanto",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:longbow",
+     "weight": 1
+    },
+    {
+     "type": "item",
+     "name": "uc:yumi",
+     "weight": 1
+    },
+    {
+     "type": "empty",
+     "weight": 435
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "item",
+     "name": "uc:skill_book",
+     "weight": 1
+    },
+    {
+     "type": "empty",
+     "weight": 24
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "item",
+     "name": "uc:copper_coin",
+     "weight": 6,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 2,
+        "max": 9
+       }
+      }
+     ]
+    },
+    {
+     "type": "item",
+     "name": "uc:silver_coin",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ]
+    },
+    {
+     "type": "empty",
+     "weight": 4
+    }
+   ]
+  }
+ ]
+}

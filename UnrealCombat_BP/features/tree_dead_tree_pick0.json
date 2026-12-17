@@ -1,0 +1,22 @@
+{
+ "format_version": "1.13.0",
+ "minecraft:weighted_random_feature": {
+  "description": {
+   "identifier": "uc:tree_dead_tree_pick0"
+  },
+  "features": [
+   [
+    "uc:tree_dead_tree_1",
+    1
+   ],
+   [
+    "uc:tree_dead_tree_2",
+    1
+   ],
+   [
+    "uc:tree_dead_tree_3",
+    1
+   ]
+  ]
+ }
+}

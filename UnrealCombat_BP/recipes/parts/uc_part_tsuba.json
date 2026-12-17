@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:part_tsuba"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "pattern": [
+   " N ",
+   "NGN",
+   " N "
+  ],
+  "key": {
+   "N": {
+    "item": "minecraft:iron_nugget"
+   },
+   "G": {
+    "item": "minecraft:gold_nugget"
+   }
+  },
+  "unlock": [
+   {
+    "item": "minecraft:iron_nugget"
+   }
+  ],
+  "result": {
+   "item": "uc:part_tsuba",
+   "count": 1
+  }
+ }
+}

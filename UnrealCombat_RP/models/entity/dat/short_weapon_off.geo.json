@@ -1,0 +1,51 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.short_weapon_off",
+				"texture_width": 32,
+				"texture_height": 32,
+				"visible_bounds_width": 6,
+				"visible_bounds_height": 5.5,
+				"visible_bounds_offset": [0, 0.25, 0]
+			},
+			"bones": [
+				{
+					"name": "root",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "waist",
+					"parent": "root",
+					"pivot": [0, 12, 0]
+				},
+				{
+					"name": "body",
+					"parent": "waist",
+					"pivot": [0, 24, 0]
+				},
+				{
+					"name": "short_weapon",
+					"parent": "body",
+					"pivot": [-4, 15, -0.5],
+					"rotation": [89.99999, -75, -77.49999],
+					"cubes": [
+						{
+							"origin": [-9.4, 3, -0.5],
+							"size": [12, 12, 0.02],
+							"uv": {
+								"north": {"uv": [0, 32], "uv_size": [32, -32]},
+								"east": {"uv": [-3.5, 0.5], "uv_size": [0.5, 7.5]},
+								"south": {"uv": [32, 32], "uv_size": [-32, -32]},
+								"west": {"uv": [4.5, 0.5], "uv_size": [0.5, 7.5]},
+								"up": {"uv": [-3, 0], "uv_size": [7.5, 0.5]},
+								"down": {"uv": [4.5, 0.5], "uv_size": [7.5, -0.5]}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

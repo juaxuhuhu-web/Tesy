@@ -1,0 +1,33 @@
+{
+ "format_version": "1.20.10",
+ "minecraft:recipe_shaped": {
+  "description": {
+   "identifier": "uc:carp_timber_frame_right"
+  },
+  "tags": [
+   "uc_carpenter"
+  ],
+  "pattern": [
+   "PPS",
+   "PSP",
+   "SPP"
+  ],
+  "key": {
+   "S": {
+    "item": "minecraft:stick"
+   },
+   "P": {
+    "item": "uc:plaster"
+   }
+  },
+  "unlock": [
+   {
+    "item": "minecraft:stick"
+   }
+  ],
+  "result": {
+   "item": "uc:timber_frame_right",
+   "count": 4
+  }
+ }
+}

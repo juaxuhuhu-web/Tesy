@@ -1,0 +1,256 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.footsoldier.general": {
+			"initial_state": "default",
+			"states": {
+				"default": {
+					"animations": [
+						"footsoldier.general"
+					],
+					"transitions": [
+						{
+							"attack": "query.is_delayed_attacking==1&&query.variant==2"
+						},
+						{
+							"attack0": "query.is_delayed_attacking==1&&query.variant==3"
+						},
+						{
+							"attack1": "query.is_delayed_attacking==1&&query.variant==4"
+						},
+						{
+							"attack2": "query.is_delayed_attacking==1&&query.variant==5"
+						},
+						{
+							"block_random": "query.variant==6"
+						},
+						{
+							"moving": "query.ground_speed>=0.1"
+						},
+						{
+							"running": "query.has_target&&query.ground_speed>=1"
+						}
+					],
+					"blend_transition": 0.5
+				},
+				"attack": {
+					"animations": [
+						"attack"
+					],
+					"transitions": [
+						{
+							"default": "query.all_animations_finished"
+						},
+						{
+							"block_random": "query.variant==6"
+						}
+					],
+					"blend_transition": 0.5
+				},
+				"attack0": {
+					"animations": [
+						"attack_0"
+					],
+					"transitions": [
+						{
+							"default": "query.all_animations_finished"
+						},
+						{
+							"block_random": "query.variant==6"
+						}
+					],
+					"blend_transition": 0.5
+				},
+				"attack1": {
+					"animations": [
+						"attack_1"
+					],
+					"transitions": [
+						{
+							"default": "query.all_animations_finished"
+						},
+						{
+							"block_random": "query.variant==6"
+						}
+					],
+					"blend_transition": 0.5
+				},
+				"attack2": {
+					"animations": [
+						"attack_2"
+					],
+					"transitions": [
+						{
+							"default": "query.all_animations_finished"
+						},
+						{
+							"block_random": "query.variant==6"
+						}
+					],
+					"blend_transition": 0.5
+				},
+				"block_random": {
+					"on_entry": [
+						"v.random = math.round(math.random(0, 2));"
+					],
+					"transitions": [
+						{
+							"block": "query.variant==6&&variable.random==0"
+						},
+						{
+							"block2": "query.variant==6&&variable.random==1"
+						},
+						{
+							"block3": "query.variant==6&&variable.random==2"
+						}
+					]
+				},
+				"block": {
+					"animations": [
+						"block"
+					],
+					"transitions": [
+						{
+							"default": "query.variant!=6"
+						},
+						{
+							"attack": "query.variant!=6&&query.is_delayed_attacking==1&&query.variant==2"
+						},
+						{
+							"attack0": "query.variant!=6&&query.is_delayed_attacking==1&&query.variant==3"
+						},
+						{
+							"attack1": "query.variant!=6&&query.is_delayed_attacking==1&&query.variant==4"
+						},
+						{
+							"attack2": "query.variant!=6&&query.is_delayed_attacking==1&&query.variant==5"
+						},
+						{
+							"moving": "query.variant!=6&&query.ground_speed>=0.1"
+						},
+						{
+							"running": "query.variant!=6&&query.has_target&&query.ground_speed>=1"
+						}
+					],
+					"blend_transition": 0.5
+				},
+				"block2": {
+					"animations": [
+						"block2"
+					],
+					"transitions": [
+						{
+							"default": "query.variant!=6"
+						},
+						{
+							"attack": "query.variant!=6&&query.is_delayed_attacking==1&&query.variant==2"
+						},
+						{
+							"attack0": "query.variant!=6&&query.is_delayed_attacking==1&&query.variant==3"
+						},
+						{
+							"attack1": "query.variant!=6&&query.is_delayed_attacking==1&&query.variant==4"
+						},
+						{
+							"attack2": "query.variant!=6&&query.is_delayed_attacking==1&&query.variant==5"
+						},
+						{
+							"moving": "query.variant!=6&&query.ground_speed>=0.1"
+						},
+						{
+							"running": "query.variant!=6&&query.has_target&&query.ground_speed>=1"
+						}
+					],
+					"blend_transition": 0.5
+				},
+				"block3": {
+					"animations": [
+						"block3"
+					],
+					"transitions": [
+						{
+							"default": "query.variant!=6"
+						},
+						{
+							"attack": "query.variant!=6&&query.is_delayed_attacking==1&&query.variant==2"
+						},
+						{
+							"attack0": "query.variant!=6&&query.is_delayed_attacking==1&&query.variant==3"
+						},
+						{
+							"attack1": "query.variant!=6&&query.is_delayed_attacking==1&&query.variant==4"
+						},
+						{
+							"attack2": "query.variant!=6&&query.is_delayed_attacking==1&&query.variant==5"
+						},
+						{
+							"moving": "query.variant!=6&&query.ground_speed>=0.1"
+						},
+						{
+							"running": "query.variant!=6&&query.has_target&&query.ground_speed>=1"
+						}
+					],
+					"blend_transition": 0.5
+				},
+				"moving": {
+					"animations": [
+						"walking"
+					],
+					"transitions": [
+						{
+							"default": "query.ground_speed<0.1"
+						},
+						{
+							"block_random": "query.variant==6"
+						},
+						{
+							"attack": "query.is_delayed_attacking==1&&query.variant==1"
+						},
+						{
+							"attack0": "query.is_delayed_attacking==1&&query.variant==2"
+						},
+						{
+							"attack1": "query.is_delayed_attacking==1&&query.variant==3"
+						},
+						{
+							"attack2": "query.is_delayed_attacking==1&&query.variant==4"
+						},
+						{
+							"running": "query.has_target&&query.ground_speed>=1"
+						}
+					],
+					"blend_transition": 0.5
+				},
+				"running": {
+					"animations": [
+						"run"
+					],
+					"transitions": [
+						{
+							"default": "!query.has_target&&query.ground_speed<0.1"
+						},
+						{
+							"attack": "query.is_delayed_attacking==1&&query.variant==2"
+						},
+						{
+							"block_random": "query.variant==6"
+						},
+						{
+							"attack0": "query.is_delayed_attacking==1&&query.variant==3"
+						},
+						{
+							"attack1": "query.is_delayed_attacking==1&&query.variant==4"
+						},
+						{
+							"attack2": "query.is_delayed_attacking==1&&query.variant==5"
+						},
+						{
+							"moving": "!query.has_target&&query.ground_speed>=0.1"
+						}
+					],
+					"blend_transition": 0.5
+				}
+			}
+		}
+	}
+}

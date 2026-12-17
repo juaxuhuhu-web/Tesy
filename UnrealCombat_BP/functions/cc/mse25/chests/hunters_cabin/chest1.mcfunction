@@ -1,0 +1,1 @@
+structure load "cc_mse25/chests/hunters_cabin/chest1" ~ ~-1 ~

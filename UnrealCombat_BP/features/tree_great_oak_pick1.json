@@ -1,0 +1,22 @@
+{
+ "format_version": "1.13.0",
+ "minecraft:weighted_random_feature": {
+  "description": {
+   "identifier": "uc:tree_great_oak_pick1"
+  },
+  "features": [
+   [
+    "uc:tree_great_oak_1",
+    1
+   ],
+   [
+    "uc:tree_great_oak_2",
+    1
+   ],
+   [
+    "uc:tree_great_oak_3",
+    1
+   ]
+  ]
+ }
+}

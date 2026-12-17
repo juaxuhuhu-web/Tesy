@@ -1,0 +1,42 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.uc.bow.yumi.pull": {
+			"loop": true,
+			"bones": {
+				"uc_str_t": {
+					"rotation": [
+						"math.atan(v.uc_pull * 4.2 / 13.004749497777084)",
+						0,
+						0
+					],
+					"scale": [
+						1,
+						1,
+						"math.sqrt(169.1235094999333 + math.pow(v.uc_pull * 4.2, 2)) / 13.004749497777084"
+					]
+				},
+				"uc_str_b": {
+					"rotation": [
+						"-math.atan(v.uc_pull * 4.2 / 7.242469738844084)",
+						0,
+						0
+					],
+					"scale": [
+						1,
+						1,
+						"math.sqrt(52.4533679180723 + math.pow(v.uc_pull * 4.2, 2)) / 7.242469738844084"
+					]
+				},
+				"uc_arrow": {
+					"position": [
+						0,
+						"v.uc_pull * 4.2",
+						0
+					],
+					"scale": "query.main_hand_item_use_duration > 0.0 ? 1 : 0"
+				}
+			}
+		}
+	}
+}

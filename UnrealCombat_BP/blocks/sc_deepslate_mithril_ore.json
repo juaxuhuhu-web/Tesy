@@ -1,0 +1,28 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:block": {
+  "description": {
+   "identifier": "sc:deepslate_mithril_ore",
+   "menu_category": {
+    "category": "nature"
+   }
+  },
+  "components": {
+   "minecraft:material_instances": {
+    "*": {
+     "texture": "sc_deepslate_mithril_ore",
+     "render_method": "opaque"
+    }
+   },
+   "minecraft:destructible_by_mining": {
+    "seconds_to_destroy": 6.0
+   },
+   "minecraft:destructible_by_explosion": {
+    "explosion_resistance": 6
+   },
+   "minecraft:display_name": "tile.sc:deepslate_mithril_ore.name",
+   "minecraft:geometry": "minecraft:geometry.full_block",
+   "minecraft:loot": "loot_tables/sc/deepslate_mithril_ore.json"
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "pools": [
+  {
+   "rolls": {
+    "min": 2,
+    "max": 4
+   },
+   "entries": [
+    {
+     "type": "empty",
+     "weight": 1
+    }
+   ]
+  }
+ ]
+}

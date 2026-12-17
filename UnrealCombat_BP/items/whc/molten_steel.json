@@ -1,0 +1,21 @@
+{
+	"format_version": "1.21.80",
+	"minecraft:item": {
+		"description": {
+			"identifier": "knights:molten_steel",
+			"menu_category": {
+				"category": "items"
+			}
+		},
+		"components": {
+			"minecraft:display_name": {
+				"value": "Molten Steel"
+			},
+			"minecraft:icon": "molten_steel",
+			"minecraft:max_stack_size": 18,
+			"minecraft:hand_equipped": true,
+			"minecraft:glint": false,
+			"minecraft:stacked_by_data": true
+		}
+	}
+}

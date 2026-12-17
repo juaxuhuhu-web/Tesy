@@ -1,0 +1,28 @@
+{
+ "format_version": "1.8.0",
+ "minecraft:attachable": {
+  "description": {
+   "identifier": "knights:yakedo_sashimono",
+   "materials": {
+    "default": "armor",
+    "enchanted": "armor_enchanted"
+   },
+   "textures": {
+    "default": "textures/models/armor/yakedo_sashimono_attachable",
+    "enchanted": "textures/misc/enchanted_item_glint"
+   },
+   "geometry": {
+    "default": "geometry.equippable_clan_sashimono"
+   },
+   "scripts": {
+    "parent_setup": "variable.boot_layer_visible = 0.0;",
+    "pre_animation": [
+     "v.is_first_person = c.is_first_person;"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.armor"
+   ]
+  }
+ }
+}

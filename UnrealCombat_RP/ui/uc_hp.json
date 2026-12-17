@@ -1,0 +1,2668 @@
+{
+ "namespace": "uc_hp",
+ "bar": {
+  "type": "panel",
+  "size": [
+   1,
+   1
+  ],
+  "layer": 2,
+  "$armor_off|default": [
+   0,
+   -12
+  ],
+  "bindings": [
+   {
+    "binding_name": "#show_survival_ui",
+    "binding_name_override": "#visible"
+   }
+  ],
+  "controls": [
+   {
+    "hp": {
+     "type": "panel",
+     "size": [
+      81,
+      11
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      0,
+      -2
+     ],
+     "controls": [
+      {
+       "bg": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_bg",
+        "size": [
+         78,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 1
+       }
+      },
+      {
+       "fill_1": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         1.95,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a70\u00a71') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_2": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         3.9,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a70\u00a72') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_3": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         5.85,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a70\u00a73') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_4": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         7.8,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a70\u00a74') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_5": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         9.75,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a70\u00a75') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_6": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         11.7,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a70\u00a76') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_7": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         13.65,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a70\u00a77') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_8": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         15.6,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a70\u00a78') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_9": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         17.55,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a70\u00a79') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_10": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         19.5,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a71\u00a70') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_11": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         21.45,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a71\u00a71') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_12": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         23.4,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a71\u00a72') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_13": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         25.35,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a71\u00a73') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_14": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         27.3,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a71\u00a74') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_15": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         29.25,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a71\u00a75') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_16": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         31.2,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a71\u00a76') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_17": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         33.15,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a71\u00a77') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_18": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         35.1,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a71\u00a78') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_19": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         37.05,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a71\u00a79') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_20": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         39.0,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a72\u00a70') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_21": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         40.95,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a72\u00a71') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_22": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         42.9,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a72\u00a72') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_23": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         44.85,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a72\u00a73') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_24": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         46.8,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a72\u00a74') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_25": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         48.75,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a72\u00a75') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_26": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         50.7,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a72\u00a76') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_27": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         52.65,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a72\u00a77') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_28": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         54.6,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a72\u00a78') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_29": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         56.55,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a72\u00a79') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_30": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         58.5,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a73\u00a70') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_31": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         60.45,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a73\u00a71') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_32": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         62.4,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a73\u00a72') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_33": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         64.35,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a73\u00a73') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_34": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         66.3,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a73\u00a74') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_35": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         68.25,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a73\u00a75') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_36": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         70.2,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a73\u00a76') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_37": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         72.15,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a73\u00a77') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_38": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         74.1,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a73\u00a78') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_39": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         76.05,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a73\u00a79') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "fill_40": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_fill",
+        "size": [
+         78.0,
+         8
+        ],
+        "offset": [
+         1.5,
+         1.5
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7p\u00a74\u00a70') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ],
+        "controls": [
+         {
+          "edge": {
+           "type": "image",
+           "texture": "textures/ui/uc_hp_edge",
+           "size": [
+            0.5,
+            8
+           ],
+           "offset": [
+            0,
+            0
+           ],
+           "keep_ratio": false,
+           "anchor_from": "top_right",
+           "anchor_to": "top_right",
+           "layer": 3
+          }
+         }
+        ]
+       }
+      },
+      {
+       "frame": {
+        "type": "image",
+        "texture": "textures/ui/uc_hp_frame",
+        "size": [
+         81,
+         11
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 4
+       }
+      },
+      {
+       "txt": {
+        "type": "label",
+        "text": "#text",
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "shadow": true,
+        "font_scale_factor": 1.0,
+        "layer": 6,
+        "anchor_from": "center",
+        "anchor_to": "center",
+        "offset": [
+         0.5,
+         1
+        ],
+        "bindings": [
+         {
+          "binding_name": "#hud_subtitle_text_string",
+          "binding_name_override": "#text",
+          "binding_type": "global"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "armor": {
+     "type": "panel",
+     "size": [
+      81,
+      9
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": "$armor_off",
+     "controls": [
+      {
+       "lv_1": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_1",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a70\u00a71') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "lv_2": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_2",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a70\u00a72') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "lv_3": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_3",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a70\u00a73') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "lv_4": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_4",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a70\u00a74') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "lv_5": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_5",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a70\u00a75') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "lv_6": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_6",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a70\u00a76') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "lv_7": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_7",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a70\u00a77') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "lv_8": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_8",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a70\u00a78') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "lv_9": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_9",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a70\u00a79') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "lv_10": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_10",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a71\u00a70') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "lv_11": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_11",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a71\u00a71') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "lv_12": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_12",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a71\u00a72') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "lv_13": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_13",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a71\u00a73') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "lv_14": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_14",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a71\u00a74') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "lv_15": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_15",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a71\u00a75') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "lv_16": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_16",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a71\u00a76') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "lv_17": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_17",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a71\u00a77') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "lv_18": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_18",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a71\u00a78') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "lv_19": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_19",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a71\u00a79') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "lv_20": {
+        "type": "image",
+        "texture": "textures/ui/uc_armor_20",
+        "size": [
+         81,
+         9
+        ],
+        "offset": [
+         0,
+         0
+        ],
+        "keep_ratio": false,
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "layer": 2,
+        "bindings": [
+         {
+          "binding_name": "#hud_title_text_string",
+          "binding_type": "global"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a72\u00a70') = #hud_title_text_string))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ],
+     "bindings": [
+      {
+       "binding_name": "#hud_title_text_string",
+       "binding_type": "global"
+      },
+      {
+       "binding_type": "view",
+       "source_property_name": "(not ((#hud_title_text_string - '\u00a7v\u00a7') = #hud_title_text_string))",
+       "target_property_name": "#visible"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
