@@ -1,0 +1,45 @@
+name: Build Tryoo Client APK
+
+on:
+  push:
+    branches: [tryoo-client]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: Build the APK
+        run: gradle :app:assembleDebug --no-daemon --stacktrace
+
+      - name: Name the APK
+        run: cp app/build/outputs/apk/debug/app-debug.apk TryooClient.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TryooClient
+          path: TryooClient.apk
+
+      # a download link you can open on your phone: Releases > tryoo-client-latest
+      - name: Publish the APK
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: tryoo-client-latest
+          name: Tryoo Client (latest build)
+          prerelease: true
+          files: TryooClient.apk
+          body: "Latest Tryoo Client build from the tryoo-client branch (commit ${{ github.sha }})."
