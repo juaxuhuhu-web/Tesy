@@ -6,6 +6,14 @@ import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
 import android.app.Service
+import android.app.AppOpsManager
+import android.app.usage.UsageEvents
+import android.app.usage.UsageStatsManager
+import android.content.ClipData
+import android.content.ClipboardManager
+import android.graphics.BitmapFactory
+import android.graphics.drawable.BitmapDrawable
+import android.widget.ImageView
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ServiceInfo
@@ -46,11 +54,13 @@ class OverlayService : Service() {
     private lateinit var wm: WindowManager
     private val main = Handler(Looper.getMainLooper())
     private var link: GameLink? = null
-    private var bubble: TextView? = null
+    private var bubble: ImageView? = null
     private var menu: View? = null
     private var menuStatus: TextView? = null
-    private val buttonViews = mutableMapOf<String, TextView>()
+    private val buttonViews = mutableMapOf<String, ImageView>()
     private var moveMode = false
+    private var shown = true            // false while another app than Minecraft is on screen
+    private var lastPkg: String? = null
 
     override fun onBind(intent: Intent?): IBinder? = null
 
@@ -66,6 +76,41 @@ class OverlayService : Service() {
         }
         addBubble()
         addButtons()
+        main.post(watch)
+    }
+
+    // ------------------------------------------------------------------ only over Minecraft
+    /** every 0.7 s: is Minecraft the app on screen? (needs "Usage access"; without it the buttons always show) */
+    private val watch = object : Runnable {
+        override fun run() {
+            if (!running) return
+            if (hasUsageAccess(this@OverlayService)) {
+                val p = foregroundApp()
+                if (p != null) lastPkg = p
+                setShown(lastPkg == null || lastPkg == Buttons.MINECRAFT)
+            } else setShown(true)
+            main.postDelayed(this, 700)
+        }
+    }
+
+    private fun foregroundApp(): String? {
+        val um = getSystemService(USAGE_STATS_SERVICE) as UsageStatsManager
+        val now = System.currentTimeMillis()
+        val ev = um.queryEvents(now - 15_000, now); val e = UsageEvents.Event(); var last: String? = null
+        @Suppress("DEPRECATION")
+        while (ev.hasNextEvent()) { ev.getNextEvent(e); if (e.eventType == UsageEvents.Event.MOVE_TO_FOREGROUND) last = e.packageName }
+        return last
+    }
+
+    private fun setShown(on: Boolean) {
+        if (on == shown) return
+        shown = on
+        if (on) { addBubble(); addButtons() }
+        else {
+            menu?.let { try { wm.removeView(it) } catch (_: Exception) {} }; menu = null; menuStatus = null
+            bubble?.let { try { wm.removeView(it) } catch (_: Exception) {} }; bubble = null
+            buttonViews.values.forEach { try { wm.removeView(it) } catch (_: Exception) {} }; buttonViews.clear()
+        }
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
@@ -101,6 +146,14 @@ class OverlayService : Service() {
     }
 
     // ------------------------------------------------------------------ helpers
+    /** the pixel-art pictures, kept sharp (no smoothing) */
+    private fun pixel(res: Int) = BitmapDrawable(resources, BitmapFactory.decodeResource(resources, res, BitmapFactory.Options().apply { inScaled = false }))
+        .apply { isFilterBitmap = false; setAntiAlias(false) }
+
+    private fun copyConnect() {
+        (getSystemService(CLIPBOARD_SERVICE) as ClipboardManager).setPrimaryClip(ClipData.newPlainText("connect", Buttons.CONNECT))
+        Toast.makeText(this, "Copied: ${Buttons.CONNECT} - paste it in Minecraft chat", Toast.LENGTH_LONG).show()
+    }
     private fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
 
     private fun params(w: Int, h: Int, x: Int, y: Int) = WindowManager.LayoutParams(
@@ -142,18 +195,16 @@ class OverlayService : Service() {
 
     // ------------------------------------------------------------------ the "T" bubble and its menu
     private fun addBubble() {
-        val b = TextView(this).apply {
-            text = "T"; setTextColor(Color.WHITE); textSize = 20f; typeface = Typeface.DEFAULT_BOLD; gravity = Gravity.CENTER
-            background = circle(0xCCB71C1C.toInt())
-        }
-        val lp = params(dp(48), dp(48), dp(8), dp(120))
+        if (!shown || bubble != null) return
+        val b = ImageView(this).apply { scaleType = ImageView.ScaleType.FIT_XY }
+        val lp = params(dp(44), dp(44), dp(8), dp(120))
         draggable(b, lp, { true }, { toggleMenu() }, { _, _ -> })
         wm.addView(b, lp); bubble = b
         refreshStatus()
     }
 
     private fun refreshStatus() {
-        bubble?.background = circle(if (connected) 0xCC2E7D32.toInt() else 0xCCB71C1C.toInt())
+        bubble?.setImageDrawable(pixel(if (connected) R.drawable.bubble_on else R.drawable.bubble_off))
         menuStatus?.text = if (connected) "Minecraft: connected" else "Minecraft: not connected\nIn your world (cheats on) type:\n/connect 127.0.0.1:${Buttons.PORT}"
         menuStatus?.setTextColor(if (connected) 0xFF81C784.toInt() else 0xFFEF9A9A.toInt())
     }
@@ -191,6 +242,7 @@ class OverlayService : Service() {
             })
         })
         val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; setPadding(0, dp(6), 0, 0) }
+        box.addView(Button(this).apply { text = "Copy connect command"; setOnClickListener { copyConnect() } })
         row.addView(Button(this).apply { text = "Close"; setOnClickListener { toggleMenu() } })
         row.addView(Button(this).apply { text = "Stop client"; setOnClickListener { stopSelf() } })
         box.addView(row)
@@ -202,6 +254,7 @@ class OverlayService : Service() {
     private fun addButtons() {
         buttonViews.values.forEach { try { wm.removeView(it) } catch (_: Exception) {} }
         buttonViews.clear()
+        if (!shown) return
         val size = dp(Buttons.size(this))
         val dm = resources.displayMetrics
         var i = 0
@@ -209,17 +262,16 @@ class OverlayService : Service() {
             if (!Buttons.isOn(this, gb.id)) { i++; continue }
             var x = Buttons.x(this, gb.id); var y = Buttons.y(this, gb.id)
             if (x < 0 || y < 0) { x = dm.widthPixels - size - dp(24) - i * (size + dp(10)); y = dm.heightPixels / 2 - size / 2 }
-            val v = TextView(this).apply {
-                text = gb.label; setTextColor(Color.WHITE); textSize = if (gb.label.length > 4) 10f else 13f
-                typeface = Typeface.DEFAULT_BOLD; gravity = Gravity.CENTER
-                background = circle(gb.color, if (moveMode) Color.YELLOW else Color.WHITE)
+            val v = ImageView(this).apply {
+                scaleType = ImageView.ScaleType.FIT_XY; setImageDrawable(pixel(gb.icon)); contentDescription = gb.label
+                if (moveMode) { setPadding(dp(3), dp(3), dp(3), dp(3)); background = GradientDrawable().apply { setColor(0x55FFEB3B); setStroke(dp(2), Color.YELLOW) } }
             }
             val lp = params(size, size, x, y)
             draggable(v, lp, { moveMode }, {
                 if (moveMode) return@draggable
                 buzz()
                 val ok = link?.runCommand(gb.command) ?: false
-                if (!ok) Toast.makeText(this, "Minecraft isn't connected. In your world type /connect 127.0.0.1:${Buttons.PORT}", Toast.LENGTH_SHORT).show()
+                if (!ok) copyConnect()
                 v.alpha = 0.5f; main.postDelayed({ v.alpha = 1f }, 120)
             }, { nx, ny -> Buttons.setPos(this, gb.id, nx, ny) })
             wm.addView(v, lp); buttonViews[gb.id] = v
