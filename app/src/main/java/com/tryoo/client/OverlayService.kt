@@ -6,9 +6,6 @@ import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
 import android.app.Service
-import android.app.AppOpsManager
-import android.app.usage.UsageEvents
-import android.app.usage.UsageStatsManager
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.graphics.BitmapFactory
@@ -59,8 +56,6 @@ class OverlayService : Service() {
     private var menuStatus: TextView? = null
     private val buttonViews = mutableMapOf<String, ImageView>()
     private var moveMode = false
-    private var shown = true            // false while another app than Minecraft is on screen
-    private var lastPkg: String? = null
 
     override fun onBind(intent: Intent?): IBinder? = null
 
@@ -76,41 +71,6 @@ class OverlayService : Service() {
         }
         addBubble()
         addButtons()
-        main.post(watch)
-    }
-
-    // ------------------------------------------------------------------ only over Minecraft
-    /** every 0.7 s: is Minecraft the app on screen? (needs "Usage access"; without it the buttons always show) */
-    private val watch = object : Runnable {
-        override fun run() {
-            if (!running) return
-            if (hasUsageAccess(this@OverlayService)) {
-                val p = foregroundApp()
-                if (p != null) lastPkg = p
-                setShown(lastPkg == null || lastPkg == Buttons.MINECRAFT)
-            } else setShown(true)
-            main.postDelayed(this, 700)
-        }
-    }
-
-    private fun foregroundApp(): String? {
-        val um = getSystemService(USAGE_STATS_SERVICE) as UsageStatsManager
-        val now = System.currentTimeMillis()
-        val ev = um.queryEvents(now - 15_000, now); val e = UsageEvents.Event(); var last: String? = null
-        @Suppress("DEPRECATION")
-        while (ev.hasNextEvent()) { ev.getNextEvent(e); if (e.eventType == UsageEvents.Event.MOVE_TO_FOREGROUND) last = e.packageName }
-        return last
-    }
-
-    private fun setShown(on: Boolean) {
-        if (on == shown) return
-        shown = on
-        if (on) { addBubble(); addButtons() }
-        else {
-            menu?.let { try { wm.removeView(it) } catch (_: Exception) {} }; menu = null; menuStatus = null
-            bubble?.let { try { wm.removeView(it) } catch (_: Exception) {} }; bubble = null
-            buttonViews.values.forEach { try { wm.removeView(it) } catch (_: Exception) {} }; buttonViews.clear()
-        }
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
@@ -195,7 +155,7 @@ class OverlayService : Service() {
 
     // ------------------------------------------------------------------ the "T" bubble and its menu
     private fun addBubble() {
-        if (!shown || bubble != null) return
+        if (bubble != null) return
         val b = ImageView(this).apply { scaleType = ImageView.ScaleType.FIT_XY }
         val lp = params(dp(44), dp(44), dp(8), dp(120))
         draggable(b, lp, { true }, { toggleMenu() }, { _, _ -> })
@@ -254,7 +214,6 @@ class OverlayService : Service() {
     private fun addButtons() {
         buttonViews.values.forEach { try { wm.removeView(it) } catch (_: Exception) {} }
         buttonViews.clear()
-        if (!shown) return
         val size = dp(Buttons.size(this))
         val dm = resources.displayMetrics
         var i = 0

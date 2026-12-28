@@ -28,17 +28,3 @@ object Buttons {
     fun size(c: Context) = prefs(c).getInt("size_dp", 64)
     fun setSize(c: Context, dp: Int) = prefs(c).edit().putInt("size_dp", dp).apply()
 }
-
-/** "Usage access" granted? (lets the app see that Minecraft is on screen) */
-fun hasUsageAccess(c: Context): Boolean {
-    val ao = c.getSystemService(Context.APP_OPS_SERVICE) as android.app.AppOpsManager
-    val uid = android.os.Process.myUid()
-    val mode = if (android.os.Build.VERSION.SDK_INT >= 29) {
-        ao.unsafeCheckOpNoThrow(android.app.AppOpsManager.OPSTR_GET_USAGE_STATS, uid, c.packageName)
-    } else {
-        @Suppress("DEPRECATION")
-        val m = ao.checkOpNoThrow(android.app.AppOpsManager.OPSTR_GET_USAGE_STATS, uid, c.packageName)
-        m
-    }
-    return mode == android.app.AppOpsManager.MODE_ALLOWED
-}
