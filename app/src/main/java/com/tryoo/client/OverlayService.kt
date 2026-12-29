@@ -91,7 +91,7 @@ class OverlayService : Service() {
     private var tbSizeTxt: TextView? = null
     private var tbAlphaTxt: TextView? = null
     private var lastHint = 0L
-    // once linked, the buttons show only while a gun is in your hand (the addon answers "wc:btn held" every 0.3 s)
+    // once linked, the buttons show only while a gun is in your hand (the addon answers "wc:btn held" every 0.12 s)
     @Volatile private var gunHeld = false
     private var lastReply = 0L
     private val poll = object : Runnable {
@@ -103,7 +103,7 @@ class OverlayService : Service() {
                 l.ask("wc:btn held") { msg -> main.post { lastReply = SystemClock.uptimeMillis(); setGun(msg.contains("wc:gun") || !msg.contains("wc:none")) } }
             }
             if (!connected || SystemClock.uptimeMillis() - lastReply > 2000) setGun(false)   // not linked / no answer: hidden
-            main.postDelayed(this, 300)
+            main.postDelayed(this, 120)          // (1.8) faster: the buttons come up almost as soon as a gun is in your hand
         }
     }
     private fun setGun(g: Boolean) { if (g != gunHeld) { gunHeld = g; applyVisibility() } }
