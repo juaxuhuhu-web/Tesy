@@ -2,17 +2,26 @@ package com.tryoo.client
 
 import android.content.Context
 
-/** The game buttons. Each one runs one command in Minecraft. Add more here (Wolf Corporation's /wc:btn takes aim, reload, inspect). */
-data class GameButton(val id: String, val label: String, val command: String, val icon: Int)
+/**
+ * The game buttons. Pictures: TaCZ Bedrock's touch-button sprites (normal + pressed), from the TaCZ Bedrock Android
+ * LeviLauncher pack (GPL-3.0, see NOTICE). [down] is sent to Minecraft when you press, [up] (if any) when you let go.
+ */
+data class GameButton(
+    val id: String, val label: String, val about: String,
+    val down: String, val up: String?, val icon: Int, val iconPressed: Int
+)
 
 object Buttons {
     const val PORT = 19131
     const val MINECRAFT = "com.mojang.minecraftpe"
     const val CONNECT = "/connect 127.0.0.1:$PORT"
+
     val all = listOf(
-        GameButton("aim", "AIM", "wc:btn aim", R.drawable.btn_aim),
-        GameButton("reload", "RELOAD", "wc:btn reload", R.drawable.btn_reload),
-        GameButton("inspect", "INSPECT", "wc:btn inspect", R.drawable.btn_inspect),
+        GameButton("aim", "AIM", "Tap: aim in / out (like crouching)", "wc:btn aim", null, R.drawable.tb_aim, R.drawable.tb_aim_p),
+        GameButton("fire", "FIRE", "Hold: shoot (automatic guns keep firing)", "wc:btn fire", "wc:btn fire_up", R.drawable.tb_fire, R.drawable.tb_fire_p),
+        GameButton("reload", "RELOAD", "Tap: reload", "wc:btn reload", null, R.drawable.tb_reload, R.drawable.tb_reload_p),
+        GameButton("inspect", "INSPECT", "Tap: inspect the gun", "wc:btn inspect", null, R.drawable.tb_inspect, R.drawable.tb_inspect_p),
+        GameButton("refit", "ATTACHMENTS", "Tap: open the attachment screen", "wc:btn refit", null, R.drawable.tb_attachments, R.drawable.tb_attachments_p),
     )
 
     private fun prefs(c: Context) = c.getSharedPreferences("tryoo", Context.MODE_PRIVATE)
@@ -20,11 +29,17 @@ object Buttons {
     fun isOn(c: Context, id: String) = prefs(c).getBoolean("on_$id", true)
     fun setOn(c: Context, id: String, on: Boolean) = prefs(c).edit().putBoolean("on_$id", on).apply()
 
-    /** saved position (pixels from the top-left); -1 = not placed yet */
-    fun x(c: Context, id: String) = prefs(c).getInt("x_$id", -1)
-    fun y(c: Context, id: String) = prefs(c).getInt("y_$id", -1)
-    fun setPos(c: Context, id: String, x: Int, y: Int) = prefs(c).edit().putInt("x_$id", x).putInt("y_$id", y).apply()
+    /** one button's saved look: position in pixels from the top-left (-1 = not placed yet), size in dp, opacity 20..100 % */
+    data class Look(var x: Int, var y: Int, var sizeDp: Int, var alpha: Int)
 
-    fun size(c: Context) = prefs(c).getInt("size_dp", 64)
-    fun setSize(c: Context, dp: Int) = prefs(c).edit().putInt("size_dp", dp).apply()
+    fun look(c: Context, id: String): Look {
+        val p = prefs(c)
+        return Look(p.getInt("x_$id", -1), p.getInt("y_$id", -1), p.getInt("size_$id", p.getInt("size_dp", 64)), p.getInt("alpha_$id", 100))
+    }
+
+    fun saveLook(c: Context, id: String, l: Look) =
+        prefs(c).edit().putInt("x_$id", l.x).putInt("y_$id", l.y).putInt("size_$id", l.sizeDp).putInt("alpha_$id", l.alpha).apply()
+
+    fun resetLook(c: Context, id: String) =
+        prefs(c).edit().remove("x_$id").remove("y_$id").remove("size_$id").remove("alpha_$id").apply()
 }

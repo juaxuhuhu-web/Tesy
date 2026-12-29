@@ -24,6 +24,7 @@ class GameLink(port: Int, private val onChange: (Boolean) -> Unit) :
     init {
         isReuseAddr = true
         connectionLostTimeout = 0          // Minecraft doesn't answer pings
+        isTcpNoDelay = true                // each button press goes out at once (no waiting to bundle small packets)
     }
 
     override fun onOpen(conn: WebSocket, handshake: ClientHandshake) {

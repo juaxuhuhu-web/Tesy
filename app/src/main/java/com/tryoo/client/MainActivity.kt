@@ -27,7 +27,7 @@ class MainActivity : Activity() {
             text = t; textSize = size; setTextColor(color); if (bold) typeface = Typeface.DEFAULT_BOLD; setPadding(0, px(6), 0, px(6))
         }
         box.addView(text("Tryoo Client", 26f, true))
-        box.addView(text("Floating game buttons for Minecraft Bedrock (Wolf Corporation: AIM, RELOAD, INSPECT).", 14f, color = 0xFFBDBDBD.toInt()))
+        box.addView(text("Floating game buttons for Minecraft Bedrock (Wolf Corporation: AIM, FIRE, RELOAD, INSPECT, ATTACHMENTS).", 14f, color = 0xFFBDBDBD.toInt()))
         state = text("", 14f).also { box.addView(it) }
 
         box.addView(Button(this).apply {
@@ -49,10 +49,10 @@ class MainActivity : Activity() {
         box.addView(text(
             "• Settings > General: turn OFF \"Require Encrypted Websockets\" (one time).\n" +
             "• Your world needs cheats ON (Minecraft only allows /connect with cheats).\n" +
-            "• In the world, open chat and type (or tap the \"T\" > Copy connect command, then paste):\n    ${Buttons.CONNECT}\n  once each time you join. The \"T\" turns green when it's connected.\n" +
+            "• In the world, open chat and type (or tap the \"T\" > LINK to copy it, then paste):\n    ${Buttons.CONNECT}\n  once each time you join. The \"T\" turns green when it's connected.\n" +
             "  Minecraft only lets a player start this link by typing it: a script, command block or another app can't.\n" +
-            "• Tap the \"T\" bubble to choose buttons, move them, or change their size.\n" +
-            "• The world needs the Wolf Corporation addon v1.4.55 or newer (it has the /wc:btn command).", 14f, color = 0xFFE0E0E0.toInt()))
+            "• Tap the \"T\" bubble: ABOUT, BUTTONS (turn each on/off), EDIT (move, resize, fade, then SAVE).\n" +
+            "• The world needs the Wolf Corporation addon v1.4.58 or newer.", 14f, color = 0xFFE0E0E0.toInt()))
         box.addView(text("On Xiaomi / Redmi: also allow \"Display pop-up windows while running in background\" for Tryoo Client in its app settings, or the buttons may not show over the game.", 13f, color = 0xFFFFCC80.toInt()))
 
         setContentView(ScrollView(this).apply { addView(box) })
@@ -76,6 +76,8 @@ class MainActivity : Activity() {
         if (Build.VERSION.SDK_INT >= 26) startForegroundService(svc) else startService(svc)
         val mc = packageManager.getLaunchIntentForPackage(Buttons.MINECRAFT)
         if (mc == null) { Toast.makeText(this, "Minecraft isn't installed", Toast.LENGTH_LONG).show(); refresh(); return }
-        startActivity(mc.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+        // opened the same way the home screen opens it, and Tryoo Client steps out of the way
+        startActivity(mc.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_RESET_TASK_IF_NEEDED))
+        finish()
     }
 }
