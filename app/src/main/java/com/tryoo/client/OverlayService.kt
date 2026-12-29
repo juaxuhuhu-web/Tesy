@@ -92,16 +92,17 @@ class OverlayService : Service() {
     private var tbAlphaTxt: TextView? = null
     private var lastHint = 0L
     // once linked, the buttons show only while a gun is in your hand (the addon answers "wc:btn held" every 0.3 s)
-    @Volatile private var gunHeld = true
+    @Volatile private var gunHeld = false
     private var lastReply = 0L
     private val poll = object : Runnable {
         override fun run() {
             if (!running) return
             val l = link
             if (l != null && connected) {
-                l.ask("wc:btn held") { msg -> main.post { lastReply = SystemClock.uptimeMillis(); setGun(!msg.contains("wc:none")) } }
+                // "wc:gun" / "wc:none" from Wolf Corporation; a reply without either (an older addon) shows them
+                l.ask("wc:btn held") { msg -> main.post { lastReply = SystemClock.uptimeMillis(); setGun(msg.contains("wc:gun") || !msg.contains("wc:none")) } }
             }
-            if (SystemClock.uptimeMillis() - lastReply > 2000) setGun(true)      // no answer: show them
+            if (!connected || SystemClock.uptimeMillis() - lastReply > 2000) setGun(false)   // not linked / no answer: hidden
             main.postDelayed(this, 300)
         }
     }
@@ -109,9 +110,11 @@ class OverlayService : Service() {
 
     /** hidden buttons let every touch through to Minecraft */
     private fun applyVisibility() {
-        val show = editing || gunHeld || !connected
+        // hidden until Tryoo Client is linked AND a gun is in your hand (Q is always there)
         buttonViews.forEach { (id, v) ->
             val lp = buttonParams[id] ?: return@forEach
+            val always = Buttons.all.firstOrNull { it.id == id }?.always == true
+            val show = editing || always || (connected && gunHeld)
             val f = if (show) lp.flags and WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE.inv() else lp.flags or WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE
             v.visibility = if (show) View.VISIBLE else View.INVISIBLE
             if (f != lp.flags) { lp.flags = f; try { wm.updateViewLayout(v, lp) } catch (_: Exception) {} }
@@ -282,7 +285,7 @@ class OverlayService : Service() {
             orientation = LinearLayout.VERTICAL; setPadding(dp(10), dp(10), dp(10), dp(10)); background = neon(BG2, DIM, 6)
         }
         left.addView(tv("TRYOO", 18f, CYAN, true))
-        left.addView(tv("// CLIENT v1.4", 10f, SUB))
+        left.addView(tv("// CLIENT v1.5", 10f, SUB))
         left.addView(View(this).apply { setBackgroundColor(DIM) }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(1)).apply { topMargin = dp(8); bottomMargin = dp(8) })
         val tabs = listOf("01  ABOUT", "02  BUTTONS", "03  EDIT")
         tabs.forEachIndexed { i, t ->
@@ -331,12 +334,13 @@ class OverlayService : Service() {
                 box.addView(tv(
                     "Tryoo Client puts Wolf Corporation's gun buttons on top of Minecraft Bedrock, with TaCZ's own touch-button pictures.\n\n" +
                     "• AIM - aim in / out\n• FIRE - hold to shoot\n• RELOAD - reload\n• INSPECT - inspect the gun\n• ATTACHMENTS - the attachment screen\n" +
-                    "• FIRE MODE - auto / semi / burst\n• MELEE - hit with the gun\n• PRONE - lie down / get up\n\n" +
-                    "While linked, Minecraft's own buttons work as normal (crouch, use and attack don't aim, shoot or reload), and these buttons show only while you hold a gun.\n\n" +
+                    "• FIRE MODE - auto / semi / burst\n• MELEE - hit with the gun\n• PRONE - lie down / get up\n• Q DROP - drop one of what's in your hand\n\n" +
+                    "The gun buttons stay hidden until Tryoo Client is linked and a gun is in your hand. Q is always on screen.\n" +
+                    "While linked, Minecraft's own buttons work as normal (crouch, use and attack don't aim, shoot or reload).\n\n" +
                     "How it links: in your world (cheats on, Settings > General > Require Encrypted Websockets OFF), type\n" +
                     "${Buttons.CONNECT}\nonce each time you join. Tap LINK on the left to copy it. The T bubble turns green when it's linked.\n\n" +
                     "BUTTONS: turn each button on or off.\nEDIT: move, resize and fade each button, then SAVE.\n\n" +
-                    "Needs Wolf Corporation v1.4.59 or newer in the world.\n\n" +
+                    "Needs Wolf Corporation v1.4.60 or newer in the world.\n\n" +
                     "Button pictures: TaCZ Bedrock (GPL-3.0).", 12f, TXT).apply { setPadding(0, dp(6), 0, 0) })
                 scroll.addView(box)
             }

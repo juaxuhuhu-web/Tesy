@@ -8,7 +8,9 @@ import android.content.Context
  */
 data class GameButton(
     val id: String, val label: String, val about: String,
-    val down: String, val up: String?, val icon: Int, val iconPressed: Int
+    val down: String, val up: String?, val icon: Int, val iconPressed: Int,
+    /** shown all the time (not only while a gun is in your hand) */
+    val always: Boolean = false
 )
 
 object Buttons {
@@ -25,6 +27,7 @@ object Buttons {
         GameButton("mode", "FIRE MODE", "Tap: next fire mode (auto / semi / burst)", "wc:btn mode", null, R.drawable.tb_switch, R.drawable.tb_switch_p),
         GameButton("melee", "MELEE", "Tap: hit with the gun (rifles, TaCZ's melee)", "wc:btn melee", null, R.drawable.tb_melee, R.drawable.tb_melee_p),
         GameButton("prone", "PRONE", "Tap: lie down / get up", "wc:btn prone", null, R.drawable.tb_prone, R.drawable.tb_prone_p),
+        GameButton("drop", "Q DROP", "Tap: drop one of what's in your hand (always on screen)", "wc:btn drop", null, R.drawable.tb_drop, R.drawable.tb_drop_p, always = true),
     )
 
     private fun prefs(c: Context) = c.getSharedPreferences("tryoo", Context.MODE_PRIVATE)
