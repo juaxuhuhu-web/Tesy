@@ -22,6 +22,9 @@ object Buttons {
         GameButton("reload", "RELOAD", "Tap: reload", "wc:btn reload", null, R.drawable.tb_reload, R.drawable.tb_reload_p),
         GameButton("inspect", "INSPECT", "Tap: inspect the gun", "wc:btn inspect", null, R.drawable.tb_inspect, R.drawable.tb_inspect_p),
         GameButton("refit", "ATTACHMENTS", "Tap: open the attachment screen", "wc:btn refit", null, R.drawable.tb_attachments, R.drawable.tb_attachments_p),
+        GameButton("mode", "FIRE MODE", "Tap: next fire mode (auto / semi / burst)", "wc:btn mode", null, R.drawable.tb_switch, R.drawable.tb_switch_p),
+        GameButton("melee", "MELEE", "Tap: hit with the gun (rifles, TaCZ's melee)", "wc:btn melee", null, R.drawable.tb_melee, R.drawable.tb_melee_p),
+        GameButton("prone", "PRONE", "Tap: lie down / get up", "wc:btn prone", null, R.drawable.tb_prone, R.drawable.tb_prone_p),
     )
 
     private fun prefs(c: Context) = c.getSharedPreferences("tryoo", Context.MODE_PRIVATE)

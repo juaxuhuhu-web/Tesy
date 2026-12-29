@@ -91,6 +91,32 @@ class OverlayService : Service() {
     private var tbSizeTxt: TextView? = null
     private var tbAlphaTxt: TextView? = null
     private var lastHint = 0L
+    // once linked, the buttons show only while a gun is in your hand (the addon answers "wc:btn held" every 0.3 s)
+    @Volatile private var gunHeld = true
+    private var lastReply = 0L
+    private val poll = object : Runnable {
+        override fun run() {
+            if (!running) return
+            val l = link
+            if (l != null && connected) {
+                l.ask("wc:btn held") { msg -> main.post { lastReply = SystemClock.uptimeMillis(); setGun(!msg.contains("wc:none")) } }
+            }
+            if (SystemClock.uptimeMillis() - lastReply > 2000) setGun(true)      // no answer: show them
+            main.postDelayed(this, 300)
+        }
+    }
+    private fun setGun(g: Boolean) { if (g != gunHeld) { gunHeld = g; applyVisibility() } }
+
+    /** hidden buttons let every touch through to Minecraft */
+    private fun applyVisibility() {
+        val show = editing || gunHeld || !connected
+        buttonViews.forEach { (id, v) ->
+            val lp = buttonParams[id] ?: return@forEach
+            val f = if (show) lp.flags and WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE.inv() else lp.flags or WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE
+            v.visibility = if (show) View.VISIBLE else View.INVISIBLE
+            if (f != lp.flags) { lp.flags = f; try { wm.updateViewLayout(v, lp) } catch (_: Exception) {} }
+        }
+    }
 
     override fun onBind(intent: Intent?): IBinder? = null
 
@@ -103,6 +129,12 @@ class OverlayService : Service() {
         // so nothing of Tryoo Client listens while Minecraft starts or loads a world
         addBubble()
         addButtons()
+        main.post(poll)
+    }
+
+    override fun onConfigurationChanged(newConfig: android.content.res.Configuration) {
+        super.onConfigurationChanged(newConfig)
+        if (!editing) addButtons()
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
@@ -112,6 +144,7 @@ class OverlayService : Service() {
 
     override fun onDestroy() {
         running = false; connected = false
+        try { link?.runCommand("wc:btn unlink") } catch (_: Exception) {}      // the addon's own controls come back at once
         try { link?.stop(500) } catch (_: Exception) {}
         listOfNotNull(bubble, panel, toolbar).plus(buttonViews.values).forEach { v -> try { wm.removeView(v) } catch (_: Exception) {} }
         buttonViews.clear(); buttonParams.clear()
@@ -121,7 +154,7 @@ class OverlayService : Service() {
     private fun ensureLink(): Boolean {
         if (link != null) return true
         return try {
-            link = GameLink(Buttons.PORT) { c -> main.post { connected = c; refreshStatus() } }.also { it.start() }
+            link = GameLink(Buttons.PORT) { c -> main.post { connected = c; refreshStatus(); applyVisibility() } }.also { it.start() }
             true
         } catch (e: Exception) {
             Toast.makeText(this, "Tryoo Client: couldn't open port ${Buttons.PORT}: ${e.message}", Toast.LENGTH_LONG).show()
@@ -156,8 +189,14 @@ class OverlayService : Service() {
     }
 
     private fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
-    private fun screenW() = resources.displayMetrics.widthPixels
-    private fun screenH() = resources.displayMetrics.heightPixels
+    /** the whole screen as Minecraft uses it: sideways, whatever way the phone was held when the client started */
+    private fun real(): android.util.DisplayMetrics {
+        val dm = android.util.DisplayMetrics()
+        @Suppress("DEPRECATION") wm.defaultDisplay.getRealMetrics(dm)
+        return dm
+    }
+    private fun screenW() = real().let { max(it.widthPixels, it.heightPixels) }
+    private fun screenH() = real().let { min(it.widthPixels, it.heightPixels) }
 
     private fun params(w: Int, h: Int, x: Int, y: Int) = WindowManager.LayoutParams(
         w, h, WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,
@@ -243,7 +282,7 @@ class OverlayService : Service() {
             orientation = LinearLayout.VERTICAL; setPadding(dp(10), dp(10), dp(10), dp(10)); background = neon(BG2, DIM, 6)
         }
         left.addView(tv("TRYOO", 18f, CYAN, true))
-        left.addView(tv("// CLIENT v1.3", 10f, SUB))
+        left.addView(tv("// CLIENT v1.4", 10f, SUB))
         left.addView(View(this).apply { setBackgroundColor(DIM) }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(1)).apply { topMargin = dp(8); bottomMargin = dp(8) })
         val tabs = listOf("01  ABOUT", "02  BUTTONS", "03  EDIT")
         tabs.forEachIndexed { i, t ->
@@ -291,11 +330,13 @@ class OverlayService : Service() {
                 box.addView(tv("ABOUT", 16f, CYAN, true))
                 box.addView(tv(
                     "Tryoo Client puts Wolf Corporation's gun buttons on top of Minecraft Bedrock, with TaCZ's own touch-button pictures.\n\n" +
-                    "• AIM - aim in / out\n• FIRE - hold to shoot\n• RELOAD - reload\n• INSPECT - inspect the gun\n• ATTACHMENTS - the attachment screen\n\n" +
+                    "• AIM - aim in / out\n• FIRE - hold to shoot\n• RELOAD - reload\n• INSPECT - inspect the gun\n• ATTACHMENTS - the attachment screen\n" +
+                    "• FIRE MODE - auto / semi / burst\n• MELEE - hit with the gun\n• PRONE - lie down / get up\n\n" +
+                    "While linked, Minecraft's own buttons work as normal (crouch, use and attack don't aim, shoot or reload), and these buttons show only while you hold a gun.\n\n" +
                     "How it links: in your world (cheats on, Settings > General > Require Encrypted Websockets OFF), type\n" +
                     "${Buttons.CONNECT}\nonce each time you join. Tap LINK on the left to copy it. The T bubble turns green when it's linked.\n\n" +
                     "BUTTONS: turn each button on or off.\nEDIT: move, resize and fade each button, then SAVE.\n\n" +
-                    "Needs Wolf Corporation v1.4.58 or newer in the world.\n\n" +
+                    "Needs Wolf Corporation v1.4.59 or newer in the world.\n\n" +
                     "Button pictures: TaCZ Bedrock (GPL-3.0).", 12f, TXT).apply { setPadding(0, dp(6), 0, 0) })
                 scroll.addView(box)
             }
@@ -340,6 +381,9 @@ class OverlayService : Service() {
             if (!Buttons.isOn(this, gb.id)) continue
             val l = lookOf(gb.id)
             val size = dp(l.sizeDp)
+            if (l.x >= 0 && l.y >= 0) {         // keep every button on the screen
+                l.x = min(l.x, max(0, screenW() - size)); l.y = min(l.y, max(0, screenH() - size))
+            }
             if (l.x < 0 || l.y < 0) {           // not placed yet: a column on the right, middle of the screen
                 val col = i / 3; val rowI = i % 3
                 l.x = screenW() - size - dp(24) - col * (size + dp(10))
@@ -356,6 +400,7 @@ class OverlayService : Service() {
             wm.addView(v, lp); buttonViews[gb.id] = v; buttonParams[gb.id] = lp
             i++
         }
+        applyVisibility()
     }
 
     /** playing: the command goes out the moment you touch (not when you let go); the TaCZ pressed picture shows while held */
@@ -419,7 +464,7 @@ class OverlayService : Service() {
         buttonViews.forEach { (k, v) -> v.background = frame(k) }
         val gb = Buttons.all.firstOrNull { it.id == id }
         val l = id?.let { editLooks[it] }
-        tbTitle?.text = if (gb == null) "EDIT // turn a button on in BUTTONS first" else "EDIT // ${gb.label}"
+        tbTitle?.text = if (gb == null) "✥ EDIT // turn a button on in BUTTONS first" else "✥ EDIT // ${gb.label}"
         if (l != null) {
             tbSize?.progress = l.sizeDp - 32; tbAlpha?.progress = l.alpha - 20
             tbSizeTxt?.text = "${l.sizeDp}dp"; tbAlphaTxt?.text = "${l.alpha}%"
@@ -466,9 +511,24 @@ class OverlayService : Service() {
         }.also { rowA.addView(it, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f)) }
         tbAlphaTxt = tv("", 11f, TXT).also { rowA.addView(it, LinearLayout.LayoutParams(dp(52), ViewGroup.LayoutParams.WRAP_CONTENT)) }
         box.addView(rowA)
-        box.addView(tv("Tap a button to pick it, drag it to move it.", 10f, SUB))
+        box.addView(tv("Tap a button to pick it, drag it to move it. Drag this panel by its title to move it.", 10f, SUB))
         val w = min((screenW() * 0.9).toInt(), dp(520))
-        val lp = params(w, WindowManager.LayoutParams.WRAP_CONTENT, 0, dp(6)).apply { gravity = Gravity.TOP or Gravity.CENTER_HORIZONTAL }
+        val pr = getSharedPreferences("tryoo", Context.MODE_PRIVATE)
+        val lp = params(w, WindowManager.LayoutParams.WRAP_CONTENT, pr.getInt("tb_x", (screenW() - w) / 2), pr.getInt("tb_y", dp(6)))
+        // drag the editor panel by its title row, anywhere on the screen
+        var sx = 0; var sy = 0; var tx = 0f; var ty = 0f
+        top.setOnTouchListener { _, e ->
+            when (e.actionMasked) {
+                MotionEvent.ACTION_DOWN -> { sx = lp.x; sy = lp.y; tx = e.rawX; ty = e.rawY }
+                MotionEvent.ACTION_MOVE -> {
+                    lp.x = max(-w / 2, min(screenW() - w / 2, sx + (e.rawX - tx).toInt()))
+                    lp.y = max(0, min(screenH() - dp(40), sy + (e.rawY - ty).toInt()))
+                    wm.updateViewLayout(box, lp)
+                }
+                MotionEvent.ACTION_UP -> pr.edit().putInt("tb_x", lp.x).putInt("tb_y", lp.y).apply()
+            }
+            true
+        }
         wm.addView(box, lp); toolbar = box
     }
 }
