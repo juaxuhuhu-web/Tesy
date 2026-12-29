@@ -27,7 +27,7 @@ class MainActivity : Activity() {
             text = t; textSize = size; setTextColor(color); if (bold) typeface = Typeface.DEFAULT_BOLD; setPadding(0, px(6), 0, px(6))
         }
         box.addView(text("Tryoo Client", 26f, true))
-        box.addView(text("Floating game buttons for Minecraft Bedrock (Wolf Corporation: AIM, FIRE, RELOAD, INSPECT, ATTACHMENTS, FIRE MODE, MELEE, PRONE, Q DROP).", 14f, color = 0xFFBDBDBD.toInt()))
+        box.addView(text("Floating game buttons for Minecraft Bedrock (Wolf Corporation: AIM, FIRE, RELOAD, INSPECT, ATTACHMENTS, FIRE MODE, MELEE, PRONE, SIGHT, Q DROP).", 14f, color = 0xFFBDBDBD.toInt()))
         state = text("", 14f).also { box.addView(it) }
 
         box.addView(Button(this).apply {
@@ -52,7 +52,7 @@ class MainActivity : Activity() {
             "• In the world, open chat and type (or tap the \"T\" > LINK to copy it, then paste):\n    ${Buttons.CONNECT}\n  once each time you join. The \"T\" turns green when it's connected.\n" +
             "  Minecraft only lets a player start this link by typing it: a script, command block or another app can't.\n" +
             "• Tap the \"T\" bubble: ABOUT, BUTTONS (turn each on/off), EDIT (move, resize, fade, then SAVE).\n" +
-            "• The world needs the Wolf Corporation addon v1.4.60 or newer.", 14f, color = 0xFFE0E0E0.toInt()))
+            "• The world needs the Wolf Corporation addon v1.4.62 or newer.", 14f, color = 0xFFE0E0E0.toInt()))
         box.addView(text("On Xiaomi / Redmi: also allow \"Display pop-up windows while running in background\" for Tryoo Client in its app settings, or the buttons may not show over the game.", 13f, color = 0xFFFFCC80.toInt()))
 
         setContentView(ScrollView(this).apply { addView(box) })

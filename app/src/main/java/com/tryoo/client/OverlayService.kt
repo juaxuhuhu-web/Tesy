@@ -285,7 +285,7 @@ class OverlayService : Service() {
             orientation = LinearLayout.VERTICAL; setPadding(dp(10), dp(10), dp(10), dp(10)); background = neon(BG2, DIM, 6)
         }
         left.addView(tv("TRYOO", 18f, CYAN, true))
-        left.addView(tv("// CLIENT v1.5", 10f, SUB))
+        left.addView(tv("// CLIENT v1.6", 10f, SUB))
         left.addView(View(this).apply { setBackgroundColor(DIM) }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(1)).apply { topMargin = dp(8); bottomMargin = dp(8) })
         val tabs = listOf("01  ABOUT", "02  BUTTONS", "03  EDIT")
         tabs.forEachIndexed { i, t ->
@@ -334,13 +334,13 @@ class OverlayService : Service() {
                 box.addView(tv(
                     "Tryoo Client puts Wolf Corporation's gun buttons on top of Minecraft Bedrock, with TaCZ's own touch-button pictures.\n\n" +
                     "• AIM - aim in / out\n• FIRE - hold to shoot\n• RELOAD - reload\n• INSPECT - inspect the gun\n• ATTACHMENTS - the attachment screen\n" +
-                    "• FIRE MODE - auto / semi / burst\n• MELEE - hit with the gun\n• PRONE - lie down / get up\n• Q DROP - drop one of what's in your hand\n\n" +
+                    "• FIRE MODE - auto / semi / burst\n• MELEE - hit with the gun\n• PRONE - lie down / get up\n• SIGHT - next zoom, or the scope's other sight (VUDU side dot, HAMR / AMG-10 top dot)\n• Q DROP - drop one of what's in your hand\n\n" +
                     "The gun buttons stay hidden until Tryoo Client is linked and a gun is in your hand. Q is always on screen.\n" +
                     "While linked, Minecraft's own buttons work as normal (crouch, use and attack don't aim, shoot or reload).\n\n" +
                     "How it links: in your world (cheats on, Settings > General > Require Encrypted Websockets OFF), type\n" +
                     "${Buttons.CONNECT}\nonce each time you join. Tap LINK on the left to copy it. The T bubble turns green when it's linked.\n\n" +
                     "BUTTONS: turn each button on or off.\nEDIT: move, resize and fade each button, then SAVE.\n\n" +
-                    "Needs Wolf Corporation v1.4.60 or newer in the world.\n\n" +
+                    "Needs Wolf Corporation v1.4.62 or newer in the world.\n\n" +
                     "Button pictures: TaCZ Bedrock (GPL-3.0).", 12f, TXT).apply { setPadding(0, dp(6), 0, 0) })
                 scroll.addView(box)
             }
