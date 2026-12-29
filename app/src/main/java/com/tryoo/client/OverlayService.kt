@@ -94,16 +94,25 @@ class OverlayService : Service() {
     // once linked, the buttons show only while a gun is in your hand (the addon answers "wc:btn held" every 0.12 s)
     @Volatile private var gunHeld = false
     private var lastReply = 0L
+    private var asking = false
+    private var askedAt = 0L
     private val poll = object : Runnable {
         override fun run() {
             if (!running) return
             val l = link
-            if (l != null && connected) {
+            // (1.9) one question at a time, the next one the moment the answer is back: asking every 0.12 s piled questions up in
+            // Minecraft's queue, so each answer came later and later (the buttons took a second or more to show)
+            val now = SystemClock.uptimeMillis()
+            if (l != null && connected && (!asking || now - askedAt > 1000)) {
+                asking = true; askedAt = now
                 // "wc:gun" / "wc:none" from Wolf Corporation; a reply without either (an older addon) shows them
-                l.ask("wc:btn held") { msg -> main.post { lastReply = SystemClock.uptimeMillis(); setGun(msg.contains("wc:gun") || !msg.contains("wc:none")) } }
+                l.ask("wc:btn held") { msg -> main.post {
+                    asking = false; lastReply = SystemClock.uptimeMillis(); setGun(msg.contains("wc:gun") || !msg.contains("wc:none"))
+                    main.removeCallbacks(this); main.postDelayed(this, 40)
+                } }
             }
             if (!connected || SystemClock.uptimeMillis() - lastReply > 2000) setGun(false)   // not linked / no answer: hidden
-            main.postDelayed(this, 120)          // (1.8) faster: the buttons come up almost as soon as a gun is in your hand
+            main.postDelayed(this, 120)
         }
     }
     private fun setGun(g: Boolean) { if (g != gunHeld) { gunHeld = g; applyVisibility() } }
