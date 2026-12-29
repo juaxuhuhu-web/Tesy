@@ -27,7 +27,7 @@ class MainActivity : Activity() {
             text = t; textSize = size; setTextColor(color); if (bold) typeface = Typeface.DEFAULT_BOLD; setPadding(0, px(6), 0, px(6))
         }
         box.addView(text("Tryoo Client", 26f, true))
-        box.addView(text("Floating game buttons for Minecraft Bedrock (Wolf Corporation: AIM, FIRE, RELOAD, INSPECT, ATTACHMENTS, FIRE MODE, MELEE, PRONE, SIGHT, Q DROP).", 14f, color = 0xFFBDBDBD.toInt()))
+        box.addView(text("Floating game buttons for Minecraft Bedrock (Wolf Corporation: AIM, FIRE, RELOAD, INSPECT, ATTACHMENTS, FIRE MODE, MELEE, PRONE, SIGHT).", 14f, color = 0xFFBDBDBD.toInt()))
         state = text("", 14f).also { box.addView(it) }
 
         box.addView(Button(this).apply {

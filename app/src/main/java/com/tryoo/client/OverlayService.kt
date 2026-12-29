@@ -334,7 +334,7 @@ class OverlayService : Service() {
                 box.addView(tv(
                     "Tryoo Client puts Wolf Corporation's gun buttons on top of Minecraft Bedrock, with TaCZ's own touch-button pictures.\n\n" +
                     "• AIM - aim in / out\n• FIRE - hold to shoot\n• RELOAD - reload\n• INSPECT - inspect the gun\n• ATTACHMENTS - the attachment screen\n" +
-                    "• FIRE MODE - auto / semi / burst\n• MELEE - hit with the gun\n• PRONE - lie down / get up\n• SIGHT - next zoom, or the scope's other sight (VUDU side dot, HAMR / AMG-10 top dot)\n• Q DROP - drop one of what's in your hand\n\n" +
+                    "• FIRE MODE - auto / semi / burst\n• MELEE - hit with the gun\n• PRONE - lie down / get up\n• SIGHT - next zoom, or the scope's other sight (VUDU side dot, HAMR / AMG-10 top dot)\n\n" +
                     "The gun buttons stay hidden until Tryoo Client is linked and a gun is in your hand. Q is always on screen.\n" +
                     "While linked, Minecraft's own buttons work as normal (crouch, use and attack don't aim, shoot or reload).\n\n" +
                     "How it links: in your world (cheats on, Settings > General > Require Encrypted Websockets OFF), type\n" +

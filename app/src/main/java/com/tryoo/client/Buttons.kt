@@ -28,7 +28,6 @@ object Buttons {
         GameButton("melee", "MELEE", "Tap: hit with the gun (rifles, TaCZ's melee)", "wc:btn melee", null, R.drawable.tb_melee, R.drawable.tb_melee_p),
         GameButton("prone", "PRONE", "Tap: lie down / get up", "wc:btn prone", null, R.drawable.tb_prone, R.drawable.tb_prone_p),
         GameButton("sight", "SIGHT", "Tap: next zoom / the scope's other sight (TaCZ's zoom key)", "wc:btn sight", null, R.drawable.tb_sight, R.drawable.tb_sight_p),
-        GameButton("drop", "Q DROP", "Tap: drop one of what's in your hand (always on screen)", "wc:btn drop", null, R.drawable.tb_drop, R.drawable.tb_drop_p, always = true),
     )
 
     private fun prefs(c: Context) = c.getSharedPreferences("tryoo", Context.MODE_PRIVATE)
